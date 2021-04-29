@@ -15,6 +15,8 @@ Caso contrário, siga os seguintes passos:
 3. Clique em **QUERO ME CADASTRAR**.
 
 [cadastro](file:///C:/Users/921363/Downloads/1.webp)
+
+
 2° Etapa do Cadastro
 
 1. Selecione seus dados pessoais.
