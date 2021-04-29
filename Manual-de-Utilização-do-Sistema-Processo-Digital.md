@@ -25,125 +25,43 @@ Caso contrário, siga os seguintes passos:
 
 Após realizar seu cadastro, um código e um link serão encaminhados para seu e-mail, para então cadastrar uma senha de acesso.
 
-
-
-
-
-
-
-
 3° Etapa do Cadastro
 
-1-	Insira o código recebido por e-mail.
-2-	 Insira uma senha e realize a confirmação dela.
-3-	Após autenticação, seu usuário estará disponível para se conectar no sistema.
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+1. Insira o código recebido por e-mail.
+2. Insira uma senha e realize a confirmação dela.
+3. Após autenticação, seu usuário estará disponível para se conectar no sistema.
 
    Conectando no Sistema
 
-1- Selecione o tipo de autenticação para Pessoa física. 2- Informe seu CPF.
-3- Informe sua senha. 4- Clique em entrar.
-
-  
-
+1. Selecione o tipo de autenticação para Pessoa física.
+2. Informe seu CPF.
+3. Informe sua senha.
+4. Clique em entrar.
 
 Quando você clicar em entrar você pode escolher se deseja entrar como servidor ou cidadão:
 
-1-	Para entrar como servidor. 2- Para entrar como cidadão.
- 
- 
+1. Para entrar como servidor.
+2. Para entrar como cidadão.
 
 Caso for conectar como servidor, a seguinte tela irá aparecer:
 
-
-
-1-	Marque a caixa caso queira utilizar o mesmo e-mail do perfil.
-2-	Informe seu e-mail e realize a confirmação dele.
-3-	Clique em CONFIRMAR para conectar no sistema.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+1. Marque a caixa caso queira utilizar o mesmo e-mail do perfil.
+2. Informe seu e-mail e realize a confirmação dele.
+3. Clique em CONFIRMAR para conectar no sistema.
 
 
 Após o login ser concluído, você será redirecionado para a tela NOVO PROCESSO conforme a imagem abaixo:
 
- 
-Imagem 7: Tela de início - Novo processo.
 
 Dentro desse ambiente é possível abrir processos desde que você possua a permissão necessária para executar.
 
-1-	Filtros – Aqui você realize a busca de um ou mais processos.
-2-	Escritório – Menu de opções dos seus processos.
-3-	Serviços – Aqui você encontra todos os serviços que você possui permissão para abrir.
-4-	Clicando nesse ícone é possível acessar a caixa de entrada. Ela é o ambiente em que os processos abertos ficam até serem executados.
+1. Filtros – Aqui você realize a busca de um ou mais processos.
+2. Escritório – Menu de opções dos seus processos.
+3. Serviços – Aqui você encontra todos os serviços que você possui permissão para abrir.
+4. Clicando nesse ícone é possível acessar a caixa de entrada. Ela é o ambiente em que os processos abertos ficam até serem executados.
+5. Caso precise solicitar um suporte você deverá clicar sobre o ícone de um fone de ouvidos. Confira se o e-mail e telefone estão corretos e descreva no campo Mensagem qual é a sua dúvida ou problema encontrado. Você pode adicionar arquivos clicando no campo Adicionar arquivos. Após preencher todos os campos necessários clique na opção Próximo. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
 
-5-	Caso precise solicitar um suporte você deverá clicar sobre o ícone de um fone de ouvidos. Confira se o e-mail e telefone estão corretos e descreva no campo Mensagem qual é a sua dúvida ou problema encontrado. Você pode adicionar arquivos clicando no campo Adicionar arquivos. Após preencher todos os campos necessários clique na opção Próximo. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
-
-
-
-
-
-
-6-	Clicando sobre o seu nome de usuário você pode acessar seu Perfil para realizar algumas alterações nos seus dados pessoais ou então realizar um Logout (Desconectar do sistema).
+6. Clicando sobre o seu nome de usuário você pode acessar seu Perfil para realizar algumas alterações nos seus dados pessoais ou então realizar um Logout (Desconectar do sistema).
 
 Filtrar processos disponíveis
 
