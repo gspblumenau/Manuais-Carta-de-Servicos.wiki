@@ -14,7 +14,7 @@ Caso contrário, siga os seguintes passos:
 2. Informe seu **CPF**.
 3. Clique em **QUERO ME CADASTRAR**.
 
-[cadastro](file:///C:/Users/921363/Downloads/1.webp)
+[IMAGEM]
 
 **2° Etapa do Cadastro**
 
