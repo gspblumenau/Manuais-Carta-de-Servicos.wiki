@@ -14,7 +14,7 @@ Caso contrário, siga os seguintes passos:
 2. Informe seu **CPF**.
 3. Clique em **QUERO ME CADASTRAR**.
 
-[IMAGEM]
+**[IMAGEM]**
 
 **2° Etapa do Cadastro**
 
@@ -60,7 +60,7 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 5. Caso precise solicitar um suporte você deverá clicar sobre o ícone de um fone de ouvidos. Confira se o e-mail e telefone estão corretos e descreva no campo Mensagem qual é a sua dúvida ou problema encontrado. Você pode adicionar arquivos clicando no campo Adicionar arquivos. Após preencher todos os campos necessários clique na opção Próximo. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
 6. Clicando sobre o seu nome de usuário você pode acessar seu Perfil para realizar algumas alterações nos seus dados pessoais ou então realizar um Logout (Desconectar do sistema).
 
-Filtrar processos disponíveis
+# Filtrar processos disponíveis
 
 1. Órgão – Selecione qual órgão é o responsável pelo serviço que você está a procura.
 2. Grupo de serviços ¬¬– Aqui é centralizado os serviços pertencentes a um determinado grupo.
@@ -96,48 +96,38 @@ A consulta pode ser feita no menu do sistema em meus processos, consulta de proc
 
 No canto esquerdo da tela se encontra a opção Escritório, na qual é possível acessar 5 telas diferentes:
 Caixa de entrada, Caixa de pendências, Bandeja de saída, Meus processos e Consulta de processos.
-
  
 Imagem 14: Escritório
 
 **# Caixa de Entrada**
 
 A caixa de entrada é o ambiente em que os processos que estão abertos ficam até serem executados, os processos serão mostrados na caixa de entrada do usuário que possuir permissão para executar ou para a pessoa que foi encaminhada o processo.	
-1-	Você pode realizar a busca de um determinado processo clicando na opção Filtros.
-2-	Caso queira visualizar alguma informação do processo clique em Visualizar.
-3-	Executar: Ação usada para dar continuidade ao processo.
-4-	Para realizar outra ação dentro do processo clique na opção Outras ações.
- 
+1. Você pode realizar a busca de um determinado processo clicando na opção Filtros.
+2. Caso queira visualizar alguma informação do processo clique em Visualizar.
+3. Executar: Ação usada para dar continuidade ao processo.
+4. Para realizar outra ação dentro do processo clique na opção Outras ações.
 
 Imagem 15: Caixa de entrada.
  
 
-Filtrando um Processo em Andamento
+**Filtrando um Processo em Andamento**
 
-1-	Você pode selecionar qual o processo que você deseja filtrar.
-2-	Estes campos permitem você informar qualquer informação referente ao processo que deseja buscar.
-3-	A opção LIMPAR FILTROS é usado quando você quer eliminar todas as informações que você incluiu na tela.
-4-	Após você inserir as informações referentes ao processo, basta clicar na opção
-PESQUISAR.
+1. Você pode selecionar qual o processo que você deseja filtrar.
+2. Estes campos permitem você informar qualquer informação referente ao processo que deseja buscar.
+3. A opção LIMPAR FILTROS é usado quando você quer eliminar todas as informações que você incluiu na tela.
+4. Após você inserir as informações referentes ao processo, basta clicar na opção PESQUISAR.
+
 Imagem 16: Filtro de processos em andamento.
 
 
- 
-
-
-Outras Ações do Processo.
+# Outras Ações do Processo.
 
 Quando selecionado a opção Outras ações, serão mostradas as seguintes opções: Mover, Histórico, Subprocessos, Comentários e Pasta digital.
 
  Imagem 17: Outras ações.
 
- 
-
-
 Visualizar o Processo
 Ação usada para que o usuário consiga verificar os dados do processo, a pasta digital e também é possível conferir o histórico de atividades, possibilitando acessar os anexos, formulários e questionários.
-
-
 
 Imagem 18: Visualizar processo. 
 Mover Processo
@@ -282,19 +272,29 @@ X - Para apagar as informações que você incluiu nos campos acima clique em LI
 
 Imagem 33: Consulta de processos. 
 
-Importante: Algumas situações apresentadas podem não estar disponíveis para todos os usuários. 
+
+
+
+
+
+
+
+# Importante
+
+Algumas situações apresentadas podem não estar disponíveis para todos os usuários. 
 
 Suporte relacionado ao sistema de processos:
 
 Atendimento exclusivamente por e-mail: suporteprocesso@blumenau.sc.gov.br
 
 Para suporte ao sistema de processos favor enviar um e-mail informando:
--	Nome Completo e CPF
--	Situação, problema, dificuldade encontrada (de forma clara)
--	Telefone para um eventual contato (caso necessário)
--	Ausência das informações e do Print (foto/captura da tela) impossibilita análise e retorno.
+- Nome Completo e CPF
+- Situação, problema, dificuldade encontrada (de forma clara)
+- Telefone para um eventual contato (caso necessário)
+- Ausência das informações e do Print (foto/captura da tela) impossibilita análise e retorno.
 
 Este e-mail é exclusivo para situações relacionadas ao sistema, não recebemos nenhum tipo de declaração/documento/atestado.
 
-•	Horário de Atendimento das 08:00h às 12:00h / 13:30h às 17:30h
+* Horário de Atendimento das 08:00h às 12:00h / 13:30h às 17:30h
 
+_DOCUMENTO ATUALIZADO POR SEGG - DIRETORIA DE SISTEMAS E INOVAÇÃO_
