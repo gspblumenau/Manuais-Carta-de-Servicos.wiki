@@ -1,4 +1,3 @@
-## **Manual de Utilização do Sistema Processo Digital**
 
 O objetivo principal do uso do sistema é a eliminação do uso de papel e circulação física de documentos entre as Secretárias da Prefeitura de Blumenau.
 Para acessar o sistema o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
@@ -23,6 +22,8 @@ Caso contrário, siga os seguintes passos:
 3. Informe seu número de celular.
 4. Confirme o seu cadastro.
 
+**[IMAGEM]**
+
 Após realizar seu cadastro, um código e um link serão encaminhados para seu e-mail, para então cadastrar uma senha de acesso.
 
 **3° Etapa do Cadastro**
@@ -31,15 +32,18 @@ Após realizar seu cadastro, um código e um link serão encaminhados para seu e
 2. Insira uma senha e realize a confirmação dela.
 3. Após autenticação, seu usuário estará disponível para se conectar no sistema.
 
+**[IMAGEM]**
+
 # Conectando no Sistema
 
 1. Selecione o tipo de autenticação para Pessoa física.
 2. Informe seu CPF.
 3. Informe sua senha.
 4. Clique em entrar.
+**[IMAGEM]**
 
 Quando você clicar em entrar você pode escolher se deseja entrar como servidor ou cidadão:
-
+**[IMAGEM]**
 1. Para entrar como servidor.
 2. Para entrar como cidadão.
 
@@ -76,28 +80,29 @@ Serviços que você possui permissão para abrir
 3. Na imagem 9 - É possível marcar um serviço como favorito, selecione a estrela. Após você adicionar um serviço como favorito uma aba Favoritos é aberta acima da aba de serviços. 
 Para remover dos Favoritos, você deve desmarcar a estrela.
 
-Imagem 9: Serviços favoritos.
-Imagem 10: Serviços.
+**Imagem 9: Serviços favoritos.**
+**Imagem 10: Serviços.**
 
 Após você clicar sobre o nome de um determinado serviço, uma mensagem conforme a imagem 11 aparecerá na sua tela pedindo para você escolher se deseja abrir o serviço para outras pessoas ou não, caso queira abrir para terceiros você deverá informar os dados nos campos que apareceram logo abaixo da pergunta. Após escolher, clique em confirmar.
 
-Imagem 11: Abrindo um processo.
+**Imagem 11: Abrindo um processo.**
 
 Após confirmar a criação do processo será aberta uma nova tela, você deverá preencher os campos necessários e clicar em CONFIRMAR para que o processo dê continuidade.
  
-Imagem 12: Abrindo um processo.
+**Imagem 12: Abrindo um processo.**
 
 Após criar o processo, preenche-lo e confirmá-lo, uma mensagem informando o número do protocolo do processo criado será mostrada.
 
-Imagem 13: Protocolo do processo.
+**Imagem 13: Protocolo do processo.**
 
 Este protocolo é utilizado para localização do mesmo caso seja necessário. 
 A consulta pode ser feita no menu do sistema em meus processos, consulta de processos ou até mesmo nos filtros localizados na caixa de entrada, caixa de pendência ou bandeja de saída.
 
 No canto esquerdo da tela se encontra a opção Escritório, na qual é possível acessar 5 telas diferentes:
-Caixa de entrada, Caixa de pendências, Bandeja de saída, Meus processos e Consulta de processos.
+**Caixa de entrada, Caixa de pendências, Bandeja de saída, Meus processos e Consulta de processos.**
  
-Imagem 14: Escritório
+**Imagem 14: Escritório**
+
 
 **# Caixa de Entrada**
 
@@ -107,7 +112,7 @@ A caixa de entrada é o ambiente em que os processos que estão abertos ficam at
 3. Executar: Ação usada para dar continuidade ao processo.
 4. Para realizar outra ação dentro do processo clique na opção Outras ações.
 
-Imagem 15: Caixa de entrada.
+**Imagem 15: Caixa de entrada.**
  
 
 **Filtrando um Processo em Andamento**
@@ -117,90 +122,90 @@ Imagem 15: Caixa de entrada.
 3. A opção LIMPAR FILTROS é usado quando você quer eliminar todas as informações que você incluiu na tela.
 4. Após você inserir as informações referentes ao processo, basta clicar na opção PESQUISAR.
 
-Imagem 16: Filtro de processos em andamento.
+**Imagem 16: Filtro de processos em andamento.**
 
 
 # Outras Ações do Processo.
 
 Quando selecionado a opção Outras ações, serão mostradas as seguintes opções: Mover, Histórico, Subprocessos, Comentários e Pasta digital.
 
- Imagem 17: Outras ações.
+**Imagem 17: Outras ações.**
 
-Visualizar o Processo
+# Visualizar o Processo
+
 Ação usada para que o usuário consiga verificar os dados do processo, a pasta digital e também é possível conferir o histórico de atividades, possibilitando acessar os anexos, formulários e questionários.
 
-Imagem 18: Visualizar processo. 
-Mover Processo
+**Imagem 18: Visualizar processo. **
+
+# Mover Processo
 
 Essa opção só será visível nas ações da caixa de entrada, porque ela permite o usuário mover o processo para a caixa de pendências até que o processo seja executado ou então até que se encerre o prazo definido para que o processo volte para a caixa de entrada.
 Será necessário informar a data do prazo de arquivo e confirmar se deseja mover o processo para a caixa de pendências.
 
-Imagem 19: Mover processo.
+**Imagem 19: Mover processo.**
 
-Histórico do Processo
+# Histórico do Processo
 
 No histórico do processo o usuário pode consultar de forma mais detalhada os dados do processo, as tarefas que foram concluídas ou estão pendentes e também é possível consultar outras informações do processo como:
-1-	Relatório Sintético.
-2-	Relatório Analítico.
-3-	Relatório de Divisão do Tempo.
-4-	Ver diagrama.
-5-	Acessar Pasta Digital.
+1. Relatório Sintético.
+2. Relatório Analítico.
+3. Relatório de Divisão do Tempo.
+4. Ver diagrama.
+5. Acessar Pasta Digital.
  
+**Imagem 20: Histórico do processo. **
 
-Imagem 20: Histórico do processo. 
-Relatório Sintético
+# Relatório Sintético
 
 É um resumo gerencial das atividades, mostrando apenas as atividades realizadas pelo usuário.
 
-Imagem 21: Relatório sintético.
+**Imagem 21: Relatório sintético.**
 
-Relatório Analítico
+# Relatório Analítico
 
 É um relatório detalhado, mostrando todas as atividades que foram executadas dentro do processo.
 
-Imagem 22: Relatório analítico.
+**Imagem 22: Relatório analítico.**
  
-Relatório de Divisão do Tempo
+# Relatório de Divisão do Tempo
 
 É um relatório que permite conferir o tempo gasto por cada entidade na tramitação do processo.
-Imagem 23: Relatório de divisão do tempo.
 
+**Imagem 23: Relatório de divisão do tempo.**
 
-
-Ver Diagrama
+# Ver Diagrama
 
 O diagrama é uma representação visual estruturada e simplificada do processo que foi ou está sendo executado. Você pode visualizar o fluxo das atividades do processo clicando no ícone de start conforme mostrado na imagem abaixo.
 
-Imagem 24: Ver diagrama.
+**Imagem 24: Ver diagrama.**
  
-Subprocesso do Processo
+# Subprocesso do Processo
 
 Consiste no conjunto de atividades dentro do processo, ao lado das informações do subprocesso se encontra a opção selecione uma ação, na qual possui as opções de visualizar o histórico e adicionar ou visualizar algum comentário.
 Imagem 25: Subprocesso do processo.
 
-
-Comentários do Processo
+# Comentários do Processo
 
 Aqui se encontram todos os comentários realizados no processo, e caso necessário adicionar mais algum, faça na caixa de texto e clique em adicionar comentário. O comentário foi salvo junto na lista de comentários do processo.
 
-Imagem 26: Comentários do processo.
+**Imagem 26: Comentários do processo.**
  
-Pasta Digital do Processo
+# Pasta Digital do Processo
 
 Onde é possível verificar todos os documentos que foram gerados dentro do processo.
  
-Imagem 27: Pasta digital.
+**Imagem 27: Pasta digital.**
 
-Executar o Processo
+# Executar o Processo
 
 Opção que esta visível somente na caixa de entrada ou caixa de pendências. Ela permite dar continuidade na execução na atividade pendente do processo. Quando escolhida essa opção, uma nova tela será aberta na qual irá possuir um formulário ou um questionário, para que seja preenchido e concluído pelo usuário.
 
 Após preencher os campos presentes no formulário/questionário você deve concluir a atividade, para concluir essa atividade você deve selecionar a opção SIM.
  
-
-Imagem 28 Executar processo.
+**Imagem 28 Executar processo.**
  
-Caixa de Pendências
+
+# Caixa de Pendências
 
 É o ambiente em que os processos pendentes ficarão disponíveis até a execução do processo, nessa tela é possível filtrar a visualização dos processos e executar ações dentro de cada determinado processo:
 1-	No canto superior esquerdo se encontra uma opção de Filtros, ao clicar um menu de opções aparecerá para você informar dados do processo.
@@ -208,40 +213,28 @@ Caixa de Pendências
 3- Executar: Ação usada para dar continuidade ao processo.
 4- Para realizar outra ação dentro do processo clique na opção Outras ações.
 
-Imagem 29: Caixa de pendências.
+**Imagem 29: Caixa de pendências.**
 
 
-Bandeja de Saída
+# Bandeja de Saída
 
 Na bandeja de saída é possível verificar todos os processos que foram executados por você, caso necessário é possível filtrar a visualização dos processos para facilitar a busca de determinado processo e quando encontrado o processo desejado é possível executar algumas ações dentro dele:
-1-	No canto superior esquerdo se encontra uma opção de Filtros, ao clicar um menu de opções aparecerá para você informar dados do processo.
-2-	Caso queira visualizar alguma informação do processo clique em Visualizar. 
-3- Para realizar outra ação dentro do processo clique na opção Outras ações.
+1. No canto superior esquerdo se encontra uma opção de Filtros, ao clicar um menu de opções aparecerá para você informar dados do processo.
+2. Caso queira visualizar alguma informação do processo clique em Visualizar. 
+3. Para realizar outra ação dentro do processo clique na opção Outras ações.
 
-Imagem 30: Bandeja de saída.
+**Imagem 30: Bandeja de saída.**
  
-Filtrando um Processo da bandeja de saída.
+**Filtrando um Processo da bandeja de saída.**
 
-1-	Estes campos permitem informar os dados relacionados ao processo que você deseja buscar.
-2-	Por padrão será adicionada uma data de sete dias atrás da conclusão do processo. (Para que você consiga consultar processos anteriores a essa data ou em alguma data em específico você deve informar no campo quando foi à conclusão do processo e/ou até qual data de conclusão dos processos que você está procurando).
-3-	A opção LIMPAR FILTROS é usado quando você quer eliminar todas as informações que você incluiu na tela.
-4-	Após você inserir as informações referentes ao processo, basta clicar na opção
-PESQUISAR.
-Imagem 31: Filtro de processos da bandeja de saída.
+1. Estes campos permitem informar os dados relacionados ao processo que você deseja buscar.
+2. Por padrão será adicionada uma data de sete dias atrás da conclusão do processo. (Para que você consiga consultar processos anteriores a essa data ou em alguma data em específico você deve informar no campo quando foi à conclusão do processo e/ou até qual data de conclusão dos processos que você está procurando).
+3. A opção LIMPAR FILTROS é usado quando você quer eliminar todas as informações que você incluiu na tela.
+4. Após você inserir as informações referentes ao processo, basta clicar na opção PESQUISAR.
 
+**Imagem 31: Filtro de processos da bandeja de saída.**
 
-
-
-
-
-
-
-
-
-
-
-
-Meus Processos
+**Meus Processos**
 
 É usada para buscar processos que foram criados por você, porém só serão mostrados os processos que você tem permissão para visualizar.
 1-	Você pode informar qualquer informação referente ao processo que você deseja buscar. Após você inserir as informações referentes ao processo, basta clicar na opção PESQUISAR.
@@ -249,37 +242,28 @@ Meus Processos
 3-	Caso queira visualizar alguma informação do processo clique em Visualizar.
 4-	Para realizar outra ação dentro do processo clique na opção Outras ações.
 
-Imagem 32: Meus processos.
+**Imagem 32: Meus processos.**
 
-Consulta de Processos
+**Consulta de Processos**
 
 É possível consultar diversos processos desde que você tenha permissão para realizar a consulta de determinado processo. Os processos que serão mostrados podem ter sido criados por você ou por outro usuário.
-1-	Quando você clicar no campo Excel, os dados serão exportados para uma planilha.
-2-	Esses campos ajudam você a realizar uma consulta de um determinado processo desde que você descreva ao menos alguma informação em algum deles.
-3-	Quando você for realizar a pesquisa informando um valor em algum dos campos, seja IPTU, CMC ou INCRA todos os processos que possuem esse valor que você informou serão mostrados na tela.
+1. Quando você clicar no campo Excel, os dados serão exportados para uma planilha.
+2. Esses campos ajudam você a realizar uma consulta de um determinado processo desde que você descreva ao menos alguma informação em algum deles.
+3. Quando você for realizar a pesquisa informando um valor em algum dos campos, seja IPTU, CMC ou INCRA todos os processos que possuem esse valor que você informou serão mostrados na tela.
 Caso queira realizar a busca de um processo que esteja relacionado a algum IPTU, CMC ou INCRA, você deverá selecionar qual é o processo no campo Processo.
-4-	Aqui é possível realizar a busca de todos os processos que determinado usuário criou. Informe o nome ou o CPF.
+4. Aqui é possível realizar a busca de todos os processos que determinado usuário criou. Informe o nome ou o CPF.
 Caso queira consultar determinado processo que esse usuário tenha criado você deverá selecionar qual é o processo no campo Processo.
- 
-
-5-	Aqui você realiza a busca de todos os processos que o usuário criou ou realizou alguma execução de despachos e partes. Informe o nome ou o CPF.
+5. Aqui você realiza a busca de todos os processos que o usuário criou ou realizou alguma execução de despachos e partes. Informe o nome ou o CPF.
 Caso queira consultar determinado processo que esse usuário tenha participado você deverá selecionar qual é o processo no campo Processo.
-6-	Para visualizar alguma informação do processo clique em Visualizar.
-7-	Para realizar outra ação dentro do processo, clique na opção Outras ações.
-
+6. Para visualizar alguma informação do processo clique em Visualizar.
+7. Para realizar outra ação dentro do processo, clique na opção Outras ações.
  Para realizar a consulta clique em PESQUISAR.
 X - Para apagar as informações que você incluiu nos campos acima clique em LIMPAR FILTROS.
 
-Imagem 33: Consulta de processos. 
+**Imagem 33: Consulta de processos. **
 
 
-
-
-
-
-
-
-# Importante
+## Importante
 
 Algumas situações apresentadas podem não estar disponíveis para todos os usuários. 
 
