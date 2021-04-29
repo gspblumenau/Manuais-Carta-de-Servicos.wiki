@@ -1,4 +1,4 @@
-**Manual de Utilização do Sistema Processo Digital**
+## **Manual de Utilização do Sistema Processo Digital**
 
 O objetivo principal do uso do sistema é a eliminação do uso de papel e circulação física de documentos entre as Secretárias da Prefeitura de Blumenau.
 Para acessar o sistema o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
@@ -8,7 +8,7 @@ Caso você já possua um usuário de login e deseja pular as etapas de cadastro 
 
 Caso contrário, siga os seguintes passos:
 
-1° Etapa do Cadastro
+**1° Etapa do Cadastro**
 
 1. Selecione a autenticação **PESSOA FÍSICA**. 
 2. Informe seu **CPF**.
@@ -16,7 +16,7 @@ Caso contrário, siga os seguintes passos:
 
 [cadastro](file:///C:/Users/921363/Downloads/1.webp)
 
-2° Etapa do Cadastro
+**2° Etapa do Cadastro**
 
 1. Selecione seus dados pessoais.
 2. Informe seu e-mail 
@@ -25,13 +25,13 @@ Caso contrário, siga os seguintes passos:
 
 Após realizar seu cadastro, um código e um link serão encaminhados para seu e-mail, para então cadastrar uma senha de acesso.
 
-3° Etapa do Cadastro
+**3° Etapa do Cadastro**
 
 1. Insira o código recebido por e-mail.
 2. Insira uma senha e realize a confirmação dela.
 3. Após autenticação, seu usuário estará disponível para se conectar no sistema.
 
-   Conectando no Sistema
+# Conectando no Sistema
 
 1. Selecione o tipo de autenticação para Pessoa física.
 2. Informe seu CPF.
@@ -49,9 +49,7 @@ Caso for conectar como servidor, a seguinte tela irá aparecer:
 2. Informe seu e-mail e realize a confirmação dele.
 3. Clique em CONFIRMAR para conectar no sistema.
 
-
 Após o login ser concluído, você será redirecionado para a tela NOVO PROCESSO conforme a imagem abaixo:
-
 
 Dentro desse ambiente é possível abrir processos desde que você possua a permissão necessária para executar.
 
@@ -60,84 +58,33 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 3. Serviços – Aqui você encontra todos os serviços que você possui permissão para abrir.
 4. Clicando nesse ícone é possível acessar a caixa de entrada. Ela é o ambiente em que os processos abertos ficam até serem executados.
 5. Caso precise solicitar um suporte você deverá clicar sobre o ícone de um fone de ouvidos. Confira se o e-mail e telefone estão corretos e descreva no campo Mensagem qual é a sua dúvida ou problema encontrado. Você pode adicionar arquivos clicando no campo Adicionar arquivos. Após preencher todos os campos necessários clique na opção Próximo. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
-
 6. Clicando sobre o seu nome de usuário você pode acessar seu Perfil para realizar algumas alterações nos seus dados pessoais ou então realizar um Logout (Desconectar do sistema).
 
 Filtrar processos disponíveis
 
-1-	Órgão – Selecione qual órgão é o responsável pelo serviço que você está a procura.
-2-	Grupo de serviços ¬¬– Aqui é centralizado os serviços pertencentes a um determinado grupo.
-3-	Público alvo – Selecione qual é o publico alvo que o serviço irá servir.
-4-	Pesquisar – Você pode optar por descrever alguma característica do serviço nesse campo.
-5-	Pesquisar – Selecione para buscar o serviço. 
-6-	Limpar filtros – Apaga os filtros selecionados. 
+1. Órgão – Selecione qual órgão é o responsável pelo serviço que você está a procura.
+2. Grupo de serviços ¬¬– Aqui é centralizado os serviços pertencentes a um determinado grupo.
+3. Público alvo – Selecione qual é o publico alvo que o serviço irá servir.
+4. Pesquisar – Você pode optar por descrever alguma característica do serviço nesse campo.
+5. Pesquisar – Selecione para buscar o serviço. 
+6. Limpar filtros – Apaga os filtros selecionados. 
  
-Imagem 8: Novo processo.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Serviços que você possui permissão para abrir
 
-1-	Para criar um serviço você deve clicar sobre o nome do serviço que você deseja abrir, conforme o exemplo das imagens 10 e 11.
-2-	Saiba mais - você será redirecionado para a carta de serviço com mais informações;
-3-	Na imagem 9 - É possível marcar um serviço como favorito, selecione a estrela. Após você adicionar um serviço como favorito uma aba Favoritos é aberta acima da aba de serviços. 
+1. Para criar um serviço você deve clicar sobre o nome do serviço que você deseja abrir, conforme o exemplo das imagens 10 e 11.
+2. Saiba mais - você será redirecionado para a carta de serviço com mais informações;
+3. Na imagem 9 - É possível marcar um serviço como favorito, selecione a estrela. Após você adicionar um serviço como favorito uma aba Favoritos é aberta acima da aba de serviços. 
 Para remover dos Favoritos, você deve desmarcar a estrela.
 
- 
-      Imagem 9: Serviços favoritos.
-
- 
-
+Imagem 9: Serviços favoritos.
 Imagem 10: Serviços.
 
 Após você clicar sobre o nome de um determinado serviço, uma mensagem conforme a imagem 11 aparecerá na sua tela pedindo para você escolher se deseja abrir o serviço para outras pessoas ou não, caso queira abrir para terceiros você deverá informar os dados nos campos que apareceram logo abaixo da pergunta. Após escolher, clique em confirmar.
 
- 
 Imagem 11: Abrindo um processo.
-
 
 Após confirmar a criação do processo será aberta uma nova tela, você deverá preencher os campos necessários e clicar em CONFIRMAR para que o processo dê continuidade.
  
-
 Imagem 12: Abrindo um processo.
 
 Após criar o processo, preenche-lo e confirmá-lo, uma mensagem informando o número do protocolo do processo criado será mostrada.
@@ -147,32 +94,13 @@ Imagem 13: Protocolo do processo.
 Este protocolo é utilizado para localização do mesmo caso seja necessário. 
 A consulta pode ser feita no menu do sistema em meus processos, consulta de processos ou até mesmo nos filtros localizados na caixa de entrada, caixa de pendência ou bandeja de saída.
 
-
-
-
-
-
-
-
 No canto esquerdo da tela se encontra a opção Escritório, na qual é possível acessar 5 telas diferentes:
 Caixa de entrada, Caixa de pendências, Bandeja de saída, Meus processos e Consulta de processos.
-
 
  
 Imagem 14: Escritório
 
-
-
-
-
-
-
-
-
-
-
-
-Caixa de Entrada
+**# Caixa de Entrada**
 
 A caixa de entrada é o ambiente em que os processos que estão abertos ficam até serem executados, os processos serão mostrados na caixa de entrada do usuário que possuir permissão para executar ou para a pessoa que foi encaminhada o processo.	
 1-	Você pode realizar a busca de um determinado processo clicando na opção Filtros.
