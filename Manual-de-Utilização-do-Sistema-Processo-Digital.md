@@ -100,7 +100,7 @@ Para remover dos Favoritos, você deve desmarcar a estrela.
 
 Após você clicar sobre o nome de um determinado serviço, uma mensagem conforme a imagem 11 aparecerá na sua tela pedindo para você escolher se deseja abrir o serviço para outras pessoas ou não, caso queira abrir para terceiros você deverá informar os dados nos campos que apareceram logo abaixo da pergunta. Após escolher, clique em confirmar.
 
-![Abrindo-Processo.png](https://i.postimg.cc/sXgY3jPv/Abrindo-Processo.png)]<br/>
+![Abrindo-Processo.png](https://i.postimg.cc/sXgY3jPv/Abrindo-Processo.png)<br/>
 **Imagem 11: Abrindo um processo.**
 
 Após confirmar a criação do processo será aberta uma nova tela, você deverá preencher os campos necessários e clicar em CONFIRMAR para que o processo dê continuidade.
