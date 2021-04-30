@@ -9,23 +9,23 @@
 
 **Imagem 2: Correspondência.**
 
-2-	Na aba de despachos é possível consultar os dados do processo, o histórico de execução das atividades e também acessar a pasta digital do processo.  
+2. Na aba de despachos é possível consultar os dados do processo, o histórico de execução das atividades e também acessar a pasta digital do processo.  
 
-Imagem 3: Despachos.
+**Imagem 3: Despachos.**
 
-
-	Cabeçalho
-1-	Tipo de destino:
+1. Tipo de destino:
 Interno – O documento circulará internamente na PMB. 
 Externo – Este documento será enviado para pessoas externas físicas e/ou jurídicas.
-2-	Tipo de documento: 
-Quando o destino for interno:
-Memorando pessoal – Este memorando será enviado para todas as pessoas, (permite a seleção de várias) que forem selecionadas em "Servidor (es) de destino do memorando".
-Memorando – Este memorando será enviado para todas as secretarias que forem selecionadas em “Secretarias de destino do memorando” e será recebido por todas as pessoas dessas secretarias que têm o papel de receptor de correspondência.
+
+**Tipos de documentos **
+**Interno:**
+1. Memorando pessoal – Este será enviado para todas as pessoas, (permite a seleção de várias) que forem selecionadas em "Servidor (es) de destino do memorando".
+2. Memorando – Este memorando será enviado para todas as secretarias que forem selecionadas em “Secretarias de destino do memorando” e será recebido por todas as pessoas dessas secretarias que têm o papel de receptor de correspondência.
 Quando o destino for externo:
 Ata – Atas de reunião.
 Ofício – 
 Resolução – 
+
 
 3-	Objetivo – Essa opção só será mostrada quando o destino for interno.
 Comunicação – Este documento é meramente informativo.
