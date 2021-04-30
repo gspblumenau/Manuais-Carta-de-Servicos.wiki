@@ -60,6 +60,8 @@ Caso for conectar como servidor pela primeira vez, a seguinte tela irá aparecer
 
 Após o login ser concluído, você será redirecionado para a tela NOVO PROCESSO conforme a imagem abaixo:
 
+![Tela-Novo-Processo.png](https://i.postimg.cc/2yLp1fdx/Tela-Novo-Processo.png)
+
 Dentro desse ambiente é possível abrir processos desde que você possua a permissão necessária para executar.
 
 1. Filtros – Aqui você realize a busca de um ou mais processos.
@@ -67,6 +69,9 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 3. Serviços – Aqui você encontra todos os serviços que você possui permissão para abrir.
 4. Clicando nesse ícone é possível acessar a caixa de entrada. Ela é o ambiente em que os processos abertos ficam até serem executados.
 5. Caso precise solicitar um suporte você deverá clicar sobre o ícone de um fone de ouvidos. Confira se o e-mail e telefone estão corretos e descreva no campo Mensagem qual é a sua dúvida ou problema encontrado. Você pode adicionar arquivos clicando no campo Adicionar arquivos. Após preencher todos os campos necessários clique na opção Próximo. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
+
+![Solicita-Suporte.png](https://i.postimg.cc/vmXwjhH5/Solicita-Suporte.png)
+
 6. Clicando sobre o seu nome de usuário você pode acessar seu Perfil para realizar algumas alterações nos seus dados pessoais ou então realizar um Logout (Desconectar do sistema).
 
 # Filtrar processos disponíveis
@@ -78,6 +83,8 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 5. Pesquisar – Selecione para buscar o serviço. 
 6. Limpar filtros – Apaga os filtros selecionados. 
  
+![Filtrar-Processo-Disponivel.png](https://i.postimg.cc/DwkhbmM4/Filtrar-Processo-Disponivel.png)
+
 Serviços que você possui permissão para abrir
 
 1. Para criar um serviço você deve clicar sobre o nome do serviço que você deseja abrir, conforme o exemplo das imagens 10 e 11.
@@ -85,19 +92,25 @@ Serviços que você possui permissão para abrir
 3. Na imagem 9 - É possível marcar um serviço como favorito, selecione a estrela. Após você adicionar um serviço como favorito uma aba Favoritos é aberta acima da aba de serviços. 
 Para remover dos Favoritos, você deve desmarcar a estrela.
 
+![Favoritar-Servi-o.png](https://i.postimg.cc/BQ1s62MG/Favoritar-Servi-o.png)<br/>
 **Imagem 9: Serviços favoritos.**
+
+![Servi-os.png](https://i.postimg.cc/JzNL3mf6/Servi-os.png)<br/>
 **Imagem 10: Serviços.**
 
 Após você clicar sobre o nome de um determinado serviço, uma mensagem conforme a imagem 11 aparecerá na sua tela pedindo para você escolher se deseja abrir o serviço para outras pessoas ou não, caso queira abrir para terceiros você deverá informar os dados nos campos que apareceram logo abaixo da pergunta. Após escolher, clique em confirmar.
 
+![Abrindo-Processo.png](https://i.postimg.cc/sXgY3jPv/Abrindo-Processo.png)]<br/>
 **Imagem 11: Abrindo um processo.**
 
 Após confirmar a criação do processo será aberta uma nova tela, você deverá preencher os campos necessários e clicar em CONFIRMAR para que o processo dê continuidade.
- 
+
+![Abrindo-Processo2.png](https://i.postimg.cc/XJKY1dB5/Abrindo-Processo2.png)<br/>
 **Imagem 12: Abrindo um processo.**
 
 Após criar o processo, preenche-lo e confirmá-lo, uma mensagem informando o número do protocolo do processo criado será mostrada.
 
+[![Numero-Protocolo.png](https://i.postimg.cc/ZK60Wk5H/Numero-Protocolo.png)](https://postimg.cc/Ln6mWbfg)<br/>
 **Imagem 13: Protocolo do processo.**
 
 Este protocolo é utilizado para localização do mesmo caso seja necessário. 
@@ -105,11 +118,12 @@ A consulta pode ser feita no menu do sistema em meus processos, consulta de proc
 
 No canto esquerdo da tela se encontra a opção Escritório, na qual é possível acessar 5 telas diferentes:
 **Caixa de entrada, Caixa de pendências, Bandeja de saída, Meus processos e Consulta de processos.**
- 
+
+![Escrit-rio.png](https://i.postimg.cc/LXXFMPnw/Escrit-rio.png)
 **Imagem 14: Escritório**
 
 
-**# Caixa de Entrada**
+# **Caixa de Entrada**
 
 A caixa de entrada é o ambiente em que os processos que estão abertos ficam até serem executados, os processos serão mostrados na caixa de entrada do usuário que possuir permissão para executar ou para a pessoa que foi encaminhada o processo.	
 1. Você pode realizar a busca de um determinado processo clicando na opção Filtros.
@@ -117,6 +131,7 @@ A caixa de entrada é o ambiente em que os processos que estão abertos ficam at
 3. Executar: Ação usada para dar continuidade ao processo.
 4. Para realizar outra ação dentro do processo clique na opção Outras ações.
 
+![Caixa-Entrada.png](https://i.postimg.cc/Xvn0Qm3V/Caixa-Entrada.png)<br/>
 **Imagem 15: Caixa de entrada.**
  
 
@@ -127,6 +142,7 @@ A caixa de entrada é o ambiente em que os processos que estão abertos ficam at
 3. A opção LIMPAR FILTROS é usado quando você quer eliminar todas as informações que você incluiu na tela.
 4. Após você inserir as informações referentes ao processo, basta clicar na opção PESQUISAR.
 
+![Filtrar-Processo-Andamento.png](https://i.postimg.cc/nLR2WRN8/Filtrar-Processo-Andamento.png)<br/>
 **Imagem 16: Filtro de processos em andamento.**
 
 
@@ -134,11 +150,13 @@ A caixa de entrada é o ambiente em que os processos que estão abertos ficam at
 
 Quando selecionado a opção Outras ações, serão mostradas as seguintes opções: Mover, Histórico, Subprocessos, Comentários e Pasta digital.
 
+![Caixa-Entrada-Outras-A-es.png](https://i.postimg.cc/LXbK4sPX/Caixa-Entrada-Outras-A-es.png)<br/>
 **Imagem 17: Outras ações.**
 
 # Visualizar o Processo
 
 Ação usada para que o usuário consiga verificar os dados do processo, a pasta digital e também é possível conferir o histórico de atividades, possibilitando acessar os anexos, formulários e questionários.
+
 
 **Imagem 18: Visualizar processo. **
 
