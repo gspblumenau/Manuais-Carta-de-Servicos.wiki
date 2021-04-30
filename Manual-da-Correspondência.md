@@ -25,7 +25,7 @@ Externo – Este documento será enviado para pessoas externas físicas e/ou jur
 
 **Externo:**
 1. Ata – Atas de reunião.
-2. Ofício – 
+2. Ofício – Utilizado para solicitar, reivindicar, notificar ou comunicar formalmente sobre determinado tema.
 3. Resolução – 
 
 
