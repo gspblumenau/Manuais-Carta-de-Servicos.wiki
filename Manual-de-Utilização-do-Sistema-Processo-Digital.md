@@ -1,4 +1,4 @@
-![](https://ibb.co/BZPmW3V)
+![aa](https://ibb.co/BZPmW3V)
 O objetivo principal do uso do sistema é a eliminação do uso de papel e circulação física de documentos entre as Secretárias da Prefeitura de Blumenau.
 Para acessar o sistema o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
 
