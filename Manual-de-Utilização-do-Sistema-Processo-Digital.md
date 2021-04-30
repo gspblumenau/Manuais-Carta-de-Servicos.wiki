@@ -1,4 +1,3 @@
-![](https://i.postimg.cc/15cxCBxv/16197897906923403946659387407829.jpg)
 O objetivo principal do uso do sistema é a eliminação do uso de papel e circulação física de documentos entre as Secretárias da Prefeitura de Blumenau.
 Para acessar o sistema o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
 
@@ -13,7 +12,7 @@ Caso contrário, siga os seguintes passos:
 2. Informe seu **CPF**.
 3. Clique em **QUERO ME CADASTRAR**.
 
-**[IMAGEM]**
+![](https://i.postimg.cc/63Y43NVB/A025-E3-F5-20-D4-4-EFD-BA07-B0-A7-F779-C9-AE.jpg))
 
 **2° Etapa do Cadastro**
 
