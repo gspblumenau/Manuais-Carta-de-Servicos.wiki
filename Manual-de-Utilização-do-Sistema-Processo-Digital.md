@@ -37,7 +37,7 @@ Após realizar seu cadastro, um código e um link serão encaminhados para seu e
 ![4.png](https://i.postimg.cc/BQ7XBq2B/4.png)<br/>
 
 
-# Conectando no Sistema
+# CONECTANDO NO SISTEMA
 
 1. Selecione o tipo de autenticação para Pessoa física.
 2. Informe seu CPF.
@@ -70,7 +70,7 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 1. Filtros – Aqui você realize a busca de um ou mais processos.
 2. Escritório – Menu de opções dos seus processos.
 3. Serviços – Aqui você encontra todos os serviços que você possui permissão para abrir.
-4. Caixa de entrada - É o ambiente em que os processos abertos ficam até serem executados.
+4. Caixa de entrada – É o ambiente em que os processos abertos ficam até serem executados.
 
 ![Tela-Novo-Processo.png](https://i.postimg.cc/k5xwmFZg/Tela-Novo-Processo.png)
 
@@ -80,10 +80,7 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 ![Solicita-Suporte.png](https://i.postimg.cc/vmXwjhH5/Solicita-Suporte.png)<br/>
 
 
-6. Clicando sobre o seu nome de usuário você pode acessar seu Perfil para realizar algumas alterações nos seus dados pessoais ou então realizar um Logout (Desconectar do sistema).
-
-
-**Filtrar processos disponíveis**
+### FILTRAR PROCESSOS DISPONÍVEIS
 
 1. Órgão – Selecione qual órgão é o responsável pelo serviço que você está a procura.
 2. Grupo de serviços – Aqui é centralizado os serviços pertencentes a um determinado grupo.
@@ -95,16 +92,19 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 ![Filtrar-Processo-Disponivel.png](https://i.postimg.cc/DwkhbmM4/Filtrar-Processo-Disponivel.png)<br/>
 
 
-Serviços que você possui permissão para abrir
+### SERVIÇOES QUE VOCÊ POSSUI PERMISSÃO PRA ABRIR
 
-1. Para criar um serviço você deve clicar sobre o nome do serviço que você deseja abrir.
-2. Saiba mais - você será redirecionado para a carta de serviço com mais informações;
-3. Estrela de Favoritos - É possível marcar um serviço como favorito, selecione a estrela. Após adicionar um serviço como favorito uma aba Favoritos é aberta acima da aba de serviços. Para remover dos Favoritos, você deve desmarcar a estrela.
-
-![Favoritar-Servi-o.png](https://i.postimg.cc/BQ1s62MG/Favoritar-Servi-o.png)<br/>
-
+1. Abrir serviço – Clique no nome desejado.
+2. Saiba mais – Irá abrir a carta de serviço com mais informações;
+3. Estrela – Selecione a estrela para marcar como favorito. 
 
 ![Servi-os.png](https://i.postimg.cc/JzNL3mf6/Servi-os.png)<br/>
+
+
+Após adicionar um serviço como favorito, uma aba Favoritos é aberta acima da aba de Serviços. 
+Para remover dos Favoritos, você deve desmarcar a estrela.
+
+![Favoritar-Servi-o.png](https://i.postimg.cc/BQ1s62MG/Favoritar-Servi-o.png)<br/>
 
 
 Após você clicar sobre o nome de um determinado serviço, uma mensagem conforme a imagem 11 aparecerá na sua tela pedindo para você escolher se deseja abrir o serviço para outras pessoas ou não, caso queira abrir para terceiros você deverá informar os dados nos campos que apareceram logo abaixo da pergunta. Após escolher, clique em confirmar.
