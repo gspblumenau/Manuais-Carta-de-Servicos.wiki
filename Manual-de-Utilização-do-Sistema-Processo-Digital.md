@@ -12,7 +12,7 @@ Siga os seguintes passos para cadastro:
 2. Informe seu **CPF**.
 3. Clique em **QUERO ME CADASTRAR**.
 
-([![1.png](https://i.postimg.cc/W1Dt9QnL/1.png)
+![1.png](https://i.postimg.cc/W1Dt9QnL/1.png)
 
 **2° Etapa do Cadastro**
 
