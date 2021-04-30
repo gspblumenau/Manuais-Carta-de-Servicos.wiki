@@ -20,7 +20,8 @@ Após acessar o link acima você será redirecionado para uma tela de autentica�
 3. Informe seu número de celular.
 4. Confirme o seu cadastro.
 
-**[IMAGEM]**
+![2.png](https://i.postimg.cc/4NxYcKH3/2.png)
+![3.png](https://i.postimg.cc/5ynjGJT1/3.png)
 
 Após realizar seu cadastro, um código e um link serão encaminhados para seu e-mail, para então cadastrar uma senha de acesso.
 
@@ -30,7 +31,8 @@ Após realizar seu cadastro, um código e um link serão encaminhados para seu e
 2. Insira uma senha e realize a confirmação dela.
 3. Após autenticação, seu usuário estará disponível para se conectar no sistema.
 
-**[IMAGEM]**
+![4.png](https://i.postimg.cc/BQ7XBq2B/4.png)
+
 
 # Conectando no Sistema
 
