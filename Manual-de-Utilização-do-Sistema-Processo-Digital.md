@@ -157,7 +157,7 @@ Quando selecionado a opção Outras ações, serão mostradas as seguintes opç�
 
 Ação usada para que o usuário consiga verificar os dados do processo, a pasta digital e também é possível conferir o histórico de atividades, possibilitando acessar os anexos, formulários e questionários.
 
-
+![Visualizar-Processo.png](https://i.postimg.cc/8zVkjWN9/Visualizar-Processo.png)<br/>
 **Imagem 18: Visualizar processo. **
 
 # Mover Processo
@@ -165,6 +165,7 @@ Ação usada para que o usuário consiga verificar os dados do processo, a pasta
 Essa opção só será visível nas ações da caixa de entrada, porque ela permite o usuário mover o processo para a caixa de pendências até que o processo seja executado ou então até que se encerre o prazo definido para que o processo volte para a caixa de entrada.
 Será necessário informar a data do prazo de arquivo e confirmar se deseja mover o processo para a caixa de pendências.
 
+![Mover-Processo.png](https://i.postimg.cc/qMWhQz0x/Mover-Processo.png)<br/>
 **Imagem 19: Mover processo.**
 
 # Histórico do Processo
@@ -176,47 +177,56 @@ No histórico do processo o usuário pode consultar de forma mais detalhada os d
 4. Ver diagrama.
 5. Acessar Pasta Digital.
  
+![Hist-rico.png](https://i.postimg.cc/636yTZLt/Hist-rico.png)<br/>
 **Imagem 20: Histórico do processo. **
 
 # Relatório Sintético
 
 É um resumo gerencial das atividades, mostrando apenas as atividades realizadas pelo usuário.
 
+![Relatorio-Sintetico.png](https://i.postimg.cc/nhvzk23n/Relatorio-Sintetico.png)<br/>
 **Imagem 21: Relatório sintético.**
 
 # Relatório Analítico
 
 É um relatório detalhado, mostrando todas as atividades que foram executadas dentro do processo.
 
+![Relatorio-Analitico.png](https://i.postimg.cc/wB2BKvKP/Relatorio-Analitico.png)<br/>
 **Imagem 22: Relatório analítico.**
  
 # Relatório de Divisão do Tempo
 
 É um relatório que permite conferir o tempo gasto por cada entidade na tramitação do processo.
 
+![Relatorio-Divisao-Tempo.png](https://i.postimg.cc/Bbk6hVWn/Relatorio-Divisao-Tempo.png)<br/>
 **Imagem 23: Relatório de divisão do tempo.**
 
 # Ver Diagrama
 
 O diagrama é uma representação visual estruturada e simplificada do processo que foi ou está sendo executado. Você pode visualizar o fluxo das atividades do processo clicando no ícone de start conforme mostrado na imagem abaixo.
 
+![Ver-Diagrama.png](https://i.postimg.cc/tC6CqDQF/Ver-Diagrama.png)<br/>
 **Imagem 24: Ver diagrama.**
  
 # Subprocesso do Processo
 
 Consiste no conjunto de atividades dentro do processo, ao lado das informações do subprocesso se encontra a opção selecione uma ação, na qual possui as opções de visualizar o histórico e adicionar ou visualizar algum comentário.
-Imagem 25: Subprocesso do processo.
+
+![Subprocesso-Processo.png](https://i.postimg.cc/qvfqySXm/Subprocesso-Processo.png)<br/>
+**Imagem 25: Subprocesso do processo.**
 
 # Comentários do Processo
 
 Aqui se encontram todos os comentários realizados no processo, e caso necessário adicionar mais algum, faça na caixa de texto e clique em adicionar comentário. O comentário foi salvo junto na lista de comentários do processo.
 
+![Comentario-Processo.png](https://i.postimg.cc/brBG7vn8/Comentario-Processo.png)<br/>
 **Imagem 26: Comentários do processo.**
  
 # Pasta Digital do Processo
 
 Onde é possível verificar todos os documentos que foram gerados dentro do processo.
- 
+
+![Pasta-Digital.png](https://i.postimg.cc/mZJgWJqb/Pasta-Digital.png)<br/>
 **Imagem 27: Pasta digital.**
 
 # Executar o Processo
@@ -224,7 +234,8 @@ Onde é possível verificar todos os documentos que foram gerados dentro do proc
 Opção que esta visível somente na caixa de entrada ou caixa de pendências. Ela permite dar continuidade na execução na atividade pendente do processo. Quando escolhida essa opção, uma nova tela será aberta na qual irá possuir um formulário ou um questionário, para que seja preenchido e concluído pelo usuário.
 
 Após preencher os campos presentes no formulário/questionário você deve concluir a atividade, para concluir essa atividade você deve selecionar a opção SIM.
- 
+
+![Executar-Processo.png](https://i.postimg.cc/XJnyFm3M/Executar-Processo.png)<br/>
 **Imagem 28 Executar processo.**
  
 
@@ -236,6 +247,7 @@ Após preencher os campos presentes no formulário/questionário você deve conc
 3- Executar: Ação usada para dar continuidade ao processo.
 4- Para realizar outra ação dentro do processo clique na opção Outras ações.
 
+![Caixa-Pendencia.png](https://i.postimg.cc/rmgR9jFD/Caixa-Pendencia.png)<br/>
 **Imagem 29: Caixa de pendências.**
 
 
@@ -246,6 +258,7 @@ Na bandeja de saída é possível verificar todos os processos que foram executa
 2. Caso queira visualizar alguma informação do processo clique em Visualizar. 
 3. Para realizar outra ação dentro do processo clique na opção Outras ações.
 
+![Bandeja-Saida.png](https://i.postimg.cc/0ym64PyR/Bandeja-Saida.png)<br/>
 **Imagem 30: Bandeja de saída.**
  
 **Filtrando um Processo da bandeja de saída.**
@@ -255,6 +268,7 @@ Na bandeja de saída é possível verificar todos os processos que foram executa
 3. A opção LIMPAR FILTROS é usado quando você quer eliminar todas as informações que você incluiu na tela.
 4. Após você inserir as informações referentes ao processo, basta clicar na opção PESQUISAR.
 
+![Filtrar-Processo-Bandeja-Saida.png](https://i.postimg.cc/N06HKY37/Filtrar-Processo-Bandeja-Saida.png)<br/>
 **Imagem 31: Filtro de processos da bandeja de saída.**
 
 **Meus Processos**
@@ -265,6 +279,7 @@ Na bandeja de saída é possível verificar todos os processos que foram executa
 3-	Caso queira visualizar alguma informação do processo clique em Visualizar.
 4-	Para realizar outra ação dentro do processo clique na opção Outras ações.
 
+![Meus-Processos.png](https://i.postimg.cc/zDcVXVLY/Meus-Processos.png)<br/>
 **Imagem 32: Meus processos.**
 
 **Consulta de Processos**
@@ -283,6 +298,7 @@ Caso queira consultar determinado processo que esse usuário tenha participado v
  Para realizar a consulta clique em PESQUISAR.
 X - Para apagar as informações que você incluiu nos campos acima clique em LIMPAR FILTROS.
 
+![Consulta-Processos.png](https://i.postimg.cc/rynt0fPb/Consulta-Processos.png)<br/>
 **Imagem 33: Consulta de processos. **
 
 
