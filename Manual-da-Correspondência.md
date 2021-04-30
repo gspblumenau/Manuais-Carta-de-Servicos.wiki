@@ -13,7 +13,7 @@
 
 **Imagem 3: Despachos.**
 
-1. Tipo de destino:
+**Tipo de destino:**
 Interno – O documento circulará internamente na PMB. 
 Externo – Este documento será enviado para pessoas externas físicas e/ou jurídicas.
 
@@ -29,18 +29,17 @@ Externo – Este documento será enviado para pessoas externas físicas e/ou jur
 3. Resolução – 
 
 
-3-	Objetivo – Essa opção só será mostrada quando o destino for interno.
-Comunicação – Este documento é meramente informativo.
-Solicitação – Este documento solicita algo de um servidor ou secretaria e espera uma resposta.
+**Objetivo** – (Essa opção só será mostrada quando o destino for interno).
+1. Comunicação – É um documento informativo.
+2. Solicitação – É um documento que solicita algo de um servidor ou secretaria e espera uma resposta.
 
-4-	Síntese – Por padrão o campo já vem preenchido conforme a imagem 4, mas caso necessário você pode alterar a síntese e descrever conforme achar necessário.
+**Síntese - Informar o assunto da Correspondência. **
 
+**Imagem 4: Cabeçalho.**
 
-Imagem 4: Cabeçalho.
-
-	Redação
-1-	Redija o texto dentro desse campo editor conforme a sua necessidade.
-2-	Em anexos é possível adicionar um ou mais arquivos dês de que o tamanho máximo seja de 35 MB.
+**Redação**
+1. Redija o texto dentro desse campo editor conforme a sua necessidade.
+2. Em anexos é possível adicionar um ou mais arquivos dês de que o tamanho máximo seja de 35 MB.
 
 
 Imagem 5: Redação.
