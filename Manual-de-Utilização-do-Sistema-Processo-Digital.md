@@ -108,19 +108,18 @@ Para remover dos Favoritos, você deve desmarcar a estrela.
 ![Favoritar-Servi-o.png](https://i.postimg.cc/BQ1s62MG/Favoritar-Servi-o.png)<br/>
 
 
-## ABERTURA DE PROCESSO PARA TERCEIROS
+### ABERTURA DE PROCESSO PARA TERCEIROS
 Ao selecionar um serviço essa imagem abaixo aparecerá na tela, informe se você deseja abrir o serviço para outra pessoa ou não.
 Se for aberto para terceiro, informe na tela seguinte os dados do terceiro.
 
 ![Abrindo-Processo.png](https://i.postimg.cc/sXgY3jPv/Abrindo-Processo.png)<br/>
 
-## ABRINDO UM PROCESSO
-Após confirmar a criação do processo será aberta uma nova tela, você deverá preencher os campos necessários e clicar em CONFIRMAR para que o processo dê continuidade.
+### ABRINDO UM PROCESSO
+No processo escolhido, você deverá preencher os campos necessários e clicar em **CONFIRMAR** para que o processo continue.
 
 ![Abrindo-Processo2.png](https://i.postimg.cc/XJKY1dB5/Abrindo-Processo2.png)<br/>
-**Imagem 12: Abrindo um processo.**
 
-Após criar o processo, preenche-lo e confirmá-lo, uma mensagem informando o número do protocolo do processo criado será mostrada.
+Uma mensagem com o número do protocolo do processo criado será mostrada.
 
 [![Numero-Protocolo.png](https://i.postimg.cc/ZK60Wk5H/Numero-Protocolo.png)](https://postimg.cc/Ln6mWbfg)<br/>
 **Imagem 13: Protocolo do processo.**
