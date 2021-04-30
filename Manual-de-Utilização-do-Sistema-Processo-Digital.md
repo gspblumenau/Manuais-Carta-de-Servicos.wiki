@@ -75,7 +75,8 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 ![Tela-Novo-Processo.png](https://i.postimg.cc/k5xwmFZg/Tela-Novo-Processo.png)
 
 
-5. Caso precise solicitar um suporte você deverá clicar sobre o ícone de um fone de ouvidos. Confira se o e-mail e telefone estão corretos e descreva no campo Mensagem qual é a sua dúvida ou problema encontrado. Você pode adicionar arquivos clicando no campo Adicionar arquivos. Após preencher todos os campos necessários clique na opção Próximo. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
+5. Suporte - Clique sobre o ícone de um fone de ouvidos.
+Confira se o e-mail e telefone estão corretos e descreva no campo **Mensagem** qual é a sua dúvida ou problema encontrado. Em **Adicionar arquivos** você inclui documentos ou imagens. Após preencher todos os campos necessários clique na opção **Próximo**. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
 
 ![Solicita-Suporte.png](https://i.postimg.cc/vmXwjhH5/Solicita-Suporte.png)<br/>
 
