@@ -13,7 +13,7 @@ Caso contrário, siga os seguintes passos:
 2. Informe seu **CPF**.
 3. Clique em **QUERO ME CADASTRAR**.
 
-**[https://ibb.co/BZPmW3V]**
+**[IMAGEM]**
 
 **2° Etapa do Cadastro**
 
