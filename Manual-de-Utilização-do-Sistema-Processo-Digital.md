@@ -40,14 +40,19 @@ Após realizar seu cadastro, um código e um link serão encaminhados para seu e
 2. Informe seu CPF.
 3. Informe sua senha.
 4. Clique em entrar.
-**[IMAGEM]**
+
+![5.png](https://i.postimg.cc/MphHgdPc/5.png)
 
 Quando você clicar em entrar você pode escolher se deseja entrar como servidor ou cidadão:
-**[IMAGEM]**
-1. Para entrar como servidor.
-2. Para entrar como cidadão.
 
-Caso for conectar como servidor, a seguinte tela irá aparecer:
+1. Para entrar como cidadão.
+2. Para entrar como servidor.
+
+![6.png](https://i.postimg.cc/RCR3q1F8/6.png)
+
+Caso for conectar como servidor pela primeira vez, a seguinte tela irá aparecer:
+
+![7-PRIMEIRO-LOGIN-SERVIDOR.png](https://i.postimg.cc/g08jp8Qg/7-PRIMEIRO-LOGIN-SERVIDOR.png)
 
 1. Marque a caixa caso queira utilizar o mesmo e-mail do perfil.
 2. Informe seu e-mail e realize a confirmação dele.
