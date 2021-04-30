@@ -72,7 +72,7 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 3. Serviços – Aqui você encontra todos os serviços que você possui permissão para abrir.
 4. Caixa de entrada - É o ambiente em que os processos abertos ficam até serem executados.
 
-![Tela-Novo-Processo.png](https://i.postimg.cc/2yLp1fdx/Tela-Novo-Processo.png)<br/>
+![Tela-Novo-Processo.png](https://i.postimg.cc/k5xwmFZg/Tela-Novo-Processo.png)
 
 
 5. Caso precise solicitar um suporte você deverá clicar sobre o ícone de um fone de ouvidos. Confira se o e-mail e telefone estão corretos e descreva no campo Mensagem qual é a sua dúvida ou problema encontrado. Você pode adicionar arquivos clicando no campo Adicionar arquivos. Após preencher todos os campos necessários clique na opção Próximo. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
