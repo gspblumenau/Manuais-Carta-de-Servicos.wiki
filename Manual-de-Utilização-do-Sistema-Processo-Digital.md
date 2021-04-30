@@ -37,7 +37,7 @@ Após realizar seu cadastro, um código e um link serão encaminhados para seu e
 ![4.png](https://i.postimg.cc/BQ7XBq2B/4.png)<br/>
 
 
-# CONECTANDO NO SISTEMA
+# ACESSO AO SISTEMA
 
 1. Selecione o tipo de autenticação para Pessoa física.
 2. Informe seu CPF.
