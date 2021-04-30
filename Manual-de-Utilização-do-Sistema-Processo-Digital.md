@@ -37,7 +37,7 @@ Após realizar seu cadastro, um código e um link serão encaminhados para seu e
 ![4.png](https://i.postimg.cc/BQ7XBq2B/4.png)<br/>
 
 
-# ACESSO AO SISTEMA
+# LOGIN NO SISTEMA
 
 1. Selecione o tipo de autenticação para Pessoa física.
 2. Informe seu CPF.
@@ -93,7 +93,7 @@ Confira se o e-mail e telefone estão corretos e descreva no campo **Mensagem** 
 ![Filtrar-Processo-Disponivel.png](https://i.postimg.cc/DwkhbmM4/Filtrar-Processo-Disponivel.png)<br/>
 
 
-### SERVIÇOES QUE VOCÊ POSSUI PERMISSÃO PRA ABRIR
+### SERVIÇOES DISPONÍVEIS PRA ABRIR
 
 1. Abrir serviço – Clique no nome desejado.
 2. Saiba mais – Irá abrir a carta de serviço com mais informações;
@@ -108,11 +108,13 @@ Para remover dos Favoritos, você deve desmarcar a estrela.
 ![Favoritar-Servi-o.png](https://i.postimg.cc/BQ1s62MG/Favoritar-Servi-o.png)<br/>
 
 
-Após você clicar sobre o nome de um determinado serviço, uma mensagem conforme a imagem 11 aparecerá na sua tela pedindo para você escolher se deseja abrir o serviço para outras pessoas ou não, caso queira abrir para terceiros você deverá informar os dados nos campos que apareceram logo abaixo da pergunta. Após escolher, clique em confirmar.
+## ABERTURA DE PROCESSO PARA TERCEIROS
+Ao selecionar um serviço essa imagem abaixo aparecerá na tela, informe se você deseja abrir o serviço para outra pessoa ou não.
+Se for aberto para terceiro, informe na tela seguinte os dados do terceiro.
 
 ![Abrindo-Processo.png](https://i.postimg.cc/sXgY3jPv/Abrindo-Processo.png)<br/>
-**Imagem 11: Abrindo um processo.**
 
+## ABRINDO UM PROCESSO
 Após confirmar a criação do processo será aberta uma nova tela, você deverá preencher os campos necessários e clicar em CONFIRMAR para que o processo dê continuidade.
 
 ![Abrindo-Processo2.png](https://i.postimg.cc/XJKY1dB5/Abrindo-Processo2.png)<br/>
