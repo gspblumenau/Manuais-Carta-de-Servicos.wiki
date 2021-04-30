@@ -17,14 +17,16 @@
 Interno – O documento circulará internamente na PMB. 
 Externo – Este documento será enviado para pessoas externas físicas e/ou jurídicas.
 
-**Tipos de documentos **
+**Tipos de documentos**
+
 **Interno:**
-1. Memorando pessoal – Este será enviado para todas as pessoas, (permite a seleção de várias) que forem selecionadas em "Servidor (es) de destino do memorando".
-2. Memorando – Este memorando será enviado para todas as secretarias que forem selecionadas em “Secretarias de destino do memorando” e será recebido por todas as pessoas dessas secretarias que têm o papel de receptor de correspondência.
-Quando o destino for externo:
-Ata – Atas de reunião.
-Ofício – 
-Resolução – 
+1. Memorando pessoal – Este será enviado para todas as pessoas que forem selecionadas em "Servidor(es) de destino do memorando".
+2. Memorando – Este será enviado para todas as secretarias que forem selecionadas em “Secretarias de destino do memorando” e será recebido por todas as pessoas dessas secretarias que têm o papel de receptor de correspondência.
+
+**Externo:**
+1. Ata – Atas de reunião.
+2. Ofício – 
+3. Resolução – 
 
 
 3-	Objetivo – Essa opção só será mostrada quando o destino for interno.
