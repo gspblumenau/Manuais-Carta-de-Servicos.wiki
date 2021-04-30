@@ -11,7 +11,8 @@ Após acessar o link acima você será redirecionado para uma tela de autentica�
 2. Informe seu **CPF**.
 3. Clique em **QUERO ME CADASTRAR**.
 
-![1.png](https://i.postimg.cc/W1Dt9QnL/1.png)
+![1.png](https://i.postimg.cc/W1Dt9QnL/1.png)<br/>
+**Imagem 1: Etapa de cadastro.**
 
 **2° Etapa do Cadastro**
 
@@ -20,8 +21,9 @@ Após acessar o link acima você será redirecionado para uma tela de autentica�
 3. Informe seu número de celular.
 4. Confirme o seu cadastro.
 
-![2.png](https://i.postimg.cc/4NxYcKH3/2.png)
-![3.png](https://i.postimg.cc/5ynjGJT1/3.png)
+![2.png](https://i.postimg.cc/4NxYcKH3/2.png)<br/>
+![3.png](https://i.postimg.cc/5ynjGJT1/3.png)<br/>
+Imagem 2: Etapa de cadastro.
 
 Após realizar seu cadastro, um código e um link serão encaminhados para seu e-mail, para então cadastrar uma senha de acesso.
 
@@ -31,8 +33,8 @@ Após realizar seu cadastro, um código e um link serão encaminhados para seu e
 2. Insira uma senha e realize a confirmação dela.
 3. Após autenticação, seu usuário estará disponível para se conectar no sistema.
 
-![4.png](https://i.postimg.cc/BQ7XBq2B/4.png)
-
+![4.png](https://i.postimg.cc/BQ7XBq2B/4.png)<br/>
+Imagem 3: Etapa de cadastro.
 
 # Conectando no Sistema
 
@@ -41,18 +43,21 @@ Após realizar seu cadastro, um código e um link serão encaminhados para seu e
 3. Informe sua senha.
 4. Clique em entrar.
 
-![5.png](https://i.postimg.cc/MphHgdPc/5.png)
+![5.png](https://i.postimg.cc/MphHgdPc/5.png)<br/>
+Imagem 4: Etapa de login.
 
 Quando você clicar em entrar você pode escolher se deseja entrar como servidor ou cidadão:
 
 1. Para entrar como cidadão.
 2. Para entrar como servidor.
 
-![6.png](https://i.postimg.cc/RCR3q1F8/6.png)
+![6.png](https://i.postimg.cc/RCR3q1F8/6.png)<br/>
+Imagem 5: Etapa de login.
 
 Caso for conectar como servidor pela primeira vez, a seguinte tela irá aparecer:
 
-![7-PRIMEIRO-LOGIN-SERVIDOR.png](https://i.postimg.cc/g08jp8Qg/7-PRIMEIRO-LOGIN-SERVIDOR.png)
+![7-PRIMEIRO-LOGIN-SERVIDOR.png](https://i.postimg.cc/g08jp8Qg/7-PRIMEIRO-LOGIN-SERVIDOR.png)<br/>
+Imagem 6: Etapa de login.
 
 1. Marque a caixa caso queira utilizar o mesmo e-mail do perfil.
 2. Informe seu e-mail e realize a confirmação dele.
@@ -60,7 +65,8 @@ Caso for conectar como servidor pela primeira vez, a seguinte tela irá aparecer
 
 Após o login ser concluído, você será redirecionado para a tela NOVO PROCESSO conforme a imagem abaixo:
 
-![Tela-Novo-Processo.png](https://i.postimg.cc/2yLp1fdx/Tela-Novo-Processo.png)
+![Tela-Novo-Processo.png](https://i.postimg.cc/2yLp1fdx/Tela-Novo-Processo.png)<br/>
+Imagem 7: Tela de início - Novo processo.
 
 Dentro desse ambiente é possível abrir processos desde que você possua a permissão necessária para executar.
 
@@ -70,7 +76,7 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 4. Clicando nesse ícone é possível acessar a caixa de entrada. Ela é o ambiente em que os processos abertos ficam até serem executados.
 5. Caso precise solicitar um suporte você deverá clicar sobre o ícone de um fone de ouvidos. Confira se o e-mail e telefone estão corretos e descreva no campo Mensagem qual é a sua dúvida ou problema encontrado. Você pode adicionar arquivos clicando no campo Adicionar arquivos. Após preencher todos os campos necessários clique na opção Próximo. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
 
-![Solicita-Suporte.png](https://i.postimg.cc/vmXwjhH5/Solicita-Suporte.png)
+![Solicita-Suporte.png](https://i.postimg.cc/vmXwjhH5/Solicita-Suporte.png)<br/>
 
 6. Clicando sobre o seu nome de usuário você pode acessar seu Perfil para realizar algumas alterações nos seus dados pessoais ou então realizar um Logout (Desconectar do sistema).
 
@@ -83,7 +89,7 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 5. Pesquisar – Selecione para buscar o serviço. 
 6. Limpar filtros – Apaga os filtros selecionados. 
  
-![Filtrar-Processo-Disponivel.png](https://i.postimg.cc/DwkhbmM4/Filtrar-Processo-Disponivel.png)
+![Filtrar-Processo-Disponivel.png](https://i.postimg.cc/DwkhbmM4/Filtrar-Processo-Disponivel.png)<br/>
 
 Serviços que você possui permissão para abrir
 
