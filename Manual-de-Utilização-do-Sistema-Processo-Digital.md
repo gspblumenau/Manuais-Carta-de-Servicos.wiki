@@ -114,55 +114,56 @@ Se for aberto para terceiro, informe na tela seguinte os dados do terceiro.
 
 ![Abrindo-Processo.png](https://i.postimg.cc/sXgY3jPv/Abrindo-Processo.png)<br/>
 
+
 ### ABRINDO UM PROCESSO
 No processo escolhido, você deverá preencher os campos necessários e clicar em **CONFIRMAR** para que o processo continue.
 
 ![Abrindo-Processo2.png](https://i.postimg.cc/XJKY1dB5/Abrindo-Processo2.png)<br/>
 
+
 Uma mensagem com o número do protocolo do processo criado será mostrada.
 
 [![Numero-Protocolo.png](https://i.postimg.cc/ZK60Wk5H/Numero-Protocolo.png)](https://postimg.cc/Ln6mWbfg)<br/>
-**Imagem 13: Protocolo do processo.**
 
-Este protocolo é utilizado para localização do mesmo caso seja necessário. 
-A consulta pode ser feita no menu do sistema em meus processos, consulta de processos ou até mesmo nos filtros localizados na caixa de entrada, caixa de pendência ou bandeja de saída.
 
-No canto esquerdo da tela se encontra a opção Escritório, na qual é possível acessar 5 telas diferentes:
+No canto superior esquerdo da tela se encontra a opção Escritório, na qual é possível acessar 5 telas diferentes:
 **Caixa de entrada, Caixa de pendências, Bandeja de saída, Meus processos e Consulta de processos.**
 
+A consulta dos protocolos pode ser feita no menu do sistema em **Meus Processos**, **Consulta de processos** ou nos filtros localizados na **Caixa de entrada**, **Caixa de pendência** ou **Bandeja de saída**.
+
 ![Escrit-rio.png](https://i.postimg.cc/LXXFMPnw/Escrit-rio.png)
-**Imagem 14: Escritório**
 
 
-# **Caixa de Entrada**
 
-A caixa de entrada é o ambiente em que os processos que estão abertos ficam até serem executados, os processos serão mostrados na caixa de entrada do usuário que possuir permissão para executar ou para a pessoa que foi encaminhada o processo.	
-1. Você pode realizar a busca de um determinado processo clicando na opção Filtros.
-2. Caso queira visualizar alguma informação do processo clique em Visualizar.
-3. Executar: Ação usada para dar continuidade ao processo.
-4. Para realizar outra ação dentro do processo clique na opção Outras ações.
+## CAIXA DE ENTRADA
+
+A caixa de entrada é o ambiente em que os processos que estão abertos ficam até serem executados, os processos serão mostrados na caixa de entrada do usuário que possuir permissão para executar ou para a pessoa que foi encaminhada o processo.
+	
+1. Filtros - Você pode realizar a busca de um determinado processo.
+2. Visualizar - Alguma informação do processo.
+3. Executar - Ação usada para dar continuidade ao processo.
+4. Outras ações - Para realizar outra ação dentro do processo.
 
 ![Caixa-Entrada.png](https://i.postimg.cc/Xvn0Qm3V/Caixa-Entrada.png)<br/>
-**Imagem 15: Caixa de entrada.**
+
  
 
-**Filtrando um Processo em Andamento**
+### FILTRANDO UM PROCESSO EM ANDAMENTO
 
-1. Você pode selecionar qual o processo que você deseja filtrar.
-2. Estes campos permitem você informar qualquer informação referente ao processo que deseja buscar.
-3. A opção LIMPAR FILTROS é usado quando você quer eliminar todas as informações que você incluiu na tela.
-4. Após você inserir as informações referentes ao processo, basta clicar na opção PESQUISAR.
+1. Processo - Você pode selecionar qual o processo que você deseja filtrar.
+2. Campos - Aqui você pode informar qualquer informação referente ao processo que deseja buscar.
+3. LIMPAR FILTROS - É usado quando você quer eliminar todas as informações que você incluiu na tela.
+4. PESQUISAR - Após você inserir as informações referentes ao processo, clique na opção.
 
 ![Filtrar-Processo-Andamento.png](https://i.postimg.cc/nLR2WRN8/Filtrar-Processo-Andamento.png)<br/>
-**Imagem 16: Filtro de processos em andamento.**
 
 
-# Outras Ações do Processo.
+### OUTRAS AÇÕES 
 
-Quando selecionado a opção Outras ações, serão mostradas as seguintes opções: Mover, Histórico, Subprocessos, Comentários e Pasta digital.
+Conforme imagem abaixo, essas são as seguintes opções: **Mover**, **Histórico**, **Subprocessos**, **Comentários**e **Pasta digital**.
 
 ![Caixa-Entrada-Outras-A-es.png](https://i.postimg.cc/LXbK4sPX/Caixa-Entrada-Outras-A-es.png)<br/>
-**Imagem 17: Outras ações.**
+
 
 # Visualizar o Processo
 
