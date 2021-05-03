@@ -93,7 +93,7 @@ Confira se o e-mail e telefone estão corretos e descreva no campo **Mensagem** 
 ![Filtrar-Processo-Disponivel.png](https://i.postimg.cc/DwkhbmM4/Filtrar-Processo-Disponivel.png)<br/>
 
 
-### SERVIÇOS DISPONÍVEIS PRA ABRIR
+### SERVIÇOS DISPONÍVEIS PARA ABRIR
 
 1. Abrir serviço – Clique no nome desejado.
 2. Saiba mais – Irá abrir a carta de serviço com mais informações;
@@ -129,9 +129,10 @@ Uma mensagem com o número do protocolo do processo criado será mostrada.
 ## MENU DO SISTEMA
 
 No canto superior esquerdo da tela se encontra a opção **Escritório**, na qual é possível acessar 5 telas diferentes:
+
 **Caixa de entrada, Caixa de pendências, Bandeja de saída, Meus processos e Consulta de processos.**
 
-A consulta dos protocolos pode ser feita no menu do sistema em **Meus Processos**, **Consulta de processos** ou nos filtros localizados na **Caixa de entrada**, **Caixa de pendência** ou **Bandeja de saída**.
+A consulta dos protocolos pode ser feita no menu do sistema em **Meus processos**, **Consulta de processos** ou nos filtros localizados na **Caixa de entrada**, **Caixa de pendência** ou **Bandeja de saída**.
 
 ![Escrit-rio.png](https://i.postimg.cc/LXXFMPnw/Escrit-rio.png)
 
@@ -162,7 +163,7 @@ A caixa de entrada é o ambiente em que os processos que estão abertos ficam at
 
 ### OUTRAS AÇÕES 
 
-Conforme imagem abaixo, essas são as seguintes opções: **Mover**, **Histórico**, **Subprocessos**, **Comentários**e **Pasta digital**.
+Conforme imagem abaixo, essas são as seguintes opções: **Mover**, **Histórico**, **Subprocessos**, **Comentários** e **Pasta digital**.
 
 ![Caixa-Entrada-Outras-A-es.png](https://i.postimg.cc/LXbK4sPX/Caixa-Entrada-Outras-A-es.png)<br/>
 
@@ -176,15 +177,15 @@ Ação usada para verificar os dados do processo. Na pasta digital é possível 
 
 ### MOVER PROCESSO
 
-Opção visível somente nas ações da caixa de entrada, porque ela permite o usuário mover o processo para a caixa de pendências até que o processo seja executado ou então até que se encerre o prazo definido para que o processo volte para a caixa de entrada.
-Será necessário informar a data do prazo de arquivo e confirmar se deseja mover o processo para a caixa de pendências.
+Ação possível somente na caixa de entrada. Permite mover o processo para a **Caixa de pendências** até que o processo seja executado ou até que se encerre o prazo definido selecionado e o processo volte para a caixa de entrada.
+É necessário informar a data do prazo de arquivo e confirmar se deseja mover o processo para a caixa de pendências.
 
 ![Mover-Processo.png](https://i.postimg.cc/qMWhQz0x/Mover-Processo.png)<br/>
 
 
 ### HISTÓRICO DO PROCESSO
 
-No histórico do processo o usuário pode consultar de forma mais detalhada os dados do processo, as tarefas que foram concluídas ou estão pendentes e também é possível consultar outras informações do processo como:
+Você pode consultar o processo de forma detalhada, as tarefas que foram concluídas ou estão pendentes e também é possível consultar outras informações do processo como:
 1. Relatório Sintético.
 2. Relatório Analítico.
 3. Relatório de Divisão do Tempo.
