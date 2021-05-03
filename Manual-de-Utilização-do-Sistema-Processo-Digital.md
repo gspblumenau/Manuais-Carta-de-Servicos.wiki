@@ -93,7 +93,7 @@ Confira se o e-mail e telefone estão corretos e descreva no campo **Mensagem** 
 ![Filtrar-Processo-Disponivel.png](https://i.postimg.cc/DwkhbmM4/Filtrar-Processo-Disponivel.png)<br/>
 
 
-### SERVIÇOES DISPONÍVEIS PRA ABRIR
+### SERVIÇOS DISPONÍVEIS PRA ABRIR
 
 1. Abrir serviço – Clique no nome desejado.
 2. Saiba mais – Irá abrir a carta de serviço com mais informações;
