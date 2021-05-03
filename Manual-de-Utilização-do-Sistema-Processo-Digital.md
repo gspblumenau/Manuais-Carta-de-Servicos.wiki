@@ -126,7 +126,9 @@ Uma mensagem com o número do protocolo do processo criado será mostrada.
 [![Numero-Protocolo.png](https://i.postimg.cc/ZK60Wk5H/Numero-Protocolo.png)](https://postimg.cc/Ln6mWbfg)<br/>
 
 
-No canto superior esquerdo da tela se encontra a opção Escritório, na qual é possível acessar 5 telas diferentes:
+## MENU DO SISTEMA
+
+No canto superior esquerdo da tela se encontra a opção **Escritório**, na qual é possível acessar 5 telas diferentes:
 **Caixa de entrada, Caixa de pendências, Bandeja de saída, Meus processos e Consulta de processos.**
 
 A consulta dos protocolos pode ser feita no menu do sistema em **Meus Processos**, **Consulta de processos** ou nos filtros localizados na **Caixa de entrada**, **Caixa de pendência** ou **Bandeja de saída**.
@@ -135,7 +137,7 @@ A consulta dos protocolos pode ser feita no menu do sistema em **Meus Processos*
 
 
 
-## CAIXA DE ENTRADA
+### CAIXA DE ENTRADA
 
 A caixa de entrada é o ambiente em que os processos que estão abertos ficam até serem executados, os processos serão mostrados na caixa de entrada do usuário que possuir permissão para executar ou para a pessoa que foi encaminhada o processo.
 	
@@ -167,14 +169,14 @@ Conforme imagem abaixo, essas são as seguintes opções: **Mover**, **Históric
 
 ### VISUALIZAR O PROCESSO
 
-Ação usada para que o usuário consiga verificar os dados do processo, a pasta digital e também é possível conferir o histórico de atividades, possibilitando acessar os anexos, formulários e questionários.
+Ação usada para verificar os dados do processo. Na pasta digital é possível conferir o histórico de atividades, anexos, formulários e questionários.
 
 ![Visualizar-Processo.png](https://i.postimg.cc/8zVkjWN9/Visualizar-Processo.png)<br/>
 
 
 ### MOVER PROCESSO
 
-Essa opção só será visível nas ações da caixa de entrada, porque ela permite o usuário mover o processo para a caixa de pendências até que o processo seja executado ou então até que se encerre o prazo definido para que o processo volte para a caixa de entrada.
+Opção visível somente nas ações da caixa de entrada, porque ela permite o usuário mover o processo para a caixa de pendências até que o processo seja executado ou então até que se encerre o prazo definido para que o processo volte para a caixa de entrada.
 Será necessário informar a data do prazo de arquivo e confirmar se deseja mover o processo para a caixa de pendências.
 
 ![Mover-Processo.png](https://i.postimg.cc/qMWhQz0x/Mover-Processo.png)<br/>
