@@ -225,13 +225,12 @@ Você consulta o processo de forma detalhada, as tarefas que foram concluídas o
  
 ### SUBPROCESSO DO PROCESSO
 
-Consiste no conjunto de atividades dentro do processo, ao lado das informações do subprocesso se encontra a opção selecione uma ação, na qual possui as opções de visualizar o histórico e adicionar ou visualizar algum comentário.
+Consiste no conjunto de atividades dentro do processo. Ao lado se encontra a opção selecione uma ação, onde é possível visualizar o histórico, adicionar ou visualizar algum comentário.
 
 ![Subprocesso-Processo.png](https://i.postimg.cc/qvfqySXm/Subprocesso-Processo.png)<br/>
 
 
-
-### Comentários do Processo
+### COMENTÁRIO DO PROCESSO
 
 Aqui se encontram todos os comentários realizados no processo, e caso necessário adicionar mais algum, faça na caixa de texto e clique em adicionar comentário. O comentário foi salvo junto na lista de comentários do processo.
 
