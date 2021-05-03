@@ -177,15 +177,15 @@ Ação usada para verificar os dados do processo. Na pasta digital é possível 
 
 ### MOVER PROCESSO
 
-Ação possível somente na caixa de entrada. Permite mover o processo para a **Caixa de pendências** até que o processo seja executado ou até que se encerre o prazo definido selecionado e o processo volte para a caixa de entrada.
-É necessário informar a data do prazo de arquivo e confirmar se deseja mover o processo para a caixa de pendências.
+Ação possível somente na caixa de entrada. Permite mover o processo para a **Caixa de pendências** até que o processo seja executado. 
+É necessário informar a data do prazo de arquivo e confirmar se deseja mover o processo para a caixa de pendências. Após o prazo o processo volta para a caixa de entrada.
 
 ![Mover-Processo.png](https://i.postimg.cc/qMWhQz0x/Mover-Processo.png)<br/>
 
 
 ### HISTÓRICO DO PROCESSO
 
-Você pode consultar o processo de forma detalhada, as tarefas que foram concluídas ou estão pendentes e também é possível consultar outras informações do processo como:
+Você consulta o processo de forma detalhada, as tarefas que foram concluídas ou estão pendentes. É possível consultar as informações abaixo também:
 1. Relatório Sintético.
 2. Relatório Analítico.
 3. Relatório de Divisão do Tempo.
@@ -195,30 +195,30 @@ Você pode consultar o processo de forma detalhada, as tarefas que foram conclu�
 ![Hist-rico.png](https://i.postimg.cc/636yTZLt/Hist-rico.png)<br/>
 
 
-### Relatório Sintético
+### RELATÓRIO SINTÉTICO
 
-É um resumo gerencial das atividades, mostrando apenas as atividades realizadas pelo usuário.
+É um resumo gerencial mostrando apenas as atividades realizadas pelo usuário.
 
 ![Relatorio-Sintetico.png](https://i.postimg.cc/nhvzk23n/Relatorio-Sintetico.png)<br/>
 
 
-### Relatório Analítico
+### RELATÓRIO ANALÍTICO
 
-É um relatório detalhado, mostrando todas as atividades que foram executadas dentro do processo.
+É um relatório detalhado mostrando todas as atividades que foram executadas dentro do processo.
 
 ![Relatorio-Analitico.png](https://i.postimg.cc/wB2BKvKP/Relatorio-Analitico.png)<br/>
 
  
-### Relatório de Divisão do Tempo
+### RELATÓRIO DE DIVISÃO DO TEMPO
 
 É um relatório que permite conferir o tempo gasto por cada entidade na tramitação do processo.
 
 ![Relatorio-Divisao-Tempo.png](https://i.postimg.cc/Bbk6hVWn/Relatorio-Divisao-Tempo.png)<br/>
 
 
-### Ver Diagrama
+### VER DIAGRAMA
 
-O diagrama é uma representação visual estruturada e simplificada do processo que foi ou está sendo executado. Você pode visualizar o fluxo das atividades do processo clicando no ícone de start conforme mostrado na imagem abaixo.
+É uma representação visual do fluxo do processo que foi ou está sendo executado. Clique no ícone de start conforme mostrado na imagem abaixo.
 
 ![Ver-Diagrama.png](https://i.postimg.cc/tC6CqDQF/Ver-Diagrama.png)<br/>
 
