@@ -237,48 +237,45 @@ Aqui se encontram todos os comentários realizados no processo, e caso necessár
 ![Comentario-Processo.png](https://i.postimg.cc/brBG7vn8/Comentario-Processo.png)<br/>
 
  
+### PASTA DIGITAL DO PROCESSO
 
-### Pasta Digital do Processo
-
-Onde é possível verificar todos os documentos que foram gerados dentro do processo.
+Onde é possível visualizar todos os documentos que foram gerados dentro do processo.
 
 ![Pasta-Digital.png](https://i.postimg.cc/mZJgWJqb/Pasta-Digital.png)<br/>
 
 
+### EXECUTAR O PROCESSO
 
-### Executar o Processo
+Opção visível na caixa de entrada ou caixa de pendências. Para executar a atividade, clique nessa opção, uma nova tela irá abrir com opções para preencher e concluir o protocolo. 
 
-Opção que esta visível somente na caixa de entrada ou caixa de pendências. Ela permite dar continuidade na execução na atividade pendente do processo. Quando escolhida essa opção, uma nova tela será aberta na qual irá possuir um formulário ou um questionário, para que seja preenchido e concluído pelo usuário.
-
-Após preencher os campos presentes no formulário/questionário você deve concluir a atividade, para concluir essa atividade você deve selecionar a opção SIM.
+Após o preenchimento dos campos você deve concluir a atividade, clique na opção **SIM**.
 
 ![Executar-Processo.png](https://i.postimg.cc/XJnyFm3M/Executar-Processo.png)<br/>
 
- 
 
-### Caixa de Pendências
 
-É o ambiente em que os processos pendentes ficarão disponíveis até a execução do processo, nessa tela é possível filtrar a visualização dos processos e executar ações dentro de cada determinado processo:
-1-	No canto superior esquerdo se encontra uma opção de Filtros, ao clicar um menu de opções aparecerá para você informar dados do processo.
-2-	Caso queira visualizar alguma informação do processo clique em Visualizar. 
-3- Executar: Ação usada para dar continuidade ao processo.
-4- Para realizar outra ação dentro do processo clique na opção Outras ações.
+### CAIXA DE PENDÊNCIAS
+
+Ambiente em que os processos pendentes ficam paradas até a execução do processo. Nessa tela é possível filtrar, visualizar e executar ações dentro de cada processo:
+1. Filtros - Você pode realizar a busca de um determinado processo.
+2. Visualizar - Alguma informação do processo.
+3. Executar - Ação usada para dar continuidade ao processo.
+4. Outras ações - Para realizar outra ação dentro do processo.
 
 ![Caixa-Pendencia.png](https://i.postimg.cc/rmgR9jFD/Caixa-Pendencia.png)<br/>
 
 
+### BANDEJA DE SAÍDA
 
-### Bandeja de Saída
-
-Na bandeja de saída é possível verificar todos os processos que foram executados por você, caso necessário é possível filtrar a visualização dos processos para facilitar a busca de determinado processo e quando encontrado o processo desejado é possível executar algumas ações dentro dele:
-1. No canto superior esquerdo se encontra uma opção de Filtros, ao clicar um menu de opções aparecerá para você informar dados do processo.
-2. Caso queira visualizar alguma informação do processo clique em Visualizar. 
-3. Para realizar outra ação dentro do processo clique na opção Outras ações.
+É possível verificar todos os processos que foram executados por você. 
+1. Filtros - Você pode realizar a busca de um determinado processo.
+2. Visualizar - Alguma informação do processo.
+3. Outras ações - Para realizar outra ação dentro do processo.
 
 ![Bandeja-Saida.png](https://i.postimg.cc/0ym64PyR/Bandeja-Saida.png)<br/>
 
  
-### Filtrando um Processo da bandeja de saída
+### FILTRANDO UM PROCESSO DA BANDEJA DE SAÍDA
 
 1. Estes campos permitem informar os dados relacionados ao processo que você deseja buscar.
 2. Por padrão será adicionada uma data de sete dias atrás da conclusão do processo. (Para que você consiga consultar processos anteriores a essa data ou em alguma data em específico você deve informar no campo quando foi à conclusão do processo e/ou até qual data de conclusão dos processos que você está procurando).
@@ -292,13 +289,12 @@ Na bandeja de saída é possível verificar todos os processos que foram executa
 ### MEUS PROCESSOS
 
 É usada para buscar processos que foram criados por você, porém só serão mostrados os processos que você tem permissão para visualizar.
-1-	Você pode informar qualquer informação referente ao processo que você deseja buscar. Após você inserir as informações referentes ao processo, basta clicar na opção PESQUISAR.
-2-	A opção LIMPAR FILTROS é usado quando você quer eliminar todas as informações que você incluiu na tela de filtros do processo.
-3-	Caso queira visualizar alguma informação do processo clique em Visualizar.
-4-	Para realizar outra ação dentro do processo clique na opção Outras ações.
+1. Você pode informar qualquer informação referente ao processo que você deseja buscar. Após inserir as informações, clique PESQUISAR.
+2. Limpar filtros - é usado quando você quer eliminar todas as informações que você incluiu.
+3. Visualizar - Alguma informação do processo.
+4. Outras ações - Para realizar outra ação dentro do processo.
 
 ![Meus-Processos.png](https://i.postimg.cc/zDcVXVLY/Meus-Processos.png)<br/>
-
 
 
 ### CONSULTA DE PROCESSOS
@@ -314,7 +310,7 @@ Caso queira consultar determinado processo que esse usuário tenha criado você 
 Caso queira consultar determinado processo que esse usuário tenha participado você deverá selecionar qual é o processo no campo Processo.
 6. Para visualizar alguma informação do processo clique em Visualizar.
 7. Para realizar outra ação dentro do processo, clique na opção Outras ações.
- Para realizar a consulta clique em PESQUISAR.
+-> Para realizar a consulta clique em PESQUISAR.
 X - Para apagar as informações que você incluiu nos campos acima clique em LIMPAR FILTROS.
 
 ![Consulta-Processos.png](https://i.postimg.cc/rynt0fPb/Consulta-Processos.png)<br/>
