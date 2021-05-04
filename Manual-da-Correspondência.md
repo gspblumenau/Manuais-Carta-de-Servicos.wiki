@@ -46,7 +46,7 @@ Externo – Este documento será enviado para pessoas externas físicas e/ou jur
 ![2-Etapa-Processo.png](https://i.postimg.cc/k5bjYx3S/2-Etapa-Processo.png)
 
 
-Assinadores do memorando
+## **Assinadores do memorando**
 
 ![Assinadores-Memo.png](https://i.postimg.cc/qvYbG1Y0/Assinadores-Memo.png)
 
@@ -60,14 +60,14 @@ B - Remova o servidor selecionado caso necessário.
 ![Assinadores-Memo2.png](https://i.postimg.cc/B6fmrX4V/Assinadores-Memo2.png)
 
 
-Destinatários externos
+## **Destinatários externos**
 
 1. Informe os dados pessoais da pessoa física e/ou jurídica.<br/>
 2. Clique em ADICIONAR DESTINATÁRIO para que os dados pessoais informados no campo acima sejam adicionados. 
 
 ![Destinatario-Externo.png](https://i.postimg.cc/C104vX4y/Destinatario-Externo.png)
 
-Secretaria(s) de destino do memorando (Solicitação).
+## **Secretaria(s) de destino do memorando (Solicitação).**
 
 ![Secretaria-Destino-Solicitacao.png](https://i.postimg.cc/FKs7pQfk/Secretaria-Destino-Solicitacao.png)
 
@@ -79,7 +79,7 @@ A - Limpar filtros – Esta opção irá apagar os dados informados nos filtros 
 ![Secretaria-Destino-Solicitacao2.png](https://i.postimg.cc/q7bgZZnb/Secretaria-Destino-Solicitacao2.png)
 
 
-Secretária(s) de destino do memorando (Comunicação).
+## **Secretária(s) de destino do memorando (Comunicação).**
 
 ![Secretaria-Destino-Comunicacao.png](https://i.postimg.cc/3NSCxRQ7/Secretaria-Destino-Comunicacao.png)
 
@@ -92,7 +92,7 @@ B- Remova a secretaria selecionada caso necessário.
 
 ![Secretaria-Destino-Comunicacao2.png](https://i.postimg.cc/yNmmSnCL/Secretaria-Destino-Comunicacao2.png)
 
-Servidor (es) de destino do memorando (Solicitação).
+## **Servidor (es) de destino do memorando (Solicitação).**
  
 ![Servidor-Destino-Solicitacao.png](https://i.postimg.cc/qMqxZ827/Servidor-Destino-Solicitacao.png)
 
@@ -103,7 +103,7 @@ A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros a
 
 ![Servidor-Destino-Solicitacao2.png](https://i.postimg.cc/pTPDQ82R/Servidor-Destino-Solicitacao2.png)
 
-Servidor (es) de destino do memorando (Comunicação).
+## **Servidor (es) de destino do memorando (Comunicação).**
  
 ![Servidores-Destino-Memo-Comunicacao.png](https://i.postimg.cc/hGW8j66J/Servidores-Destino-Memo-Comunicacao.png)
 
@@ -125,6 +125,7 @@ Ao salvar a correspondência uma mensagem de aviso será mostrada na sua tela in
  
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)
 
+## **Assinar documento.**
 A correspondência será encaminhada para dentro da caixa de entrada do usuário servidor que você encaminhou para assinar o documento.<br/>
 Para realizar essa assinatura o usuário deverá clicar sobre o ícone de executar para que seja aberta uma nova tela com a correspondência a ser assinada.
 
@@ -142,14 +143,15 @@ Ao escolher a opção de assinar documento sua senha da assinatura (senha do seu
 
 ![Senha-Assinatura.png](https://i.postimg.cc/sfwJcnQ8/Senha-Assinatura.png) 
 
-Confirme a sua assinatura para continuar.
+## **Confirme a sua assinatura para continuar.**
  
 ![Confirmar-Assinatura.png](https://i.postimg.cc/YqCdBcBM/Confirmar-Assinatura.png)
 
-Confirme a conclusão da atividade. 
+## **Confirme a conclusão da atividade.**
 
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)
 
+## **Ciência do recebimento.**
 Os destinatários receberão uma atividade de ciência do recebimento, para executá-la você deve clicar no ícone executar.
  
 ![Ci-ncia-Recebimento.png](https://i.postimg.cc/pTQsRRdX/Ci-ncia-Recebimento.png)
