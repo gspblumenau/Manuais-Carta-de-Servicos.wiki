@@ -51,11 +51,11 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 
 ### ASSINADORES
-Caso quem redigir a correspondência é a mesma pessoa a assinar, poderá selecionar no cabeçalho "somente eu irei assinar".<br/>
+Caso quem redigir a correspondência é a mesma pessoa a assina-lá, poderá selecionar no cabeçalho "somente eu irei assinar".<br/>
 ![Assinadores-Memo.png](https://i.postimg.cc/qvYbG1Y0/Assinadores-Memo.png)
 
 
-
+Clique em **adicionar** para incluir mais assinadores.
 1. Na aba de filtros informe o nome do servidor e/ou o local em que ele se encontra.<br/>
 2. Clique em pesquisar para que seja realizada a busca do servidor informado.<br/>
 3. Selecione o servidor.<br/>
