@@ -130,7 +130,7 @@ B- Remova o servidor selecionado caso necessário.
 1. Após você terminar de redigir a correspondência, você deve salvar a correspondência conforme a imagem abaixo.<br/>
 2. Para cancelar o processo você deve selecionar o campo cancelar processo e confirmar o cancelamento.
  
-![Salvar-Ou-Cancelar-Correspondencia.png](https://i.postimg.cc/3xDC3YS5/Salvar-Ou-Cancelar-Correspondencia.png)
+![Salvar-Ou-Cancelar-Correspondencia.png](https://i.postimg.cc/KvsCvcvQ/Salvar-Ou-Cancelar-Correspondencia.png)
 
 
 Ao salvar a correspondência uma mensagem de aviso será mostrada na sua tela informando que você está prestes a concluir esta atividade e se você deseja continuar, selecione a opção SIM.
