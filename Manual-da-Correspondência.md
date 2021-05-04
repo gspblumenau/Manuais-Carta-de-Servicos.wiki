@@ -11,26 +11,26 @@
 
 
 
-**Cabeçalho**
+## **Cabeçalho**
 
 **Tipo de destino:**
-Interno – O documento circulará internamente na PMB. 
+Interno – O documento circulará internamente na PMB.<br/>
 Externo – Este documento será enviado para pessoas externas físicas e/ou jurídicas.
 
 **Tipos de documentos**
 
 **Interno:**
-1. Memorando pessoal – Este será enviado para todas as pessoas que forem selecionadas em "Servidor(es) de destino do memorando".
+1. Memorando pessoal – Este será enviado para todas as pessoas que forem selecionadas em "Servidor(es) de destino do memorando".<br/>
 2. Memorando – Este será enviado para todas as secretarias que forem selecionadas em “Secretarias de destino do memorando” e será recebido por todas as pessoas dessas secretarias que têm o papel de receptor de correspondência.
 
 **Externo:**
-1. Ata – Atas de reunião.
-2. Ofício – Utilizado para solicitar, reivindicar, notificar ou comunicar formalmente sobre determinado tema.
+1. Ata – Atas de reunião.<br/>
+2. Ofício – Utilizado para solicitar, reivindicar, notificar ou comunicar formalmente sobre determinado tema.<br/>
 3. Resolução – 
 
 
 **Objetivo** – (Essa opção só será mostrada quando o destino for interno).
-1. Comunicação – É um documento informativo.
+1. Comunicação – É um documento informativo.<br/>
 2. Solicitação – É um documento que solicita algo de um servidor ou secretaria e espera uma resposta.
 
 **Síntese - Informar o assunto da Correspondência.**
@@ -38,9 +38,9 @@ Externo – Este documento será enviado para pessoas externas físicas e/ou jur
 ![1-Etapa-Processo.png](https://i.postimg.cc/T3hNmztC/1-Etapa-Processo.png)
 
 
-**Redação**
+## **Redação**
 
-1. Redija o texto dentro desse campo editor conforme a sua necessidade.
+1. Redija o texto dentro desse campo editor conforme a sua necessidade.<br/>
 2. Em anexos é possível adicionar um ou mais arquivos dês de que o tamanho máximo seja de 35 MB.
 
 ![2-Etapa-Processo.png](https://i.postimg.cc/k5bjYx3S/2-Etapa-Processo.png)
@@ -50,11 +50,11 @@ Assinadores do memorando
 
 ![Assinadores-Memo.png](https://i.postimg.cc/qvYbG1Y0/Assinadores-Memo.png)
 
-1. Na aba de filtros informe o nome do servidor e/ou o local em que ele se encontra.
-2. Clique em pesquisar para que seja realizada a busca do servidor informado.
-3. Selecione o servidor.
-4. Confirme o(s) servidor(es) selecionados.
-A - Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.
+1. Na aba de filtros informe o nome do servidor e/ou o local em que ele se encontra.<br/>
+2. Clique em pesquisar para que seja realizada a busca do servidor informado.<br/>
+3. Selecione o servidor.<br/>
+4. Confirme o(s) servidor(es) selecionados.<br/>
+A - Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
 B - Remova o servidor selecionado caso necessário.
 
 ![Assinadores-Memo2.png](https://i.postimg.cc/B6fmrX4V/Assinadores-Memo2.png)
@@ -62,7 +62,7 @@ B - Remova o servidor selecionado caso necessário.
 
 Destinatários externos
 
-1. Informe os dados pessoais da pessoa física e/ou jurídica.
+1. Informe os dados pessoais da pessoa física e/ou jurídica.<br/>
 2. Clique em ADICIONAR DESTINATÁRIO para que os dados pessoais informados no campo acima sejam adicionados. 
 
 ![Destinatario-Externo.png](https://i.postimg.cc/C104vX4y/Destinatario-Externo.png)
@@ -71,9 +71,9 @@ Secretaria(s) de destino do memorando (Solicitação).
 
 ![Secretaria-Destino-Solicitacao.png](https://i.postimg.cc/FKs7pQfk/Secretaria-Destino-Solicitacao.png)
 
-1. Informe o órgão ou o local.
-2. Clique em pesquisar.
-3. Selecione a secretaria.
+1. Informe o órgão ou o local.<br/>
+2. Clique em pesquisar.<br/>
+3. Selecione a secretaria.<br/>
 A - Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.
 
 ![Secretaria-Destino-Solicitacao2.png](https://i.postimg.cc/q7bgZZnb/Secretaria-Destino-Solicitacao2.png)
@@ -83,12 +83,12 @@ Secretária(s) de destino do memorando (Comunicação).
 
 ![Secretaria-Destino-Comunicacao.png](https://i.postimg.cc/3NSCxRQ7/Secretaria-Destino-Comunicacao.png)
 
-1-	Na aba de filtros informe o nome do órgão ou o local em que ele se encontra.
-2-	Clique em pesquisar para que seja realizada a busca do órgão ou local informado.
-3-	Selecione a secretaria.
-4-	Confirme a(s) secretaria(as) selecionadas.
-A-	Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.
-B-	Remova a secretaria selecionada caso necessário.
+1- Na aba de filtros informe o nome do órgão ou o local em que ele se encontra. <br/>
+2- Clique em pesquisar para que seja realizada a busca do órgão ou local informado.<br/>
+3- Selecione a secretaria.<br/>
+4- Confirme a(s) secretaria(as) selecionadas.<br/>
+A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
+B- Remova a secretaria selecionada caso necessário.
 
 ![Secretaria-Destino-Comunicacao2.png](https://i.postimg.cc/yNmmSnCL/Secretaria-Destino-Comunicacao2.png)
 
@@ -96,10 +96,10 @@ Servidor (es) de destino do memorando (Solicitação).
  
 ![Servidor-Destino-Solicitacao.png](https://i.postimg.cc/qMqxZ827/Servidor-Destino-Solicitacao.png)
 
-1-	Informe o servidor e/ou o local em que ele se encontra.
-2-	Clique em pesquisar.
-3-	Selecione o servidor.
-A-	Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.
+1- Informe o servidor e/ou o local em que ele se encontra.<br/>
+2- Clique em pesquisar.<br/>
+3- Selecione o servidor.<br/>
+A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.
 
 ![Servidor-Destino-Solicitacao2.png](https://i.postimg.cc/pTPDQ82R/Servidor-Destino-Solicitacao2.png)
 
@@ -107,17 +107,17 @@ Servidor (es) de destino do memorando (Comunicação).
  
 ![Servidores-Destino-Memo-Comunicacao.png](https://i.postimg.cc/hGW8j66J/Servidores-Destino-Memo-Comunicacao.png)
 
-1-	Na aba de filtros informe o nome do servidor ou o local em que ele se encontra.
-2-	Clique em pesquisar para que seja realizada a busca do servidor ou o local informado.
-3-	Selecione o servidor.
-4-	Confirme o(s) servidor(es) selecionados.
-A-	Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.
-B-	Remova o servidor selecionado caso necessário.
+1- Na aba de filtros informe o nome do servidor ou o local em que ele se encontra.<br/>
+2- Clique em pesquisar para que seja realizada a busca do servidor ou o local informado.<br/>
+3- Selecione o servidor.<br/>
+4- Confirme o(s) servidor(es) selecionados.<br/>
+A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
+B- Remova o servidor selecionado caso necessário.
 
 ![Servidores-Destino-Memo-Comunicacao2.png](https://i.postimg.cc/1tMDvtt6/Servidores-Destino-Memo-Comunicacao2.png)
 
-1-	Após você terminar de redigir a correspondência, você deve salvar a correspondência conforme a imagem abaixo.
-2-	Para cancelar o processo você deve selecionar o campo cancelar processo e confirmar o cancelamento.
+1- Após você terminar de redigir a correspondência, você deve salvar a correspondência conforme a imagem abaixo.<br/>
+2- Para cancelar o processo você deve selecionar o campo cancelar processo e confirmar o cancelamento.
  
 ![Salvar-Ou-Cancelar-Correspondencia.png](https://i.postimg.cc/3xDC3YS5/Salvar-Ou-Cancelar-Correspondencia.png)
 
@@ -125,16 +125,16 @@ Ao salvar a correspondência uma mensagem de aviso será mostrada na sua tela in
  
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)
 
-A correspondência será encaminhada para dentro da caixa de entrada do usuário servidor que você encaminhou para assinar o documento.
+A correspondência será encaminhada para dentro da caixa de entrada do usuário servidor que você encaminhou para assinar o documento.<br/>
 Para realizar essa assinatura o usuário deverá clicar sobre o ícone de executar para que seja aberta uma nova tela com a correspondência a ser assinada.
 
 ![Executar-Assinar-Processo.png](https://i.postimg.cc/SKCrfkC7/Executar-Assinar-Processo.png)
 
-Quando executada a atividade de assinar documento o usuário pode optar por realizar uma das 4 opções da correspondência em aberto.
-1-	Assinar documento 
-2-	Revisar documento – Essa ação encaminha o documento para o usuário que redigiu para que ele revise o documento.
-3-	Cancelar documento – Ao cancelar o documento uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.
-4-	Corrigir documento - Essa ação permite que você redigir o documento caso necessite de alguma correção.
+Quando executada a atividade de assinar documento o usuário pode optar por realizar uma das 4 opções da correspondência em aberto.<br/>
+1- Assinar documento - Quando selecionada essa opção o documento será assinado com a assinatura digital do usuário assinador.<br/>
+2- Revisar documento – Essa ação encaminha o documento para o usuário que redigiu para que ele revise o documento.<br/>
+3- Cancelar documento – Ao cancelar o documento uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.<br/>
+4- Corrigir documento - Essa ação permite que você redigir o documento caso necessite de alguma correção.
 
 ![Assinar-Documento.png](https://i.postimg.cc/L5NvgDfc/Assinar-Documento.png)
  
