@@ -292,17 +292,19 @@ Ambiente em que os processos pendentes ficam paradas até a execução do proces
 
 ### CONSULTA DE PROCESSOS
 
-É possível consultar diversos processos desde que você tenha permissão para realizar a consulta de determinado processo. Os processos que serão mostrados podem ter sido criados por você ou por outro usuário.
+É possível consultar diversos processos desde que você tenha permissão para realizar a consulta de determinado processo.
+Os processos que serão mostrados podem ter sido criados por você ou por outro usuário.
+
 1. Quando você clicar no campo Excel, os dados serão exportados para uma planilha.
 2. Esses campos ajudam você a realizar uma consulta de um determinado processo desde que você descreva ao menos alguma informação em algum deles.
-3. Quando você for realizar a pesquisa informando um valor em algum dos campos, seja IPTU, CMC ou INCRA todos os processos que possuem esse valor que você informou serão mostrados na tela.
+3. Quando for realizar a pesquisa informando um valor em algum dos campos, seja IPTU, CMC ou INCRA todos os processos que possuem esse valor que você informou serão mostrados na tela.
 Caso queira realizar a busca de um processo que esteja relacionado a algum IPTU, CMC ou INCRA, você deverá selecionar qual é o processo no campo Processo.
 4. Aqui é possível realizar a busca de todos os processos que determinado usuário criou. Informe o nome ou o CPF.
 Caso queira consultar determinado processo que esse usuário tenha criado você deverá selecionar qual é o processo no campo Processo.
 5. Aqui você realiza a busca de todos os processos que o usuário criou ou realizou alguma execução de despachos e partes. Informe o nome ou o CPF.
 Caso queira consultar determinado processo que esse usuário tenha participado você deverá selecionar qual é o processo no campo Processo.
-6. Para visualizar alguma informação do processo clique em Visualizar.
-7. Para realizar outra ação dentro do processo, clique na opção Outras ações.
+6. Visualizar - Alguma informação do processo.
+7. Outras ações - Para realizar outra ação dentro do processo.
 -> Para realizar a consulta clique em PESQUISAR.
 X - Para apagar as informações que você incluiu nos campos acima clique em LIMPAR FILTROS.
 
