@@ -159,5 +159,9 @@ Os destinatários receberão uma atividade de ciência do recebimento, para exec
 Quando executada a atividade de recebimento uma tela conforme a imagem abaixo será aberta:
 1. Essa opção permite você selecionar se deseja ou não encaminhar a correspondência para outro usuário.
 2. Dentro desse campo você deve informar uma mensagem para o usuário destinatário.
-3. Confirme para que a correspondência seja encaminhada.
+3. Confirme a correspondência.
 ![Ci-ncia-Recebimento2.png](https://i.postimg.cc/QdBSVpMz/Ci-ncia-Recebimento2.png)
+
+Após a confirmação um aviso será mostrado na sua tela conforme a imagem abaixo, se você não encaminhou o processo para nenhum outro usuário o processo se encerra após concluir essa atividade.
+
+![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)
