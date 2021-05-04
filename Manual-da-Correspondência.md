@@ -2,60 +2,66 @@
 
 
 1. No campo **PESQUISAR** escreva o nome do processo “Correspondência”.
-2. Clique no nome Correspondência para iniciar um processo.
+2. Clique sobre o nome Correspondência para iniciar um processo.
 ![Abrir-Processo.png](https://i.postimg.cc/pVZsSW7s/Abrir-Processo.png)
 
 
-1. Essa é a tela inicial do processo, onde você escolhe o tipo de correspondência, quem será o assinador e o destinatário. 
+
+Essa é a tela inicial do processo, onde você escolhe o tipo de correspondência, quem irá assinar e o destinatário. 
 ![Primeira-Tela.png](https://i.postimg.cc/7YgJ99L7/Primeira-Tela.png)
 
 
 
-## **Cabeçalho**
+### CABEÇALHO
 
 **Tipo de destino:**
-Interno – O documento circulará internamente na PMB.<br/>
-Externo – Este documento será enviado para pessoas externas físicas e/ou jurídicas.
 
-**Tipos de documentos:**
-
-**Interno:**
-1. Memorando pessoal – Este será enviado para todas as pessoas que forem selecionadas em "Servidor(es) de destino do memorando".<br/>
-2. Memorando – Este será enviado para todas as secretarias que forem selecionadas em “Secretarias de destino do memorando” e será recebido por todas as pessoas dessas secretarias que têm o papel de receptor de correspondência.
-
-**Externo:**
-1. Ata – Atas de reunião.<br/>
-2. Ofício – Utilizado para solicitar, reivindicar, notificar ou comunicar formalmente sobre determinado tema.<br/>
-3. Resolução – 
+**Interno** – O documento circulará internamente na PMB.<br/>
+**Externo** – Este documento será enviado para pessoas externas físicas e/ou jurídicas.
 
 
-**Objetivo** – (Essa opção só será mostrada quando o destino for interno).
-1. Comunicação – É um documento informativo.<br/>
-2. Solicitação – É um documento que solicita algo de um servidor ou secretaria e espera uma resposta.
+**Tipos de documentos**
 
-**Síntese - Informar o assunto da Correspondência.**
+**Interno:**<br/>
+**Memorando pessoal** – Este será enviado para todas as pessoas que forem selecionadas em "Servidor(es) de destino do memorando".<br/>
+**Memorando** – Este será enviado para todas as secretarias que forem selecionadas em “Secretarias de destino do memorando” e será recebido por todas as pessoas dessas secretarias que têm o papel de receptor de correspondência.
 
+**Externo:**<br/>
+**Ata** – Atas de reunião.<br/>
+**Ofício** – Utilizado para solicitar, reivindicar, notificar ou comunicar formalmente sobre determinado tema.<br/>
+**Resolução** – Utilizado no âmbito legislativo.<br/>
+
+
+**Objetivo** – (Essa opção só será mostrada quando o destino for interno).<br/>
+**Comunicação** – É um documento informativo.<br/>
+**Solicitação** – É um documento que solicita algo de um servidor ou secretaria e espera uma resposta.
+
+
+**Síntese** - Informar o assunto da Correspondência.
 ![1-Etapa-Processo.png](https://i.postimg.cc/T3hNmztC/1-Etapa-Processo.png)
 
 
-## **Redação**
+
+### REDAÇÃO
 
 1. Redija o texto dentro desse campo editor conforme a sua necessidade.<br/>
-2. Em anexos é possível adicionar um ou mais arquivos dês de que o tamanho máximo seja de 35 MB.
+2. Em anexos é possível adicionar um ou mais arquivos. 
 
 ![2-Etapa-Processo.png](https://i.postimg.cc/k5bjYx3S/2-Etapa-Processo.png)
 
 
-## **Assinadores do memorando**
-
+### ASSINADORES
+Caso quem redigir a correspondência é a mesma pessoa a assinar, poderá selecionar no cabeçalho "somente eu irei assinar".<br/>
 ![Assinadores-Memo.png](https://i.postimg.cc/qvYbG1Y0/Assinadores-Memo.png)
+
+
 
 1. Na aba de filtros informe o nome do servidor e/ou o local em que ele se encontra.<br/>
 2. Clique em pesquisar para que seja realizada a busca do servidor informado.<br/>
 3. Selecione o servidor.<br/>
 4. Confirme o(s) servidor(es) selecionados.<br/>
 A - Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
-B - Remova o servidor selecionado caso necessário.
+B - Remova o servidor selecionado caso necessário.<br/>
 
 ![Assinadores-Memo2.png](https://i.postimg.cc/B6fmrX4V/Assinadores-Memo2.png)
 
