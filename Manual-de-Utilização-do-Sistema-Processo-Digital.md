@@ -4,6 +4,7 @@ Para acessar o sistema o usuário deverá acessar o link: http://processodigital
 
 Após acessar o link acima você será redirecionado para uma tela de autenticação na qual você deverá informar seu login ou então realizar um cadastro.
 
+![telalogin.png](https://i.postimg.cc/7LjB3TSt/telalogin.png)
 
 **1° Etapa do Cadastro**
 
@@ -45,14 +46,6 @@ Após realizar seu cadastro, um código e um link serão encaminhados para seu e
 4. Clique em entrar.
 
 ![5.png](https://i.postimg.cc/MphHgdPc/5.png)<br/>
-
-
-Quando você clicar em entrar você pode escolher se deseja entrar como servidor ou cidadão:
-
-1. Para entrar como cidadão.
-2. Para entrar como servidor.
-
-![6.png](https://i.postimg.cc/RCR3q1F8/6.png)<br/>
 
 
 Caso for conectar como servidor pela primeira vez, a seguinte tela irá aparecer:
