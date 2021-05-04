@@ -52,41 +52,34 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 ### ASSINADORES
 Caso quem redigir a correspondência é a mesma pessoa a assina-lá, poderá selecionar no cabeçalho "somente eu irei assinar".<br/>
+Clique em **ADICIONAR ASSINADORES**.<br/>
 ![Assinadores-Memo.png](https://i.postimg.cc/qvYbG1Y0/Assinadores-Memo.png)
 
 
-Clique em **adicionar** para incluir mais assinadores.
 1. Na aba de filtros informe o nome do servidor e/ou o local em que ele se encontra.<br/>
 2. Clique em pesquisar para que seja realizada a busca do servidor informado.<br/>
 3. Selecione o servidor.<br/>
 4. Confirme o(s) servidor(es) selecionados.<br/>
 A - Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
 B - Remova o servidor selecionado caso necessário.<br/>
-
 ![Assinadores-Memo2.png](https://i.postimg.cc/B6fmrX4V/Assinadores-Memo2.png)
 
 
-## **Destinatários externos**
-
-1. Informe os dados pessoais da pessoa física e/ou jurídica.<br/>
-2. Clique em ADICIONAR DESTINATÁRIO para que os dados pessoais informados no campo acima sejam adicionados. 
-
-![Destinatario-Externo.png](https://i.postimg.cc/C104vX4y/Destinatario-Externo.png)
-
-## **Secretaria(s) de destino do memorando (Solicitação).**
-
+### SECRETARIA(S) DE DESTINO DO MEMORANDO (SOLICITAÇÃO)
+Clique na lupa.<br/>
 ![Secretaria-Destino-Solicitacao.png](https://i.postimg.cc/FKs7pQfk/Secretaria-Destino-Solicitacao.png)
 
 1. Informe o órgão ou o local.<br/>
 2. Clique em pesquisar.<br/>
 3. Selecione a secretaria.<br/>
-A - Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.
-
+A - Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
+**Confirme a secretaria selecionada.**
 ![Secretaria-Destino-Solicitacao2.png](https://i.postimg.cc/q7bgZZnb/Secretaria-Destino-Solicitacao2.png)
 
 
-## **Secretária(s) de destino do memorando (Comunicação).**
 
+### SECRETARIA(S) DE DESTINO DO MEMORANDO (COMUNICAÇÃO)
+Clique em **ADICIONAR SECRETARIA DE DESTINO**.<br/>
 ![Secretaria-Destino-Comunicacao.png](https://i.postimg.cc/3NSCxRQ7/Secretaria-Destino-Comunicacao.png)
 
 1. Na aba de filtros informe o nome do órgão ou o local em que ele se encontra. <br/>
@@ -98,7 +91,8 @@ B- Remova a secretaria selecionada caso necessário.
 
 ![Secretaria-Destino-Comunicacao2.png](https://i.postimg.cc/yNmmSnCL/Secretaria-Destino-Comunicacao2.png)
 
-## **Servidor (es) de destino do memorando (Solicitação).**
+
+### SERVIDOR DE DESTINO DO MEMORANDO (SOLICITAÇÃO)
  
 ![Servidor-Destino-Solicitacao.png](https://i.postimg.cc/qMqxZ827/Servidor-Destino-Solicitacao.png)
 
@@ -106,10 +100,10 @@ B- Remova a secretaria selecionada caso necessário.
 2. Clique em pesquisar.<br/>
 3. Selecione o servidor.<br/>
 A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.
-
 ![Servidor-Destino-Solicitacao2.png](https://i.postimg.cc/pTPDQ82R/Servidor-Destino-Solicitacao2.png)
 
-## **Servidor (es) de destino do memorando (Comunicação).**
+
+### SERVIDOR DE DESTINO DO MEMORANDO (COMUNICAÇÃO)
  
 ![Servidores-Destino-Memo-Comunicacao.png](https://i.postimg.cc/hGW8j66J/Servidores-Destino-Memo-Comunicacao.png)
 
@@ -122,10 +116,22 @@ B- Remova o servidor selecionado caso necessário.
 
 ![Servidores-Destino-Memo-Comunicacao2.png](https://i.postimg.cc/1tMDvtt6/Servidores-Destino-Memo-Comunicacao2.png)
 
+
+
+### DESTINATÁRIOS EXTERNOS
+
+1. Informe os dados pessoais da pessoa física e/ou jurídica.<br/>
+2. Clique em **ADICIONAR DESTINATÁRIO** para que os dados pessoais informados no campo acima sejam adicionados. 
+
+![Destinatario-Externo.png](https://i.postimg.cc/C104vX4y/Destinatario-Externo.png)
+
+
+
 1. Após você terminar de redigir a correspondência, você deve salvar a correspondência conforme a imagem abaixo.<br/>
 2. Para cancelar o processo você deve selecionar o campo cancelar processo e confirmar o cancelamento.
  
 ![Salvar-Ou-Cancelar-Correspondencia.png](https://i.postimg.cc/3xDC3YS5/Salvar-Ou-Cancelar-Correspondencia.png)
+
 
 Ao salvar a correspondência uma mensagem de aviso será mostrada na sua tela informando que você está prestes a concluir esta atividade e se você deseja continuar, selecione a opção SIM.
  
