@@ -305,7 +305,9 @@ Caso queira consultar determinado processo que esse usuário tenha criado você 
 Caso queira consultar determinado processo que esse usuário tenha participado você deverá selecionar qual é o processo no campo Processo.
 6. Visualizar - Alguma informação do processo.
 7. Outras ações - Para realizar outra ação dentro do processo.
+
 -> Para realizar a consulta clique em PESQUISAR.
+
 X - Para apagar as informações que você incluiu nos campos acima clique em LIMPAR FILTROS.
 
 ![Consulta-Processos.png](https://i.postimg.cc/rynt0fPb/Consulta-Processos.png)<br/>
