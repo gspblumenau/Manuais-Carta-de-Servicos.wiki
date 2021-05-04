@@ -1,4 +1,4 @@
-O objetivo principal do uso do sistema é a eliminação do uso de papel e circulação física de documentos entre as Secretárias da Prefeitura de Blumenau. 
+O objetivo principal do uso do sistema é a eliminação do uso de papel e circulação física de documentos da Prefeitura de Blumenau. 
 
 Para acessar o sistema o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
 
@@ -48,7 +48,7 @@ Após realizar seu cadastro, um código e um link serão encaminhados para seu e
 ![5.png](https://i.postimg.cc/MphHgdPc/5.png)<br/>
 
 
-Caso for conectar como servidor pela primeira vez, a seguinte tela irá aparecer:
+Caso seja a primeira vez que vá conectar como servidor, a seguinte tela irá aparecer:
 
 1. Marque a caixa caso queira utilizar o mesmo e-mail do perfil.
 2. Informe seu e-mail e realize a confirmação dele.
@@ -69,15 +69,15 @@ Dentro desse ambiente é possível abrir processos desde que você possua a perm
 
 
 5. Suporte - Clique sobre o ícone de um fone de ouvidos.
-Confira se o e-mail e telefone estão corretos e descreva no campo **Mensagem** qual é a sua dúvida ou problema encontrado. Em **Adicionar arquivos** você inclui documentos ou imagens. Após preencher todos os campos necessários clique na opção **Próximo**. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
+Confira se o e-mail e telefone estão corretos e descreva no campo **Mensagem** qual a sua dúvida ou problema encontrado. Em **Adicionar arquivos** você inclui documentos ou imagens. Após preencher todos os campos necessários clique na opção **Próximo**. O protocolo foi gerado e a equipe de suporte irá atender a solicitação.
 
 ![Solicita-Suporte.png](https://i.postimg.cc/vmXwjhH5/Solicita-Suporte.png)<br/>
 
 
 ### FILTRAR PROCESSOS DISPONÍVEIS
 
-1. Órgão – Selecione qual órgão é o responsável pelo serviço que você está a procura.
-2. Grupo de serviços – Aqui é centralizado os serviços pertencentes a um determinado grupo.
+1. Órgão – Selecione qual órgão é responsável pelo serviço que você está a procura.
+2. Grupo de serviços – Aqui os serviços pertencentes a um determinado grupo.
 3. Público alvo – Selecione qual é o publico alvo que o serviço irá servir.
 4. Pesquisar – Você pode optar por descrever alguma característica do serviço nesse campo.
 5. Pesquisar – Selecione para buscar o serviço. 
@@ -89,7 +89,7 @@ Confira se o e-mail e telefone estão corretos e descreva no campo **Mensagem** 
 ### SERVIÇOS DISPONÍVEIS PARA ABRIR
 
 1. Abrir serviço – Clique no nome desejado.
-2. Saiba mais – Irá abrir a carta de serviço com mais informações;
+2. Saiba mais – Clique para mais informações;
 3. Estrela – Selecione a estrela para marcar como favorito. 
 
 ![Servi-os.png](https://i.postimg.cc/JzNL3mf6/Servi-os.png)<br/>
