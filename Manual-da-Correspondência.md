@@ -17,7 +17,7 @@
 Interno – O documento circulará internamente na PMB.<br/>
 Externo – Este documento será enviado para pessoas externas físicas e/ou jurídicas.
 
-**Tipos de documentos**
+**Tipos de documentos:**
 
 **Interno:**
 1. Memorando pessoal – Este será enviado para todas as pessoas que forem selecionadas em "Servidor(es) de destino do memorando".<br/>
@@ -83,10 +83,10 @@ Secretária(s) de destino do memorando (Comunicação).
 
 ![Secretaria-Destino-Comunicacao.png](https://i.postimg.cc/3NSCxRQ7/Secretaria-Destino-Comunicacao.png)
 
-1- Na aba de filtros informe o nome do órgão ou o local em que ele se encontra. <br/>
-2- Clique em pesquisar para que seja realizada a busca do órgão ou local informado.<br/>
-3- Selecione a secretaria.<br/>
-4- Confirme a(s) secretaria(as) selecionadas.<br/>
+1. Na aba de filtros informe o nome do órgão ou o local em que ele se encontra. <br/>
+2. Clique em pesquisar para que seja realizada a busca do órgão ou local informado.<br/>
+3. Selecione a secretaria.<br/>
+4. Confirme a(s) secretaria(as) selecionadas.<br/>
 A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
 B- Remova a secretaria selecionada caso necessário.
 
@@ -96,9 +96,9 @@ Servidor (es) de destino do memorando (Solicitação).
  
 ![Servidor-Destino-Solicitacao.png](https://i.postimg.cc/qMqxZ827/Servidor-Destino-Solicitacao.png)
 
-1- Informe o servidor e/ou o local em que ele se encontra.<br/>
-2- Clique em pesquisar.<br/>
-3- Selecione o servidor.<br/>
+1. Informe o servidor e/ou o local em que ele se encontra.<br/>
+2. Clique em pesquisar.<br/>
+3. Selecione o servidor.<br/>
 A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.
 
 ![Servidor-Destino-Solicitacao2.png](https://i.postimg.cc/pTPDQ82R/Servidor-Destino-Solicitacao2.png)
@@ -107,17 +107,17 @@ Servidor (es) de destino do memorando (Comunicação).
  
 ![Servidores-Destino-Memo-Comunicacao.png](https://i.postimg.cc/hGW8j66J/Servidores-Destino-Memo-Comunicacao.png)
 
-1- Na aba de filtros informe o nome do servidor ou o local em que ele se encontra.<br/>
-2- Clique em pesquisar para que seja realizada a busca do servidor ou o local informado.<br/>
-3- Selecione o servidor.<br/>
-4- Confirme o(s) servidor(es) selecionados.<br/>
+1. Na aba de filtros informe o nome do servidor ou o local em que ele se encontra.<br/>
+2. Clique em pesquisar para que seja realizada a busca do servidor ou o local informado.<br/>
+3. Selecione o servidor.<br/>
+4. Confirme o(s) servidor(es) selecionados.<br/>
 A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
 B- Remova o servidor selecionado caso necessário.
 
 ![Servidores-Destino-Memo-Comunicacao2.png](https://i.postimg.cc/1tMDvtt6/Servidores-Destino-Memo-Comunicacao2.png)
 
-1- Após você terminar de redigir a correspondência, você deve salvar a correspondência conforme a imagem abaixo.<br/>
-2- Para cancelar o processo você deve selecionar o campo cancelar processo e confirmar o cancelamento.
+1. Após você terminar de redigir a correspondência, você deve salvar a correspondência conforme a imagem abaixo.<br/>
+2. Para cancelar o processo você deve selecionar o campo cancelar processo e confirmar o cancelamento.
  
 ![Salvar-Ou-Cancelar-Correspondencia.png](https://i.postimg.cc/3xDC3YS5/Salvar-Ou-Cancelar-Correspondencia.png)
 
@@ -131,10 +131,10 @@ Para realizar essa assinatura o usuário deverá clicar sobre o ícone de execut
 ![Executar-Assinar-Processo.png](https://i.postimg.cc/SKCrfkC7/Executar-Assinar-Processo.png)
 
 Quando executada a atividade de assinar documento o usuário pode optar por realizar uma das 4 opções da correspondência em aberto.<br/>
-1- Assinar documento - Quando selecionada essa opção o documento será assinado com a assinatura digital do usuário assinador.<br/>
-2- Revisar documento – Essa ação encaminha o documento para o usuário que redigiu para que ele revise o documento.<br/>
-3- Cancelar documento – Ao cancelar o documento uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.<br/>
-4- Corrigir documento - Essa ação permite que você redigir o documento caso necessite de alguma correção.
+1. Assinar documento - Quando selecionada essa opção o documento será assinado com a assinatura digital do usuário assinador.<br/>
+2. Revisar documento – Essa ação encaminha o documento para o usuário que redigiu para que ele revise o documento.<br/>
+3. Cancelar documento – Ao cancelar o documento uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.<br/>
+4. Corrigir documento - Essa ação permite que você redigir o documento caso necessite de alguma correção.
 
 ![Assinar-Documento.png](https://i.postimg.cc/L5NvgDfc/Assinar-Documento.png)
  
@@ -155,6 +155,7 @@ Os destinatários receberão uma atividade de ciência do recebimento, para exec
 ![Ci-ncia-Recebimento.png](https://i.postimg.cc/pTQsRRdX/Ci-ncia-Recebimento.png)
 
 Quando executada a atividade de recebimento uma tela conforme a imagem abaixo será aberta:
-1-	Essa opção permite você encaminhar 
-
+1. Essa opção permite você selecionar se deseja ou não encaminhar a correspondência para outro usuário.
+2. Dentro desse campo você deve informar uma mensagem para o usuário destinatário.
+3. Confirme para que a correspondência seja encaminhada.
 ![Ci-ncia-Recebimento2.png](https://i.postimg.cc/QdBSVpMz/Ci-ncia-Recebimento2.png)
