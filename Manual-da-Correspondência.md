@@ -93,7 +93,7 @@ B- Remova a secretaria selecionada caso necessário.
 
 
 ### SERVIDOR DE DESTINO DO MEMORANDO (SOLICITAÇÃO)
- 
+Clique na lupa.<br/>
 ![Servidor-Destino-Solicitacao.png](https://i.postimg.cc/qMqxZ827/Servidor-Destino-Solicitacao.png)
 
 1. Informe o servidor e/ou o local em que ele se encontra.<br/>
@@ -104,7 +104,7 @@ A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros a
 
 
 ### SERVIDOR DE DESTINO DO MEMORANDO (COMUNICAÇÃO)
- 
+Clique em **ADICIONAR DESTINATÁRIO**.<br/>
 ![Servidores-Destino-Memo-Comunicacao.png](https://i.postimg.cc/hGW8j66J/Servidores-Destino-Memo-Comunicacao.png)
 
 1. Na aba de filtros informe o nome do servidor ou o local em que ele se encontra.<br/>
@@ -126,18 +126,18 @@ B- Remova o servidor selecionado caso necessário.
 ![Destinatario-Externo.png](https://i.postimg.cc/C104vX4y/Destinatario-Externo.png)
 
 
-
-1. Após você terminar de redigir a correspondência, você deve salvar a correspondência conforme a imagem abaixo.<br/>
-2. Para cancelar o processo você deve selecionar o campo cancelar processo e confirmar o cancelamento.
+### ENVIO DA CORRESPONDÊNCIA
+1. Clique em salvar a correspondência, para prosseguir com o envio.<br/>
+2. Clique em cancelar o processo, para cancelar o envio.<br/>
  
 ![Salvar-Ou-Cancelar-Correspondencia.png](https://i.postimg.cc/KvsCvcvQ/Salvar-Ou-Cancelar-Correspondencia.png)
 
 
-Ao salvar a correspondência uma mensagem de aviso será mostrada na sua tela informando que você está prestes a concluir esta atividade e se você deseja continuar, selecione a opção SIM.
- 
+Ao selecionar salvar ou cancelar, uma mensagem de aviso será mostrada na tela informando que você está prestes a concluir a atividade que deseja, selecione a opção SIM.
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)
 
-## **Assinar documento.**
+
+### ASSINAR DOCUMENTO
 A correspondência será encaminhada para dentro da caixa de entrada do usuário servidor que você encaminhou para assinar o documento.<br/>
 Para realizar essa assinatura o usuário deverá clicar sobre o ícone de executar para que seja aberta uma nova tela com a correspondência a ser assinada.
 
