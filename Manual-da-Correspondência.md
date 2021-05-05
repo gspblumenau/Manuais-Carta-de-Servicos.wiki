@@ -188,7 +188,7 @@ Caso você não encaminhou o processo para outro usuário o processo se encerra 
 
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
 
-EM CASO DE SOLICITAÇÃO
+### EM CASO DE SOLICITAÇÃO
 
 Caso a correspondência encaminhada possuir o objetivo de solicitação, a tarefa “Analisar solicitação” será encaminhada para o destinatário após o documento ser assinado.
 Quando o usuário receber a tarefa de Analisar solicitação, ele deve executá-la conforme mostrado na imagem abaixo:
@@ -213,7 +213,7 @@ Automaticamente será aberta uma nova tela permitindo para você redigir sua res
 
 ![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)
 
-Redação
+### Redação
 1.	Redija o texto dentro desse campo editor conforme a sua necessidade.
 2.	Em anexos é possível adicionar um ou mais arquivos dês de que o tamanho máximo seja de 35 MB.
 
@@ -237,7 +237,7 @@ Selecione a opção SIM para concluir esta atividade.
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
 
 
-Assinar resposta 
+### Assinar resposta 
 
 ![Assinar-Resposta.png](https://i.postimg.cc/s2dcw0Bh/Assinar-Resposta.png)
 
