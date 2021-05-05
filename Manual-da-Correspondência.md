@@ -176,12 +176,14 @@ Clique no ícone executar, para realizar a atividade.<br/>
 ![Ci-ncia-Recebimento.png](https://i.postimg.cc/pTQsRRdX/Ci-ncia-Recebimento.png)<br/>
 
 
-Quando executada a atividade de recebimento uma tela conforme a imagem abaixo será aberta:
-1. Essa opção permite você selecionar se deseja ou não encaminhar a correspondência para outro usuário.
-2. Dentro desse campo você deve informar uma mensagem para o usuário destinatário.
-3. Confirme a correspondência.
-![Ci-ncia-Recebimento2.png](https://i.postimg.cc/QdBSVpMz/Ci-ncia-Recebimento2.png)
+Na atividade de recebimento você tem as seguintes opções.<br/>
+1. Selecionar se deseja ou não encaminhar a correspondência para outro usuário.<br/>
+2. Informar uma mensagem para o usuário destinatário.<br/>
+3. Confirme a correspondência.<br/>
+![Ci-ncia-Recebimento2.png](https://i.postimg.cc/QdBSVpMz/Ci-ncia-Recebimento2.png)<br/>
 
-Após a confirmação um aviso será mostrado na sua tela conforme a imagem abaixo, se você não encaminhou o processo para nenhum outro usuário o processo se encerra após concluir essa atividade.
 
-![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)
+Confirme a conclusão da atividade.<br/>
+Caso você não encaminhou o processo para nenhum outro usuário o processo se encerra após concluir essa atividade.<br/>
+
+![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
