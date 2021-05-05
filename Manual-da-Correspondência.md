@@ -3,12 +3,12 @@
 
 1. No campo **PESQUISAR** escreva o nome do processo “Correspondência”.
 2. Clique sobre o nome Correspondência para iniciar um processo.
-![Abrir-Processo.png](https://i.postimg.cc/pVZsSW7s/Abrir-Processo.png)
+![Abrir-Processo.png](https://i.postimg.cc/pVZsSW7s/Abrir-Processo.png)<br/>
 
 
 
 Essa é a tela inicial do processo, onde você escolhe o tipo de correspondência, quem irá assinar e o destinatário. 
-![Primeira-Tela.png](https://i.postimg.cc/7YgJ99L7/Primeira-Tela.png)
+![Primeira-Tela.png](https://i.postimg.cc/7YgJ99L7/Primeira-Tela.png)<br/>
 
 
 
@@ -38,7 +38,7 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 
 **Síntese** - Informar o assunto da Correspondência.
-![1-Etapa-Processo.png](https://i.postimg.cc/T3hNmztC/1-Etapa-Processo.png)
+![1-Etapa-Processo.png](https://i.postimg.cc/T3hNmztC/1-Etapa-Processo.png)<br/>
 
 
 
@@ -47,13 +47,13 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 1. Redija o texto dentro desse campo editor conforme a sua necessidade.<br/>
 2. Em anexos é possível adicionar um ou mais arquivos. 
 
-![2-Etapa-Processo.png](https://i.postimg.cc/k5bjYx3S/2-Etapa-Processo.png)
+![2-Etapa-Processo.png](https://i.postimg.cc/k5bjYx3S/2-Etapa-Processo.png)<br/>
 
 
 ### ASSINADORES
 Caso quem redigir a correspondência é a mesma pessoa a assina-lá, poderá selecionar no cabeçalho "somente eu irei assinar".<br/>
 Clique em **ADICIONAR ASSINADORES**.<br/>
-![Assinadores-Memo.png](https://i.postimg.cc/qvYbG1Y0/Assinadores-Memo.png)
+![Assinadores-Memo.png](https://i.postimg.cc/qvYbG1Y0/Assinadores-Memo.png)<br/>
 
 
 1. Na aba de filtros informe o nome do servidor e/ou o local em que ele se encontra.<br/>
@@ -62,25 +62,25 @@ Clique em **ADICIONAR ASSINADORES**.<br/>
 4. Confirme o(s) servidor(es) selecionados.<br/>
 A - Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
 B - Remova o servidor selecionado caso necessário.<br/>
-![Assinadores-Memo2.png](https://i.postimg.cc/B6fmrX4V/Assinadores-Memo2.png)
+![Assinadores-Memo2.png](https://i.postimg.cc/B6fmrX4V/Assinadores-Memo2.png)<br/>
 
 
 ### SECRETARIA(S) DE DESTINO DO MEMORANDO (SOLICITAÇÃO)
 Clique na lupa.<br/>
-![Secretaria-Destino-Solicitacao.png](https://i.postimg.cc/FKs7pQfk/Secretaria-Destino-Solicitacao.png)
+![Secretaria-Destino-Solicitacao.png](https://i.postimg.cc/FKs7pQfk/Secretaria-Destino-Solicitacao.png)<br/>
 
 1. Informe o órgão ou o local.<br/>
 2. Clique em pesquisar.<br/>
 3. Selecione a secretaria.<br/>
 A - Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
 **Confirme a secretaria selecionada.**
-![Secretaria-Destino-Solicitacao2.png](https://i.postimg.cc/q7bgZZnb/Secretaria-Destino-Solicitacao2.png)
+![Secretaria-Destino-Solicitacao2.png](https://i.postimg.cc/q7bgZZnb/Secretaria-Destino-Solicitacao2.png)<br/>
 
 
 
 ### SECRETARIA(S) DE DESTINO DO MEMORANDO (COMUNICAÇÃO)
 Clique em **ADICIONAR SECRETARIA DE DESTINO**.<br/>
-![Secretaria-Destino-Comunicacao.png](https://i.postimg.cc/3NSCxRQ7/Secretaria-Destino-Comunicacao.png)
+![Secretaria-Destino-Comunicacao.png](https://i.postimg.cc/3NSCxRQ7/Secretaria-Destino-Comunicacao.png)<br/>
 
 1. Na aba de filtros informe o nome do órgão ou o local em que ele se encontra. <br/>
 2. Clique em pesquisar para que seja realizada a busca do órgão ou local informado.<br/>
@@ -89,23 +89,23 @@ Clique em **ADICIONAR SECRETARIA DE DESTINO**.<br/>
 A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
 B- Remova a secretaria selecionada caso necessário.
 
-![Secretaria-Destino-Comunicacao2.png](https://i.postimg.cc/yNmmSnCL/Secretaria-Destino-Comunicacao2.png)
+![Secretaria-Destino-Comunicacao2.png](https://i.postimg.cc/yNmmSnCL/Secretaria-Destino-Comunicacao2.png)<br/>
 
 
 ### SERVIDOR DE DESTINO DO MEMORANDO (SOLICITAÇÃO)
 Clique na lupa.<br/>
-![Servidor-Destino-Solicitacao.png](https://i.postimg.cc/qMqxZ827/Servidor-Destino-Solicitacao.png)
+![Servidor-Destino-Solicitacao.png](https://i.postimg.cc/qMqxZ827/Servidor-Destino-Solicitacao.png)<br/>
 
 1. Informe o servidor e/ou o local em que ele se encontra.<br/>
 2. Clique em pesquisar.<br/>
 3. Selecione o servidor.<br/>
 A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.
-![Servidor-Destino-Solicitacao2.png](https://i.postimg.cc/pTPDQ82R/Servidor-Destino-Solicitacao2.png)
+![Servidor-Destino-Solicitacao2.png](https://i.postimg.cc/pTPDQ82R/Servidor-Destino-Solicitacao2.png)<br/>
 
 
 ### SERVIDOR DE DESTINO DO MEMORANDO (COMUNICAÇÃO)
 Clique em **ADICIONAR DESTINATÁRIO**.<br/>
-![Servidores-Destino-Memo-Comunicacao.png](https://i.postimg.cc/hGW8j66J/Servidores-Destino-Memo-Comunicacao.png)
+![Servidores-Destino-Memo-Comunicacao.png](https://i.postimg.cc/hGW8j66J/Servidores-Destino-Memo-Comunicacao.png)<br/>
 
 1. Na aba de filtros informe o nome do servidor ou o local em que ele se encontra.<br/>
 2. Clique em pesquisar para que seja realizada a busca do servidor ou o local informado.<br/>
@@ -114,7 +114,7 @@ Clique em **ADICIONAR DESTINATÁRIO**.<br/>
 A- Limpar filtros – Esta opção irá apagar os dados informados nos filtros acima.<br/>
 B- Remova o servidor selecionado caso necessário.
 
-![Servidores-Destino-Memo-Comunicacao2.png](https://i.postimg.cc/1tMDvtt6/Servidores-Destino-Memo-Comunicacao2.png)
+![Servidores-Destino-Memo-Comunicacao2.png](https://i.postimg.cc/1tMDvtt6/Servidores-Destino-Memo-Comunicacao2.png)<br/>
 
 
 
@@ -123,37 +123,40 @@ B- Remova o servidor selecionado caso necessário.
 1. Informe os dados pessoais da pessoa física e/ou jurídica.<br/>
 2. Clique em **ADICIONAR DESTINATÁRIO** para que os dados pessoais informados no campo acima sejam adicionados. 
 
-![Destinatario-Externo.png](https://i.postimg.cc/C104vX4y/Destinatario-Externo.png)
+![Destinatario-Externo.png](https://i.postimg.cc/C104vX4y/Destinatario-Externo.png)<br/>
 
 
 ### ENVIO DA CORRESPONDÊNCIA
 1. Clique em salvar a correspondência, para prosseguir com o envio.<br/>
 2. Clique em cancelar o processo, para cancelar o envio.<br/>
  
-![Salvar-Ou-Cancelar-Correspondencia.png](https://i.postimg.cc/KvsCvcvQ/Salvar-Ou-Cancelar-Correspondencia.png)
+![Salvar-Ou-Cancelar-Correspondencia.png](https://i.postimg.cc/KvsCvcvQ/Salvar-Ou-Cancelar-Correspondencia.png)<br/>
 
 
 Ao selecionar salvar ou cancelar, uma mensagem de aviso será mostrada na tela informando que você está prestes a concluir a atividade que deseja, selecione a opção SIM.
-![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)
+![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
 
 
 ### ASSINAR DOCUMENTO
-A correspondência será encaminhada para dentro da caixa de entrada do usuário servidor que você encaminhou para assinar o documento.<br/>
-Para realizar essa assinatura o usuário deverá clicar sobre o ícone de executar para que seja aberta uma nova tela com a correspondência a ser assinada.
+A correspondência será encaminhada para o assinador responsável.<br/>
+Para realizar a assinatura o usuário deverá clicar no ícone executar.<br/>
 
-![Executar-Assinar-Processo.png](https://i.postimg.cc/SKCrfkC7/Executar-Assinar-Processo.png)
+![Executar-Assinar-Processo.png](https://i.postimg.cc/SKCrfkC7/Executar-Assinar-Processo.png)<br/>
 
-Quando executada a atividade de assinar documento o usuário pode optar por realizar uma das 4 opções da correspondência em aberto.<br/>
-1. Assinar documento - Quando selecionada essa opção o documento será assinado com a assinatura digital do usuário assinador.<br/>
+
+O usuário pode optar por realizar uma das 4 opções da correspondência em aberto.<br/>
+1. Assinar documento - O documento será assinado com a assinatura digital do usuário.<br/>
 2. Revisar documento – Essa ação encaminha o documento para o usuário que redigiu para que ele revise o documento.<br/>
-3. Cancelar documento – Ao cancelar o documento uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.<br/>
-4. Corrigir documento - Essa ação permite que você redigir o documento caso necessite de alguma correção.
+3. Cancelar documento – Essa ação cancela o documento e uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.<br/>
+4. Corrigir documento - Essa ação permite que você redigir o documento novamente, caso necessite de alguma correção ou incluir informações.
 
-![Assinar-Documento.png](https://i.postimg.cc/L5NvgDfc/Assinar-Documento.png)
+![Assinar-Documento.png](https://i.postimg.cc/L5NvgDfc/Assinar-Documento.png)<br/>
  
-Ao escolher a opção de assinar documento sua senha da assinatura (senha do seu login de usuário) deve ser informada e assinar o documento.
 
-![Senha-Assinatura.png](https://i.postimg.cc/sfwJcnQ8/Senha-Assinatura.png) 
+Ao assinar o documento sua senha da assinatura (senha do seu login de usuário) deve ser informada e assinar o documento.
+
+![Senha-Assinatura.png](https://i.postimg.cc/sfwJcnQ8/Senha-Assinatura.png)<br/>
+
 
 ## **Confirme a sua assinatura para continuar.**
  
