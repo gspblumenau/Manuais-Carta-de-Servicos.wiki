@@ -184,6 +184,6 @@ Na atividade de recebimento você tem as seguintes opções.<br/>
 
 
 Confirme a conclusão da atividade.<br/>
-Caso você não encaminhou o processo para nenhum outro usuário o processo se encerra após concluir essa atividade.<br/>
+Caso você não encaminhou o processo para outro usuário o processo se encerra após concluir essa atividade.<br/>
 
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
