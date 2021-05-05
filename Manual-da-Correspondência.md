@@ -187,3 +187,74 @@ Confirme a conclusão da atividade.<br/>
 Caso você não encaminhou o processo para outro usuário o processo se encerra após concluir essa atividade.<br/>
 
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
+
+EM CASO DE SOLICITAÇÃO
+
+Caso a correspondência encaminhada possuir o objetivo de solicitação, a tarefa “Analisar solicitação” será encaminhada para o destinatário após o documento ser assinado.
+Quando o usuário receber a tarefa de Analisar solicitação, ele deve executá-la conforme mostrado na imagem abaixo:
+ 
+![Analisar-Solicitacao.png](https://i.postimg.cc/sDxwXWdv/Analisar-Solicitacao.png)
+
+Quando a tarefa for executada você deve escolher uma ação, nesse caso será escolhido a ação responder.
+
+![Analisar-Solicitacao2.png](https://i.postimg.cc/KcJ0xNW6/Analisar-Solicitacao2.png)
+
+Confirme a análise da solicitação.
+ 
+![Confirmar-Analise.png](https://i.postimg.cc/k4wvMJTQ/Confirmar-Analise.png)
+
+Selecione a opção SIM para concluir esta atividade.
+ 
+![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)
+
+Automaticamente será aberta uma nova tela permitindo para você redigir sua resposta da correspondência.
+1. Informe a síntese de resposta.
+2. Caso você possuir permissão para assinar essa opção será mostrada na tela para você selecioná-la caso queira assinar a sua resposta da correspondência.
+
+![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)
+
+Redação
+1.	Redija o texto dentro desse campo editor conforme a sua necessidade.
+2.	Em anexos é possível adicionar um ou mais arquivos dês de que o tamanho máximo seja de 35 MB.
+
+![2-Etapa-Processo.png](https://i.postimg.cc/k5bjYx3S/2-Etapa-Processo.png)
+
+Assinadores do memorando – Essa opção será mostrada quando a opção “Somente eu irei assinar” não estiver disponível ou quando ela não for selecionada. 
+
+![Assinadores-Memo.png](https://i.postimg.cc/qvYbG1Y0/Assinadores-Memo.png)
+
+(ETAPA JÁ MOSTRADA ANTERIORMENTE)
+
+ 
+
+
+Clique em salvar correspondência
+
+![Salvar-Correspondencia.png](https://i.postimg.cc/SsmGp2fQ/Salvar-Correspondencia.png)
+
+Selecione a opção SIM para concluir esta atividade.
+
+![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
+
+
+Assinar resposta 
+
+![Assinar-Resposta.png](https://i.postimg.cc/s2dcw0Bh/Assinar-Resposta.png)
+
+(ETAPA DE ASSINAR DOCUMENTO JÁ MOSTRADA ANTERIORMENTE)
+
+Uma tarefa de ciência do recebimento de resposta será encaminhada tanto para o usuário que redigiu a correspondência quanto para o usuário assinador.
+Execute-a  clicando sobre o ícone de executar conforme a imagem abaixo:
+
+
+![Ciencia-Recebimento-Resposta.png](https://i.postimg.cc/Dwb6QKzh/Ciencia-Recebimento-Resposta.png)
+
+Ao executá-la você deve escrever uma mensagem informando sua ciência do recebimento de resposta e clicar em confirmar.
+ 
+![Ciencia-Recebimento-Resposta2.png](https://i.postimg.cc/qMFQC74Q/Ciencia-Recebimento-Resposta2.png)
+
+Selecione a opção SIM para que a atividade seja concluída.
+ 
+![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
+
+
