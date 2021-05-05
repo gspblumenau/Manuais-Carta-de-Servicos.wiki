@@ -153,23 +153,28 @@ O usuário pode optar por realizar uma das 4 opções da correspondência em abe
 ![Assinar-Documento.png](https://i.postimg.cc/L5NvgDfc/Assinar-Documento.png)<br/>
  
 
-Ao assinar o documento sua senha da assinatura (senha do seu login de usuário) deve ser informada e assinar o documento.
+Ao assinar o documento sua (senha do seu login de usuário) deverá ser informada para assinar digitalmente o documento.<br/>
 
 ![Senha-Assinatura.png](https://i.postimg.cc/sfwJcnQ8/Senha-Assinatura.png)<br/>
 
 
-## **Confirme a sua assinatura para continuar.**
+Confirme a sua assinatura para continuar.<br/>
  
-![Confirmar-Assinatura.png](https://i.postimg.cc/YqCdBcBM/Confirmar-Assinatura.png)
+![Confirmar-Assinatura.png](https://i.postimg.cc/YqCdBcBM/Confirmar-Assinatura.png)<br/>
 
-## **Confirme a conclusão da atividade.**
 
-![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)
+Confirme a conclusão da atividade.<br/>
 
-## **Ciência do recebimento.**
-Os destinatários receberão uma atividade de ciência do recebimento, para executá-la você deve clicar no ícone executar.
+![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
+
+
+### CIÊNCIA DO RECEBIMENTO
+
+A correspondência será encaminhada para o destinatário responsável e receberão como ciência do recebimento.(SERVIDOR, RECEPÇÃO SECRETARIA, OUTROS...).<br/>
+Clique no ícone executar, para realizar a atividade.<br/>
  
-![Ci-ncia-Recebimento.png](https://i.postimg.cc/pTQsRRdX/Ci-ncia-Recebimento.png)
+![Ci-ncia-Recebimento.png](https://i.postimg.cc/pTQsRRdX/Ci-ncia-Recebimento.png)<br/>
+
 
 Quando executada a atividade de recebimento uma tela conforme a imagem abaixo será aberta:
 1. Essa opção permite você selecionar se deseja ou não encaminhar a correspondência para outro usuário.
