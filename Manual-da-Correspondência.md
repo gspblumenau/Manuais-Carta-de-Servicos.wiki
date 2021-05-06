@@ -1,5 +1,15 @@
 ### Serviço de Correspondência para uso exclusivo dos servidores cadastrados no Sistema Processo Digital.
 
+Tutorial - Criando uma correspondência<br/>
+https://www.youtube.com/watch?v=b1H_0opLtik
+
+Tutorial - Assinar digitalmente a correspondência<br/>
+https://www.youtube.com/watch?v=HKQ8nQxFAeo
+
+Tutorial - Responder um memorando de solicitação<br/>
+https://www.youtube.com/watch?v=c4dk6dVYD5Q
+
+### MANUAL
 
 1. No campo **PESQUISAR** escreva o nome do processo “Correspondência”.
 2. Clique sobre o nome Correspondência para iniciar um processo.
