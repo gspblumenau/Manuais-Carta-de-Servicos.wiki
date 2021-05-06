@@ -4,7 +4,7 @@ Para acessar o sistema o usuário deverá acessar o link: http://processodigital
 
 Após acessar o link acima você será redirecionado para uma tela de autenticação na qual você deverá informar seu login ou então realizar um cadastro.
 
-![telalogin.png](https://i.postimg.cc/7LjB3TSt/telalogin.png)
+![telalogin.png](https://i.postimg.cc/43W8bqY1/telalogin.png)
 
 **1° Etapa do Cadastro**
 
