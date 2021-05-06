@@ -170,7 +170,7 @@ Confirme a conclusão da atividade.<br/>
 
 ### CIÊNCIA DO RECEBIMENTO
 
-A correspondência será encaminhada para o destinatário responsável e receberão como ciência do recebimento.(SERVIDOR, RECEPÇÃO SECRETARIA, OUTROS...).<br/>
+A correspondência será encaminhada para o destinatário responsável e receberão a tarefa como ciência do recebimento.(SERVIDOR, RECEPÇÃO SECRETARIA, OUTROS...).<br/>
 Clique no ícone executar, para realizar a atividade.<br/>
  
 ![Ci-ncia-Recebimento.png](https://i.postimg.cc/pTQsRRdX/Ci-ncia-Recebimento.png)<br/>
@@ -188,30 +188,35 @@ Caso você não encaminhou o processo para outro usuário o processo se encerra 
 
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
 
+
 ### OBJETIVO DO MEMORANDO - **SOLICITAÇÃO**
 
-Caso a correspondência encaminhada possuir o objetivo de solicitação, a tarefa “Analisar solicitação” será encaminhada para o destinatário após o documento ser assinado.
-Quando o usuário receber a tarefa de Analisar solicitação, ele deve executá-la conforme mostrado na imagem abaixo:
+Após encaminhar um memorando solicitação, a tarefa “Analisar solicitação” será recebida pelo destinatário.<br/>
+O usuário executa a tarefa, conforme mostrado na imagem abaixo:<br/>
  
-![Analisar-Solicitacao.png](https://i.postimg.cc/sDxwXWdv/Analisar-Solicitacao.png)
+![Analisar-Solicitacao.png](https://i.postimg.cc/sDxwXWdv/Analisar-Solicitacao.png)<br/>
 
-Quando a tarefa for executada você deve escolher uma ação, nesse caso será escolhido a ação responder.
 
-![Analisar-Solicitacao2.png](https://i.postimg.cc/KcJ0xNW6/Analisar-Solicitacao2.png)
+Quando a tarefa for executada você deve escolher uma ação, nesse caso foi escolhido a ação responder.<br/>
 
-Confirme a análise da solicitação.
+![Analisar-Solicitacao2.png](https://i.postimg.cc/KcJ0xNW6/Analisar-Solicitacao2.png)<br/>
+
+
+Confirme a análise da solicitação.<br/>
  
-![Confirmar-Analise.png](https://i.postimg.cc/k4wvMJTQ/Confirmar-Analise.png)
+![Confirmar-Analise.png](https://i.postimg.cc/k4wvMJTQ/Confirmar-Analise.png)<br/>
 
-Selecione a opção SIM para concluir esta atividade.
+
+Selecione a opção SIM para concluir esta atividade.<br/>
  
-![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)
+![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
 
-Automaticamente será aberta uma nova tela permitindo para você redigir sua resposta da correspondência.
+
+Automaticamente será aberta uma nova tela permitindo para você redigir sua resposta da correspondência de solicitação.
 1. Informe a síntese de resposta.
-2. Caso você possuir permissão para assinar essa opção será mostrada na tela para você selecioná-la caso queira assinar a sua resposta da correspondência.
+2. Caso possuir permissão para assinar essa opção será mostrada na tela para você selecioná-la caso queira assinar a sua resposta da correspondência.
 
-![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)
+![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)<br/>
 
 ### REDAÇÃO
 1.	Redija o texto dentro desse campo editor conforme a sua necessidade.
