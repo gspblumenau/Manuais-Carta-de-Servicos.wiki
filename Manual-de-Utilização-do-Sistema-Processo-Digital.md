@@ -1,5 +1,7 @@
 O objetivo principal do uso do sistema é a eliminação do uso de papel e circulação física de documentos da Prefeitura de Blumenau. 
 
+TUTORIAL 
+
 Para acessar o sistema o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
 
 Após acessar o link acima você será redirecionado para essa tela conforme imagem abaixo:<br/>
