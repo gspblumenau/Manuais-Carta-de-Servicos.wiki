@@ -2,11 +2,16 @@ O objetivo principal do uso do sistema é a eliminação do uso de papel e circu
 
 Para acessar o sistema o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
 
-Após acessar o link acima você será redirecionado para uma tela de autenticação na qual você deverá informar seu login ou então realizar um cadastro.
+Após acessar o link acima você será redirecionado para essa tela conforme imagem abaixo:<br/>
+1. Login do Cidadão;<br/>
+2. Login do Servidor;<br/>
 
-![telalogin.png](https://i.postimg.cc/43W8bqY1/telalogin.png)
+![telalogin.png](https://i.postimg.cc/43W8bqY1/telalogin.png)<br/>
 
-**1° Etapa do Cadastro**
+
+Para se cadastrar no sistema, siga as etapas abaixo.<br/>
+
+**1° Etapa do Cadastro**<br/>
 
 1. Selecione a autenticação **PESSOA FÍSICA**. 
 2. Informe seu **CPF**.
