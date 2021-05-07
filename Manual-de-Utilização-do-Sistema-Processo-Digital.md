@@ -336,7 +336,7 @@ Suporte ao sistema de processos:<br/>
 Atendimento pelo ícone de suporte:<br/>
 [![icone-Suporte.jpg](https://i.postimg.cc/MHtXvBH4/icone-Suporte.jpg)](https://postimg.cc/Fkdh67jg)<br/>
 
-Atendimento por e-mail: suporteprocesso@blumenau.sc.gov.br<br/>
+Ou atendimento por e-mail: suporteprocesso@blumenau.sc.gov.br<br/>
 Por gentileza informar no e-mail:<br/>
 * Nome Completo<br/>
 * CPF<br/>
