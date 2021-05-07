@@ -252,7 +252,8 @@ Selecione a opção SIM para concluir esta atividade.
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
 
 
-### Assinar resposta 
+
+[### ASSINAR RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#assinar-documento)
 
 ![Assinar-Resposta.png](https://i.postimg.cc/s2dcw0Bh/Assinar-Resposta.png)
 
