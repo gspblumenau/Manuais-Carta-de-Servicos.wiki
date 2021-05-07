@@ -52,7 +52,7 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 
 
-### REDAÇÃO
+### REDACAO
 
 1. Redija o texto dentro desse campo editor conforme a sua necessidade.<br/>
 2. Em anexos é possível adicionar um ou mais arquivos. 
