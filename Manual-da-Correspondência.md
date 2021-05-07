@@ -228,49 +228,40 @@ Automaticamente será aberta uma nova tela permitindo para você redigir sua res
 
 ![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)<br/>
 
-### REDAÇÃO
-1.	Redija o texto dentro desse campo editor conforme a sua necessidade.
-2.	Em anexos é possível adicionar um ou mais arquivos dês de que o tamanho máximo seja de 35 MB.
 
-![2-Etapa-Processo.png](https://i.postimg.cc/k5bjYx3S/2-Etapa-Processo.png)
-
-Assinadores do memorando – Essa opção será mostrada quando a opção “Somente eu irei assinar” não estiver disponível ou quando ela não for selecionada. 
-
-![Assinadores-Memo.png](https://i.postimg.cc/qvYbG1Y0/Assinadores-Memo.png)
-
-(ETAPA JÁ MOSTRADA ANTERIORMENTE)
-
- 
+[REDAÇÃO DA RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#reda%C3%87%C3%83o)<br/>
 
 
-Clique em salvar correspondência
+[ASSINADORES RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#assinadores)<br/>
 
-![Salvar-Correspondencia.png](https://i.postimg.cc/SsmGp2fQ/Salvar-Correspondencia.png)
 
-Selecione a opção SIM para concluir esta atividade.
+Clique em salvar correspondência.<br/>
+
+![Salvar-Correspondencia.png](https://i.postimg.cc/SsmGp2fQ/Salvar-Correspondencia.png)<br/>
+
+Selecione a opção SIM para concluir esta atividade.<br/>
 
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
 
 
 
-[### ASSINAR RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#assinar-documento)
+[ASSINAR RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#assinar-documento)<br/>
 
-![Assinar-Resposta.png](https://i.postimg.cc/s2dcw0Bh/Assinar-Resposta.png)
 
-(ETAPA DE ASSINAR DOCUMENTO JÁ MOSTRADA ANTERIORMENTE)
-
-Uma tarefa de ciência do recebimento de resposta será encaminhada tanto para o usuário que redigiu a correspondência quanto para o usuário assinador.
+### CIÊNCIA DO RECEBIMENTO DE RESPOSTA
+A correspondência resposta será encaminhada para o redator e assinador e receberão a tarefa como ciência do recebimento.(SERVIDOR, RECEPÇÃO SECRETARIA, OUTROS...)
+Uma tarefa de ciência do recebimento de resposta para quem redigiu e assinou a correspondência quanto para o usuário assinador.
 Execute-a  clicando sobre o ícone de executar conforme a imagem abaixo:
 
 
-![Ciencia-Recebimento-Resposta.png](https://i.postimg.cc/Dwb6QKzh/Ciencia-Recebimento-Resposta.png)
+![Ciencia-Recebimento-Resposta.png](https://i.postimg.cc/Dwb6QKzh/Ciencia-Recebimento-Resposta.png)<br/>
+
 
 Ao executá-la você deve escrever uma mensagem informando sua ciência do recebimento de resposta e clicar em confirmar.
  
-![Ciencia-Recebimento-Resposta2.png](https://i.postimg.cc/qMFQC74Q/Ciencia-Recebimento-Resposta2.png)
+![Ciencia-Recebimento-Resposta2.png](https://i.postimg.cc/qMFQC74Q/Ciencia-Recebimento-Resposta2.png)<br/>
 
-Selecione a opção SIM para que a atividade seja concluída.
+
+Selecione a opção SIM para que a atividade seja concluída.<br/>
  
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
-
-
