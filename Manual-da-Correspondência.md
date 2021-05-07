@@ -229,7 +229,7 @@ Automaticamente será aberta uma nova tela permitindo para você redigir sua res
 ![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)<br/>
 
 
-[REDAÇÃO DA RESPOSTA](https://bityli.com/DD4wz)<br/>
+[REDAÇÃO DA RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#reda%C3%87%C3%83o)<br/>
 
 
 [ASSINADORES RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#assinadores)<br/>
