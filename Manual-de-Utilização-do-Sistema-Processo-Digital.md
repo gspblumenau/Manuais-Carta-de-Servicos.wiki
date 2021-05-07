@@ -327,26 +327,25 @@ X - Para apagar as informações que você incluiu nos campos acima clique em LI
 ![Consulta-Processos.png](https://i.postimg.cc/rynt0fPb/Consulta-Processos.png)<br/>
 
 
-## Importante
+## IMPORTANTE
 
-Algumas situações apresentadas no manual podem não estar disponíveis para todos os usuários. 
+Algumas situações apresentadas no manual podem não estar disponíveis para todos os usuários.<br/>
 
-Suporte ao sistema de processos:
+Suporte ao sistema de processos:<br/>
 
-Atendimento pelo ícone de suporte: 
-[![icone-Suporte.jpg](https://i.postimg.cc/MHtXvBH4/icone-Suporte.jpg)](https://postimg.cc/Fkdh67jg)
+Atendimento pelo ícone de suporte:<br/>
+[![icone-Suporte.jpg](https://i.postimg.cc/MHtXvBH4/icone-Suporte.jpg)](https://postimg.cc/Fkdh67jg)<br/>
 
+Atendimento por e-mail: suporteprocesso@blumenau.sc.gov.br<br/>
+Por gentileza informar no e-mail:<br/>
+* Nome Completo<br/>
+* CPF<br/>
+* Situação, problema, dificuldade encontrada (de forma clara)<br/>
+* Telefone para um eventual contato (caso necessário)<br/>
+* Ausência das informações e do Print (foto/captura da tela) impossibilita análise e retorno.<br/>
 
-Atendimento por e-mail: suporteprocesso@blumenau.sc.gov.br
-Por gentileza informar no e-mail:
-> Nome Completo
-> CPF
-> Situação, problema, dificuldade encontrada (de forma clara)
-> Telefone para um eventual contato (caso necessário)
-> Ausência das informações e do Print (foto/captura da tela) impossibilita análise e retorno.
+Este e-mail é exclusivo para situações relacionadas ao sistema, não recebemos nenhum tipo de declaração/documento/atestado.<br/>
 
-Este e-mail é exclusivo para situações relacionadas ao sistema, não recebemos nenhum tipo de declaração/documento/atestado.
-
-**Horário de Atendimento das 08:00h às 12:00h / 13:30h às 17:30h**
+**Horário de Atendimento das 08:00h às 12:00h / 13:30h às 17:30h**<br/>
 
 _DOCUMENTO ATUALIZADO POR SEGG - DIRETORIA DE SISTEMAS E INOVAÇÃO_
