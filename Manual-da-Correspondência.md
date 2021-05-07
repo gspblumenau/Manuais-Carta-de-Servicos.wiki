@@ -52,9 +52,9 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 
 
-### REDIJA O CONTEÚDO
+### REDIJA O TEXTO
 
-1. Digite o texto dentro desse campo editor.<br/>
+1. Utilize esse campo para digitar seu texto e editar.<br/>
 2. Em anexos é possível adicionar um ou mais arquivos. 
 
 ![2-Etapa-Processo.png](https://i.postimg.cc/k5bjYx3S/2-Etapa-Processo.png)<br/>
