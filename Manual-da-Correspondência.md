@@ -267,3 +267,21 @@ Selecione a opção SIM para que a atividade seja concluída.<br/>
 
 
 
+## IMPORTANTE
+Algumas situações apresentadas podem não estar disponíveis para todos os usuários.
+
+Suporte relacionado ao sistema de processos:
+
+Atendimento exclusivamente por e-mail: suporteprocesso@blumenau.sc.gov.br
+
+Para suporte ao sistema de processos favor enviar um e-mail informando:
+
+Nome Completo e CPF
+Situação, problema, dificuldade encontrada (de forma clara)
+Telefone para um eventual contato (caso necessário)
+Ausência das informações e do Print (foto/captura da tela) impossibilita análise e retorno.
+Este e-mail é exclusivo para situações relacionadas ao sistema, não recebemos nenhum tipo de declaração/documento/atestado.
+
+*Horário de Atendimento das 08:00h às 12:00h / 13:30h às 17:30h
+
+DOCUMENTO ATUALIZADO POR SEGG - DIRETORIA DE SISTEMAS E INOVAÇÃO
