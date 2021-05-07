@@ -54,7 +54,7 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 ### REDIJA O CONTEÚDO
 
-1. Digite o texto Dentro desse campo editor conforme a sua necessidade.<br/>
+1. Digite o texto dentro desse campo editor.<br/>
 2. Em anexos é possível adicionar um ou mais arquivos. 
 
 ![2-Etapa-Processo.png](https://i.postimg.cc/k5bjYx3S/2-Etapa-Processo.png)<br/>
@@ -229,7 +229,7 @@ Automaticamente será aberta uma nova tela permitindo para você redigir sua res
 ![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)<br/>
 
 Próxima etapa será a redação, clique no link abaixo para o passo a passo.<br/>
-[REDAÇÃO DA RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#reda%C3%87%C3%83o)<br/>
+[REDAÇÃO DA RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#redija-o-conte%C3%9Ado)<br/>
 
 
 Próxima etapa será adicionar o assinador, clique no link abaixo para o passo a passo.<br/>
