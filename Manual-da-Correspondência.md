@@ -228,10 +228,11 @@ Automaticamente será aberta uma nova tela permitindo para você redigir sua res
 
 ![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)<br/>
 
-
+Próxima etapa será a redação, clique no link abaixo para o passo a passo.<br/>
 [REDAÇÃO DA RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#reda%C3%87%C3%83o)<br/>
 
 
+Próxima etapa será adicionar o assinador, clique no link abaixo para o passo a passo.<br/>
 [ASSINADORES RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#assinadores)<br/>
 
 
@@ -244,7 +245,7 @@ Selecione a opção SIM para concluir esta atividade.<br/>
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
 
 
-
+Próxima etapa será assinar a resposta, clique no link abaixo para o passo a passo.<br/>
 [ASSINAR RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#assinar-documento)<br/>
 
 
