@@ -327,23 +327,26 @@ X - Para apagar as informações que você incluiu nos campos acima clique em LI
 ![Consulta-Processos.png](https://i.postimg.cc/rynt0fPb/Consulta-Processos.png)<br/>
 
 
-
 ## Importante
 
-Algumas situações apresentadas podem não estar disponíveis para todos os usuários. 
+Algumas situações apresentadas no manual podem não estar disponíveis para todos os usuários. 
 
-Suporte relacionado ao sistema de processos:
+Suporte ao sistema de processos:
 
-Atendimento exclusivamente por e-mail: suporteprocesso@blumenau.sc.gov.br
+Atendimento pelo ícone de suporte: 
+[![icone-Suporte.jpg](https://i.postimg.cc/MHtXvBH4/icone-Suporte.jpg)](https://postimg.cc/Fkdh67jg)
 
-Para suporte ao sistema de processos favor enviar um e-mail informando:
-- Nome Completo e CPF
-- Situação, problema, dificuldade encontrada (de forma clara)
-- Telefone para um eventual contato (caso necessário)
-- Ausência das informações e do Print (foto/captura da tela) impossibilita análise e retorno.
+
+Atendimento por e-mail: suporteprocesso@blumenau.sc.gov.br
+Por gentileza informar no e-mail:
+> Nome Completo
+> CPF
+> Situação, problema, dificuldade encontrada (de forma clara)
+> Telefone para um eventual contato (caso necessário)
+> Ausência das informações e do Print (foto/captura da tela) impossibilita análise e retorno.
 
 Este e-mail é exclusivo para situações relacionadas ao sistema, não recebemos nenhum tipo de declaração/documento/atestado.
 
-*Horário de Atendimento das 08:00h às 12:00h / 13:30h às 17:30h
+**Horário de Atendimento das 08:00h às 12:00h / 13:30h às 17:30h**
 
 _DOCUMENTO ATUALIZADO POR SEGG - DIRETORIA DE SISTEMAS E INOVAÇÃO_
