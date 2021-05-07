@@ -229,7 +229,7 @@ Automaticamente será aberta uma nova tela permitindo para você redigir sua res
 ![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)<br/>
 
 
-[REDAÇÃO DA RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#reda%C3%87%C3%83o)<br/>
+[REDAÇÃO DA RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#reda%C3%87%C3%83o)
 
 
 [ASSINADORES RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#assinadores)<br/>
@@ -249,10 +249,8 @@ Selecione a opção SIM para concluir esta atividade.<br/>
 
 
 ### CIÊNCIA DO RECEBIMENTO DE RESPOSTA
-A correspondência resposta será encaminhada para o redator e assinador e receberão a tarefa como ciência do recebimento.(SERVIDOR, RECEPÇÃO SECRETARIA, OUTROS...)
-Uma tarefa de ciência do recebimento de resposta para quem redigiu e assinou a correspondência quanto para o usuário assinador.
-Execute-a  clicando sobre o ícone de executar conforme a imagem abaixo:
-
+A correspondência resposta será encaminhada para o redator e assinador e receberão a tarefa como ciência do recebimento de resposta.
+Execute-a clicando sobre o ícone de executar conforme a imagem abaixo:
 
 ![Ciencia-Recebimento-Resposta.png](https://i.postimg.cc/Dwb6QKzh/Ciencia-Recebimento-Resposta.png)<br/>
 
@@ -265,3 +263,6 @@ Ao executá-la você deve escrever uma mensagem informando sua ciência do receb
 Selecione a opção SIM para que a atividade seja concluída.<br/>
  
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
+
+
+
