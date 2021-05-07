@@ -229,7 +229,7 @@ Automaticamente será aberta uma nova tela permitindo para você redigir sua res
 ![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)<br/>
 
 Próxima etapa será a redação, clique no link abaixo para o passo a passo.<br/>
-[REDAÇÃO DA RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#redija-o-conte%C3%9Ado)<br/>
+[REDAÇÃO DA RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#redija-o-texto)
 
 
 Próxima etapa será adicionar o assinador, clique no link abaixo para o passo a passo.<br/>
