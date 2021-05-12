@@ -1,4 +1,4 @@
-SERVIÇO DE ATUALIZAÇÃO DE DADOS CPF COM RECEITA FEDERAL
+SERVIÇO DE ATUALIZAÇÃO DE DADOS CPF COM A RECEITA FEDERAL PARA EXCLUSIVO DOS SERVIDORES CADASTRADOS NO SISTEMA PROCESSO DIGITAL
 
 Para acessar o sistema de processos o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
 
