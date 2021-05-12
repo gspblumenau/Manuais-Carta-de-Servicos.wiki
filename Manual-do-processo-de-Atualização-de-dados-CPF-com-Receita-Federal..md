@@ -9,20 +9,21 @@
 
 1. Informe o seu CPF.
 2. Informe a data de nascimento.
-3. Anexe um arquivo quando necessário.
-4. Informe o e-mail da unidade para que seja possível retornar o chamado.
-5. Caso você queira acessar o site da receita federal clique sobre o "Clique aqui".
+3. Caso você queira acessar o site da receita federal clique sobre o "Clique aqui".
+4. Anexe um arquivo quando necessário.
+5. Informe o e-mail da unidade para que seja possível retornar o chamado.
 6. Descreva qual é a divergência.
 
 Após preencher todos os campos necessários clique em confirmar para dar continuidade no processo.
 
-![Atualizar-Cad-Sus.png](https://i.postimg.cc/hGFm84z7/Atualizar-Cad-Sus.png)
+![Atualizar-Cad-Sus.png](https://i.postimg.cc/T1Dfyj6W/Atualizar-Cad-Sus.png)
 
 Após confirmar a atividade será mostrado o número do protocolo do processo, clique em ok.
 
 ![Protocolo.png](https://i.postimg.cc/htQx7QjB/Protocolo.png)
 
 Depois que a solicitação de atualização de dados CadSus for concluída, uma atividade ficará pendente na caixa de entrada do usuário que possuir permissão de atualizar o cadastro.
+
 Para executar a atividade o usuário deverá clicar no ícone de executar conforme mostrado na imagem abaixo.
 
 ![Atualizar.png](https://i.postimg.cc/7PXgvycp/Atualizar.png)
@@ -41,6 +42,7 @@ Uma mensagem informando a conclusão da atividade será mostrada na sua tela, se
 ![Concluir-Atividade.png](https://i.postimg.cc/7Y6SwWrb/Concluir-Atividade.png)
 
 Após a atualização de dados CadSUS for concluída, uma atividade de ciência do encerramento ficará pendente na caixa de entrada do usuário que realizou a solicitação para atualizar o cadastro.
+
 Para executar a atividade o usuário deverá clicar no ícone de executar conforme mostrado na imagem abaixo.
 
 ![Ciencia-Encerramento1.png](https://i.postimg.cc/DyMLZP76/Ciencia-Encerramento1.png)
