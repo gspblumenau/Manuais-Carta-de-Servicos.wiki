@@ -2,10 +2,7 @@ SERVIÇO DE ATUALIZAÇÃO DE DADOS CPF COM A RECEITA FEDERAL PARA EXCLUSIVO DOS 
 
 Para acessar o sistema o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
 
-Caso você não possua um cadastro de usuário **SERVIDOR** acesse o link do [manual de utilização do sistemas de processo](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o-do-Sistema-Processo-Digital)
-
-
-***
+Caso você não possua um cadastro de usuário **SERVIDOR** acesse o link do [Manual de Utilização do Sistema Processo Digital](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o-do-Sistema-Processo-Digital)
 
 
 Após o login ser concluído, você será redirecionado para a tela **NOVO PROCESSO** conforme a imagem abaixo:
