@@ -12,20 +12,20 @@ Após o [Login no Sistema](https://github.com/gspblumenau/Manuais-Carta-de-Servi
 
 A tela **NOVO PROCESSO** irá aparecer. 
 
-1. No campo PESQUISAR informe "CPF".
-2. Clique sobre o nome "Atualização de dados CPF com Receita Federal" para iniciar um processo.
+1. No campo PESQUISAR informe "CPF, Atualização".<br/>
+2. Clique sobre o nome do serviço "Atualização de dados CPF com Receita Federal" para iniciar um processo.<br/>
 
-![Criar-Processo.png](https://i.postimg.cc/qq76BzYW/Criar-Processo.png)
+![Criar-Processo.png](https://i.postimg.cc/qq76BzYW/Criar-Processo.png)<br/>
 
 
-### SOLICITAR ATUALIZAÇÃO CADASTRO CADSUS 
+### ATUALIZAR CADASTRO CADSUS 
 
-1. Informe o CPF que precisa ser corrigido.
-2. Informe a data de nascimento.
-3. Consulte o site da receita federal clicando sobre o "Clique aqui".
-4. Anexe o arquivo encontrado na pesquisa anterior.
-5. Informe o e-mail da unidade para que seja possível retornar o chamado.
-6. Descreva qual é a divergência, exemplo: Nome errado, naturalidade, data de nascimento, etc.
+1. Informe o CPF que precisa ser corrigido.<br/>
+2. Informe a data de nascimento.<br/>
+3. Consulte o site da receita federal clicando sobre o "Clique aqui".<br/>
+4. Anexe o arquivo encontrado na pesquisa anterior.<br/>
+5. Informe o e-mail da unidade, para retornar o chamado.<br/>
+6. Descreva qual é a divergência, exemplo: Nome errado, naturalidade, data de nascimento, etc.<br/>
 
 Após preencher todos os campos necessários clique em confirmar para dar continuidade no processo.
 
