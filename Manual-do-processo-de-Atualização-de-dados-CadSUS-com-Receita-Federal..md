@@ -19,11 +19,9 @@ Após preencher todos os campos necessários clique em confirmar para dar contin
 Após confirmar a atividade será mostrado o número do protocolo do processo, clique em ok.
 ![Protocolo.png](https://i.postimg.cc/htQx7QjB/Protocolo.png)
 
-![Situacao.png](https://i.postimg.cc/vBh6dWPW/Situacao.png)
-
-
 ![Atualizar.png](https://i.postimg.cc/7PXgvycp/Atualizar.png)
 
+![Situacao.png](https://i.postimg.cc/vBh6dWPW/Situacao.png)
 
 ![Concluir-Atividade.png](https://i.postimg.cc/7Y6SwWrb/Concluir-Atividade.png)
 
