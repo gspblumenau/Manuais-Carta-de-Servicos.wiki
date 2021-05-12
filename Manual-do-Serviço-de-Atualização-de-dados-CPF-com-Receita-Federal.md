@@ -27,11 +27,10 @@ A tela **NOVO PROCESSO** irá aparecer.
 5. Informe o e-mail da unidade, para retornar o chamado.<br/>
 6. Descreva qual é a divergência, exemplo: Nome errado, naturalidade, data de nascimento, etc.<br/>
 
+![Atualizar-Cad-Sus.png](https://i.postimg.cc/T1Dfyj6W/Atualizar-Cad-Sus.png)<br/>
 Após preencher todos os campos necessários clique em confirmar para dar continuidade no processo.
 
-![Atualizar-Cad-Sus.png](https://i.postimg.cc/T1Dfyj6W/Atualizar-Cad-Sus.png)
-
-Após confirmar a atividade será mostrado o número do protocolo do processo, clique em ok.
+Após confirmar, o número do protocolo do processo, clique em ok.
 
 ![Protocolo.png](https://i.postimg.cc/htQx7QjB/Protocolo.png)
 
