@@ -1,4 +1,4 @@
-Manual de Utilização do Serviço Atualização de dados CPF com Receita Federal
+SERVIÇO DE ATUALIZAÇÃO DE DADOS CPF COM RECEITA FEDERAL
 
 Para acessar o sistema de processos o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
 
