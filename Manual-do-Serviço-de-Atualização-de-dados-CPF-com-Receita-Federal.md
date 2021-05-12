@@ -7,14 +7,16 @@ Caso você não possua um cadastro de usuário **SERVIDOR** acesse o link do [Ma
 
 
 ## MANUAL
-Após o login ser concluído, você será redirecionado para a tela **NOVO PROCESSO** conforme a imagem abaixo:
+
+Após o [Login no Sistema](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o-do-Sistema-Processo-Digital#login-no-sistema)
+
+A tela **NOVO PROCESSO** irá aparecer. 
 
 1. No campo PESQUISAR informe "CPF".
 2. Clique sobre o nome "Atualização de dados CPF com Receita Federal" para iniciar um processo.
 
 ![Criar-Processo.png](https://i.postimg.cc/qq76BzYW/Criar-Processo.png)
 
-***
 
 ### SOLICITAR ATUALIZAÇÃO CADASTRO CADSUS 
 
@@ -62,4 +64,4 @@ Após preencher todos os campos necessários clique em confirmar para encerrar o
 
 Uma mensagem informando a conclusão da atividade será mostrada na sua tela, selecione a opção SIM para encerrar o processo.
 
-![Concluir-Atividade.png](https://i.postimg.cc/7Y6SwWrb/Concluir-Atividade.png)
+![Concluir-Atividade.png](https://i.postimg.cc/7Y6SwWrb/Concluir-Atividade.png)> 
