@@ -1,4 +1,35 @@
+Para acessar o sistema o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
+
+Tutorial - Login Institucional;<br/>
+https://www.youtube.com/watch?v=a2ni14uxibE
+
 ### MANUAL
+
+Após acessar o link acima você será redirecionado para essa tela conforme imagem abaixo:<br/>
+1. Login do Servidor;<br/>
+
+![Login-Servidor.png](https://i.postimg.cc/kg2j87YK/Login-Servidor.png)
+
+### LOGIN NO SISTEMA
+
+1. Selecione o tipo de autenticação para Pessoa física.
+2. Informe seu CPF.
+3. Informe sua senha.
+4. Clique em entrar.
+
+![5.png](https://i.postimg.cc/MphHgdPc/5.png)<br/>
+
+
+Caso seja a primeira vez que vá conectar como servidor, a seguinte tela irá aparecer:
+
+1. Marque a caixa caso queira utilizar o mesmo e-mail do perfil.
+2. Informe seu e-mail e realize a confirmação dele.
+3. Clique em **CONFIRMAR** para conectar no sistema.
+
+![7-PRIMEIRO-LOGIN-SERVIDOR.png](https://i.postimg.cc/g08jp8Qg/7-PRIMEIRO-LOGIN-SERVIDOR.png)<br/>
+
+
+Após o login ser concluído, você será redirecionado para a tela **NOVO PROCESSO** conforme a imagem abaixo:
 
 1. No campo PESQUISAR escreva o nome do processo "Atualização de dados CPF com Receita Federal".
 2. Clique sobre o nome "Atualização de dados CPF com Receita Federal" para iniciar um processo.
