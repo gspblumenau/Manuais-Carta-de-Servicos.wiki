@@ -35,34 +35,38 @@ Após confirmar, o número do protocolo do processo será gerado, clique em ok.<
 
 ![Protocolo.png](https://i.postimg.cc/htQx7QjB/Protocolo.png)<br/>
 
-***
-
-### ABERTO UMA TAREFA PARA O SERVIDOR
-A atividade **Atualização** ficará pendente na caixa de entrada do usuário que possuir permissão de atualizar o cadastro.
-
-Para executar a atividade o usuário deverá clicar no ícone de executar conforme imagem abaixo.
-
-![Atualizar.png](https://i.postimg.cc/7PXgvycp/Atualizar.png)
 
 ***
+
+
+### ABERTO UMA TAREFA PARA O RESPONSÁVEL
+A tarefa **Atualização** ficará pendente na caixa de entrada do usuário que possuir permissão de atualizar o cadastro.<br/>
+
+Para executar a atividade o usuário deverá clicar no ícone de executar conforme imagem abaixo.<br/>
+
+![Atualizar.png](https://i.postimg.cc/7PXgvycp/Atualizar.png)<br/>
+
+
+***
+
 
 ### AGUARDE O RETORNO DO PROTOCOLO
 
-Assim que a atividade for concluída pelo de ciência do encerramento ficará pendente na caixa de entrada do solicitandousuário que realizou a solicitação para atualizar o cadastro.
+Assim que a atividade for concluída, uma tarefa de **Ciência do Encerramento** ficará pendente na caixa de entrada do solicitante.<br/>
 
-Para executar a atividade o usuário deverá clicar no ícone de executar conforme mostrado na imagem abaixo.
+Para prosseguir a atividade o usuário deverá clicar no ícone de executar conforme imagem abaixo.<br/>
 
 ![Ciencia-Encerramento1.png](https://i.postimg.cc/DyMLZP76/Ciencia-Encerramento1.png)
 
 ### CIÊNCIA DO ENCERRAMENTO
 
-1. Informe a opção SIM no campo "Estou ciente".
-2. Digite uma mensagem conforme você achar necessário.
+1. Informe a opção SIM no campo "Estou ciente".<br/>
+2. Digite uma mensagem conforme você achar necessário.<br/>
 
-Após preencher todos os campos necessários clique em confirmar para encerrar o processo.
+Após preencher todos os campos necessários clique em confirmar para encerrar o processo.<br/>
 
 ![Ciencia-Encerramento2.png](https://i.postimg.cc/GpkyX0Gg/Ciencia-Encerramento2.png)
 
-Uma mensagem informando a conclusão da atividade será mostrada na sua tela, selecione a opção SIM para encerrar o processo.
+Uma mensagem de conclusão da atividade será mostrada, selecione a opção SIM para encerrar o processo.<br/>
 
 ![Concluir-Atividade.png](https://i.postimg.cc/7Y6SwWrb/Concluir-Atividade.png)> 
