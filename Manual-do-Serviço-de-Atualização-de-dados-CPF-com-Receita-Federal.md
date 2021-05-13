@@ -1,4 +1,4 @@
-SERVIÇO DE ATUALIZAÇÃO DE DADOS CPF COM A RECEITA FEDERAL PARA EXCLUSIVO DOS SERVIDORES CADASTRADOS NO SISTEMA PROCESSO DIGITAL
+**SERVIÇO DE ATUALIZAÇÃO DE DADOS CPF COM A RECEITA FEDERAL PARA EXCLUSIVO DOS SERVIDORES CADASTRADOS NO SISTEMA PROCESSO DIGITAL**
 
 Para acessar o sistema o usuário deverá acessar o link: http://processodigital.blumenau.sc.gov.br
 
@@ -28,15 +28,19 @@ A tela **NOVO PROCESSO** irá aparecer.
 6. Descreva qual é a divergência, exemplo: Nome errado, naturalidade, data de nascimento, etc.<br/>
 
 ![Atualizar-Cad-Sus.png](https://i.postimg.cc/T1Dfyj6W/Atualizar-Cad-Sus.png)<br/>
-Após preencher todos os campos necessários clique em confirmar para dar continuidade no processo.
 
-Após confirmar, o número do protocolo do processo, clique em ok.
+Após preencher todos os campos obrigatórios, clique em confirmar.<br/>
 
-![Protocolo.png](https://i.postimg.cc/htQx7QjB/Protocolo.png)
+Após confirmar, o número do protocolo do processo será gerado, clique em ok.<br/>
 
-Depois que a solicitação de atualização de dados CadSus for concluída, uma atividade ficará pendente na caixa de entrada do usuário que possuir permissão de atualizar o cadastro.
+![Protocolo.png](https://i.postimg.cc/htQx7QjB/Protocolo.png)<br/>
 
-Para executar a atividade o usuário deverá clicar no ícone de executar conforme mostrado na imagem abaixo.
+***
+
+### ABERTO UMA TAREFA PARA O SERVIDOR
+A atividade **Atualização** ficará pendente na caixa de entrada do usuário que possuir permissão de atualizar o cadastro.
+
+Para executar a atividade o usuário deverá clicar no ícone de executar conforme imagem abaixo.
 
 ![Atualizar.png](https://i.postimg.cc/7PXgvycp/Atualizar.png)
 
@@ -44,9 +48,7 @@ Para executar a atividade o usuário deverá clicar no ícone de executar confor
 
 ### AGUARDE O RETORNO DO PROTOCOLO
 
-***
-
-Após a atualização de dados CadSUS for concluída, uma atividade de ciência do encerramento ficará pendente na caixa de entrada do usuário que realizou a solicitação para atualizar o cadastro.
+Assim que a atividade for concluída pelo de ciência do encerramento ficará pendente na caixa de entrada do solicitandousuário que realizou a solicitação para atualizar o cadastro.
 
 Para executar a atividade o usuário deverá clicar no ícone de executar conforme mostrado na imagem abaixo.
 
