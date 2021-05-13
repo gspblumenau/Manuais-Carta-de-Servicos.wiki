@@ -36,18 +36,12 @@ Após confirmar, o número do protocolo do processo será gerado, clique em ok.<
 ![Protocolo.png](https://i.postimg.cc/htQx7QjB/Protocolo.png)<br/>
 
 
-***
-
-
 ### ABERTO UMA TAREFA PARA O RESPONSÁVEL
 A tarefa **Atualização** ficará pendente na caixa de entrada do usuário que possuir permissão de atualizar o cadastro.<br/>
 
 Para executar a atividade o usuário deverá clicar no ícone de executar conforme imagem abaixo.<br/>
 
 ![Atualizar.png](https://i.postimg.cc/7PXgvycp/Atualizar.png)<br/>
-
-
-***
 
 
 ### AGUARDE O RETORNO DO PROTOCOLO
@@ -70,3 +64,30 @@ Após preencher todos os campos necessários clique em confirmar para encerrar o
 Uma mensagem de conclusão da atividade será mostrada, selecione a opção SIM para encerrar o processo.<br/>
 
 ![Concluir-Atividade.png](https://i.postimg.cc/7Y6SwWrb/Concluir-Atividade.png)> 
+
+
+***
+
+
+## IMPORTANTE
+
+Algumas situações apresentadas no manual podem não estar disponíveis para todos os usuários.<br/>
+
+Suporte ao sistema de processos:<br/>
+
+Atendimento pelo ícone de suporte:<br/>
+[![icone-Suporte.jpg](https://i.postimg.cc/MHtXvBH4/icone-Suporte.jpg)](https://postimg.cc/Fkdh67jg)<br/>
+
+Ou atendimento por e-mail: suporteprocesso@blumenau.sc.gov.br<br/>
+Por gentileza informar no e-mail:<br/>
+* Nome Completo<br/>
+* CPF<br/>
+* Situação, problema, dificuldade encontrada (de forma clara)<br/>
+* Telefone para um eventual contato (caso necessário)<br/>
+* Ausência das informações e do Print (foto/captura da tela) impossibilita análise e retorno.<br/>
+
+Este e-mail é exclusivo para situações relacionadas ao sistema, não recebemos nenhum tipo de declaração/documento/atestado.<br/>
+
+**Horário de Atendimento das 08:00h às 12:00h / 13:30h às 17:30h**<br/>
+
+_DOCUMENTO ATUALIZADO POR SEGG - DIRETORIA DE SISTEMAS E INOVAÇÃO_
