@@ -12,7 +12,7 @@ Após o [Login no Sistema](https://github.com/gspblumenau/Manuais-Carta-de-Servi
 
 A tela **NOVO PROCESSO** irá aparecer. 
 
-1. No campo PESQUISAR informe "CPF, Atualização".<br/>
+1. No campo PESQUISAR informe "CPF ou Atualização".<br/>
 2. Clique sobre o nome do serviço "Atualização de dados CPF com Receita Federal" para iniciar um processo.<br/>
 
 ![Criar-Processo.png](https://i.postimg.cc/qq76BzYW/Criar-Processo.png)<br/>
