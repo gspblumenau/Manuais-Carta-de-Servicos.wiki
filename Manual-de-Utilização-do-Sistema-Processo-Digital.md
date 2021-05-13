@@ -334,7 +334,7 @@ Algumas situações apresentadas no manual podem não estar disponíveis para to
 Suporte ao sistema de processos:<br/>
 
 Atendimento pelo ícone de suporte:<br/>
-[![icone-Suporte.jpg](https://i.postimg.cc/MHtXvBH4/icone-Suporte.jpg)](https://postimg.cc/Fkdh67jg)<br/>
+![Imagem](https://i.postimg.cc/W3BDzBd2/Suporte.png)<br/>
 
 Ou atendimento por e-mail: suporteprocesso@blumenau.sc.gov.br<br/>
 Por gentileza informar no e-mail:<br/>
