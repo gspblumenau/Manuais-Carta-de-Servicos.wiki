@@ -15,7 +15,7 @@ A tela **NOVO PROCESSO** irá aparecer.
 1. No campo PESQUISAR informe "CPF ou Atualização".<br/>
 2. Clique sobre o nome do serviço "Atualização de dados CPF com Receita Federal" para iniciar um processo.<br/>
 
-![Criar-Processo.png](https://i.postimg.cc/qq76BzYW/Criar-Processo.png)<br/>
+![Criar-Processo.png](https://i.postimg.cc/1tpNwws2/Criar-Processo.png)<br/>
 
 
 ### ATUALIZAR CADASTRO CADSUS 
@@ -27,7 +27,7 @@ A tela **NOVO PROCESSO** irá aparecer.
 5. Informe o e-mail da unidade, para retornar o chamado.<br/>
 6. Descreva qual é a divergência, exemplo: Nome errado, naturalidade, data de nascimento, etc.<br/>
 
-![Atualizar-Cad-Sus.png](https://i.postimg.cc/T1Dfyj6W/Atualizar-Cad-Sus.png)<br/>
+![Atualizar-Cad-Sus.png](https://i.postimg.cc/G20y4qwv/Atualizar-Cad-Sus.png)<br/>
 
 Após preencher todos os campos obrigatórios, clique em confirmar.<br/>
 
@@ -59,7 +59,7 @@ Para prosseguir a atividade o usuário deverá clicar no ícone de executar conf
 
 Após preencher todos os campos necessários clique em confirmar para encerrar o processo.<br/>
 
-![Ciencia-Encerramento2.png](https://i.postimg.cc/GpkyX0Gg/Ciencia-Encerramento2.png)
+![Ciencia-Encerramento2.png](https://i.postimg.cc/6Q4Z6FS9/Ciencia-Encerramento2.png)
 
 Uma mensagem de conclusão da atividade será mostrada, selecione a opção SIM para encerrar o processo.<br/>
 
