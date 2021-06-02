@@ -87,7 +87,7 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 ***
 
-![Negrito.png](https://i.postimg.cc/VkVjJdL7/Negrito.png)
+![Negrito.png](https://i.postimg.cc/rwhnyVrj/Negrito.png)
 
 ![Italico.png](https://i.postimg.cc/qqTcpSM4/Italico.png)
 
