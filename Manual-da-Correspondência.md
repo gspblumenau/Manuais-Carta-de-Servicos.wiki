@@ -53,7 +53,8 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 1. Utilize esse campo para digitar seu texto e editar.<br/>
 
-![2-Etapa-Processo.png](https://i.postimg.cc/pyNL1jCG/2-Etapa-Processo.png)
+![2-Etapa-Processo.png](https://i.postimg.cc/RZF6Sd7k/2-Etapa-Processo.png)
+
 
 ### ADICIONE UM ANEXO
 
