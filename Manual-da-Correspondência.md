@@ -55,17 +55,13 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 ![2-Etapa-Processo.png](https://i.postimg.cc/t4xbNVp1/2-Etapa-Processo.png)
 
-## DESCRIÇÃO DAS FORMATAÇÕES MAIS USADAS
-
-### As formatações abaixo são usadas para incluir algo junto ao texto, como por exemplo imagens, tabelas ou uma linha horizontal.
+### DESCRIÇÃO DAS FORMATAÇÕES MAIS USADAS
 
 ![Imagem.png](https://i.postimg.cc/LsGBbhcq/Imagem.png)
 
 ![Tabela.png](https://i.postimg.cc/66CqRTzH/Tabela.png)
 
 ![Linha-Horizontal.png](https://i.postimg.cc/zXqwMsck/Linha-Horizontal.png)
-
-***
 
 ![Lista-Numerada.png](https://i.postimg.cc/kXwNdjrP/Lista-Numerada.png)
 
@@ -84,8 +80,6 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 ![Alinhar-Direita.png](https://i.postimg.cc/GtwKH9z0/Alinhar-Direita.png)
 
 ![Justificado.png](https://i.postimg.cc/v8rL0Y3B/Justificado.png)
-
-***
 
 ![Negrito.png](https://i.postimg.cc/rwhnyVrj/Negrito.png)
 
@@ -107,7 +101,6 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 ![Tamanho.png](https://i.postimg.cc/kGqS0Sf5/Tamanho.png)
 
-***
 
 ### ADICIONE UM ANEXO
 
