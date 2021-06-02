@@ -18,9 +18,7 @@ https://www.youtube.com/watch?v=c4dk6dVYD5Q
 
 
 Essa é a tela inicial do processo, onde você escolhe o tipo de correspondência, quem irá assinar e o destinatário. 
-![Primeira-Tela.png](https://i.postimg.cc/7YgJ99L7/Primeira-Tela.png)<br/>
-
-
+![Primeira-Tela.png](https://i.postimg.cc/xTrmZNXV/Primeira-Tela.png)
 
 ### CABEÇALHO
 
@@ -28,7 +26,6 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 **Interno** – O documento circulará internamente na PMB.<br/>
 **Externo** – Este documento será enviado para pessoas externas físicas e/ou jurídicas.
-
 
 **Tipos de documentos**
 
@@ -47,18 +44,25 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 **Solicitação** – É um documento que solicita algo de um servidor ou secretaria e espera uma resposta.
 
 
-**Síntese** - Informar o assunto da Correspondência.
-![1-Etapa-Processo.png](https://i.postimg.cc/T3hNmztC/1-Etapa-Processo.png)<br/>
+**Assunto** - Informar o assunto da Correspondência.<br/>
+**Somente eu irei assinar** - Esta opção ficará visível caso você tenha permissão para assinar o documento.
 
-
+![1-Etapa-Processo.png](https://i.postimg.cc/jdNHqQpj/1-Etapa-Processo.png)
 
 ### REDIJA O TEXTO
 
 1. Utilize esse campo para digitar seu texto e editar.<br/>
-2. Em anexos é possível adicionar um ou mais arquivos. 
 
-![2-Etapa-Processo.png](https://i.postimg.cc/k5bjYx3S/2-Etapa-Processo.png)<br/>
+![2-Etapa-Processo.png](https://i.postimg.cc/pyNL1jCG/2-Etapa-Processo.png)
 
+### ADICIONE UM ANEXO
+
+1. Procure um arquivo que você queira anexar.<br/>
+2. Clique na opção **ADICIONAR ANEXO** para que o arquivo seja adicionado.<br/>
+3. Caso você queira excluir um anexo clique no **X** ao lado do nome do arquivo.<br/>
+4. Visualize como será mostrado o documento que você anexou.<br/>
+
+![3-Etapa-Processo.png](https://i.postimg.cc/8kxdVnn3/3-Etapa-Processo.png)
 
 ### ASSINADORES
 Caso quem redigir a correspondência é a mesma pessoa a assina-lá, poderá selecionar no cabeçalho "somente eu irei assinar".<br/>
@@ -131,9 +135,26 @@ B- Remova o servidor selecionado caso necessário.
 ### DESTINATÁRIOS EXTERNOS
 
 1. Informe os dados pessoais da pessoa física e/ou jurídica.<br/>
-2. Clique em **ADICIONAR DESTINATÁRIO** para que os dados pessoais informados no campo acima sejam adicionados. 
+2. Clique no quadradinho em branco caso você queira adicionar esse destinatário na sua lista de contatos.<br/>
+3. Em adicionar contatos você pode escolher um dos seus contatos como destinatário.<br/>
+4. Clique em **ADICIONAR DESTINATÁRIO** para que os dados pessoais informados no campo acima sejam adicionados. 
 
-![Destinatario-Externo.png](https://i.postimg.cc/C104vX4y/Destinatario-Externo.png)<br/>
+![Destinatario-Externo.png](https://i.postimg.cc/XYbwrBWk/Destinatario-Externo.png)
+
+### ADICIONAR CONTATOS
+
+1. Pesquise pelo nome do contato que será o destinatário.<br/>
+2. Clique em **PESQUISAR** para realizar a busca desse contato.<br/>
+3. Selecione o contato desejado.
+
+![Selecionar-Contatos.png](https://i.postimg.cc/JnGXfb3M/Selecionar-Contatos.png)
+
+Após selecionar o contato ele será mostrado em uma nova aba de contatos selecionados para você confirmar.
+
+1. Para excluir um contato selecionado clique no **X** ao lado do nome do contato.<br/>
+2. Confirme para que o contato seja adicionado.
+
+![Selecionar-Contatos2.png](https://i.postimg.cc/nrmDzpwW/Selecionar-Contatos2.png)
 
 
 ### ENVIO DA CORRESPONDÊNCIA
@@ -160,7 +181,7 @@ O usuário pode optar por realizar uma das 4 opções da correspondência em abe
 3. Cancelar documento – Essa ação cancela o documento e uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.<br/>
 4. Corrigir documento - Essa ação permite que você redigir o documento novamente, caso necessite de alguma correção ou incluir informações.
 
-![Assinar-Documento.png](https://i.postimg.cc/L5NvgDfc/Assinar-Documento.png)<br/>
+![Assinar-Documento.png](https://i.postimg.cc/X7w56N5G/Assinar-Documento.png)
  
 
 Ao assinar o documento sua (senha do seu login de usuário) deverá ser informada para assinar digitalmente o documento.<br/>
