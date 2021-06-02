@@ -4,8 +4,6 @@ Para acessar o sistema o usuário deverá acessar o link: http://processodigital
 
 Caso você não possua um cadastro de usuário **SERVIDOR** acesse o link do [Manual de Utilização do Sistema Processo Digital](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o-do-Sistema-Processo-Digital)
 
-
-
 ## MANUAL
 
 Após o [Login no Sistema](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-de-Utiliza%C3%A7%C3%A3o-do-Sistema-Processo-Digital#login-no-sistema)
