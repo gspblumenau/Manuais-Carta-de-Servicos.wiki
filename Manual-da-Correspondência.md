@@ -228,9 +228,11 @@ Para realizar a assinatura o usuário deverá clicar no ícone executar.<br/>
 
 
 O usuário pode optar por realizar uma das 4 opções da correspondência em aberto.<br/>
-1. Assinar documento - O documento será assinado com a assinatura digital do usuário.<br/>
-2. Solicitar revisão – Essa ação encaminha o documento para o usuário que redigiu para que ele revise o documento.<br/>
-3. Cancelar documento – Essa ação cancela o documento e uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.<br/>
+1. Imprimir documentos.<br/>
+2. Ver os participantes e os anexos.<br/>
+3. Assinar documento - O documento será assinado com a assinatura digital do usuário.<br/>
+4. Solicitar revisão – Essa ação encaminha o documento para o usuário que redigiu para que ele revise o documento.<br/>
+5. Cancelar documento – Essa ação cancela o documento e uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.<br/>
 
 ![Assinar-Documento.png](https://i.postimg.cc/X7w56N5G/Assinar-Documento.png)
  
