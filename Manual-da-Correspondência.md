@@ -159,12 +159,17 @@ Após selecionar o contato ele será mostrado em uma nova aba de contatos seleci
 
 ### ENVIO DA CORRESPONDÊNCIA
 1. Clique em salvar a correspondência, para prosseguir com o envio.<br/>
-2. Clique em cancelar o processo, para cancelar o envio.<br/>
- 
-![Salvar-Ou-Cancelar-Correspondencia.png](https://i.postimg.cc/KvsCvcvQ/Salvar-Ou-Cancelar-Correspondencia.png)<br/>
+2. Ao clicar no botão de pré-visualizar correspondência uma nova aba será aberta mostrando como será enviado o documento, você pode escolher entre confirmar ou revisar o documento.<br/>
+3. Clique em cancelar o processo, para cancelar o envio.
+
+![Salvar-Ou-Visualizar-Ou-Cancelar.png](https://i.postimg.cc/cJDYkDnF/Salvar-Ou-Visualizar-Ou-Cancelar.png)
 
 
-Ao selecionar salvar ou cancelar, uma mensagem de aviso será mostrada na tela informando que você está prestes a concluir a atividade que deseja, selecione a opção SIM.
+Ao selecionar salvar, uma mensagem com o número da correspondência será mostrado para você, clique em **OK** para dar continuidade.
+
+![Numero-Correspondencia.png](https://i.postimg.cc/zGFTKDXZ/Numero-Correspondencia.png)
+
+Após a mensagem do número da correspondência, uma outra mensagem de aviso será mostrada na tela informando que você está prestes a concluir a atividade que deseja, selecione a opção SIM.
 ![Mensagem-Concluir-Atividade.png](https://i.postimg.cc/vH23QPG9/Mensagem-Concluir-Atividade.png)<br/>
 
 
@@ -177,9 +182,8 @@ Para realizar a assinatura o usuário deverá clicar no ícone executar.<br/>
 
 O usuário pode optar por realizar uma das 4 opções da correspondência em aberto.<br/>
 1. Assinar documento - O documento será assinado com a assinatura digital do usuário.<br/>
-2. Revisar documento – Essa ação encaminha o documento para o usuário que redigiu para que ele revise o documento.<br/>
+2. Solicitar revisão – Essa ação encaminha o documento para o usuário que redigiu para que ele revise o documento.<br/>
 3. Cancelar documento – Essa ação cancela o documento e uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.<br/>
-4. Corrigir documento - Essa ação permite que você redigir o documento novamente, caso necessite de alguma correção ou incluir informações.
 
 ![Assinar-Documento.png](https://i.postimg.cc/X7w56N5G/Assinar-Documento.png)
  
@@ -244,10 +248,10 @@ Selecione a opção SIM para concluir esta atividade.<br/>
 
 
 Automaticamente será aberta uma nova tela permitindo para você redigir sua resposta da correspondência de solicitação.
-1. Informe a síntese de resposta.
-2. Caso possuir permissão para assinar essa opção será mostrada na tela para você selecioná-la caso queira assinar a sua resposta da correspondência.
+* Escreva um assunto da resposta da correspondência.
+* Caso possuir permissão para assinar essa opção será mostrada na tela para você selecioná-la caso queira assinar a sua resposta da correspondência.
 
-![Cabecalho-Resposta.png](https://i.postimg.cc/W4G7K6rf/Cabecalho-Resposta.png)<br/>
+![Cabecalho-Resposta.png](https://i.postimg.cc/9XDPKj1Z/Cabecalho-Resposta.png)
 
 Próxima etapa será a redação, clique no link abaixo para o passo a passo.<br/>
 [REDAÇÃO DA RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#redija-o-texto)
@@ -257,9 +261,9 @@ Próxima etapa será adicionar o assinador, clique no link abaixo para o passo a
 [ASSINADORES RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#assinadores)<br/>
 
 
-Clique em salvar correspondência.<br/>
+* Para salvara correspondência clique no botão **SALVAR CORRESPONDÊNCIA** ou caso você queira pré-visualizar como o documento será enviado clique no botão **PRÉ-VISUALIZAR CORRESPONDÊNCIA**.
 
-![Salvar-Correspondencia.png](https://i.postimg.cc/SsmGp2fQ/Salvar-Correspondencia.png)<br/>
+![Salvar-Ou-Pre-Visualizar.png](https://i.postimg.cc/wBxLVK7t/Salvar-Ou-Pre-Visualizar.png)
 
 Selecione a opção SIM para concluir esta atividade.<br/>
 
