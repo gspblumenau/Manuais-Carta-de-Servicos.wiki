@@ -227,15 +227,15 @@ Para realizar a assinatura o usuário deverá clicar no ícone executar.<br/>
 ![Executar-Assinar-Processo.png](https://i.postimg.cc/SKCrfkC7/Executar-Assinar-Processo.png)<br/>
 
 
-O usuário pode optar por realizar uma das 4 opções da correspondência em aberto.<br/>
-1. Imprimir documento.<br/>
-2. Ver participantes e anexos.<br/>
+O usuário pode optar por realizar uma das 5 opções da correspondência em aberto.<br/>
+
+1. Imprimir documento - Ao clicar nesse botão uma nova aba será aberta permitindo você configurar e imprimir o documento mostrado na tela.<br/>
+2. Ver participantes e anexos - Ao clicar nesse botão uma nova aba será aberta permitindo você verificar quais são os participantes dessa correspondência e quais são os arquivos que foram anexados.<br/>
 3. Assinar documento - O documento será assinado com a assinatura digital do usuário.<br/>
 4. Solicitar revisão – Essa ação encaminha o documento para o usuário que redigiu para que ele revise o documento.<br/>
 5. Cancelar documento – Essa ação cancela o documento e uma atividade de ciência do cancelamento será encaminhada para o usuário que redigiu a correspondência.<br/>
 
-![Assinar-Documento.png](https://i.postimg.cc/X7w56N5G/Assinar-Documento.png)
- 
+![Assinar-Documento.png](https://i.postimg.cc/qMKCQ40R/Assinar-Documento.png)
 
 Ao assinar o documento sua (senha do seu login de usuário) deverá ser informada para assinar digitalmente o documento.<br/>
 
