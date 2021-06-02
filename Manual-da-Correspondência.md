@@ -13,7 +13,7 @@ https://www.youtube.com/watch?v=c4dk6dVYD5Q
 
 1. No campo **PESQUISAR** escreva o nome do processo “Correspondência”.
 2. Clique sobre o nome Correspondência para iniciar um processo.
-![Abrir-Processo.png](https://i.postimg.cc/pVZsSW7s/Abrir-Processo.png)<br/>
+![Tela-Novo-Processo.png](https://i.postimg.cc/TPvqsr6Z/Tela-Novo-Processo.png)
 
 
 
