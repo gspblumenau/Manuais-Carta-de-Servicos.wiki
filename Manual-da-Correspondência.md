@@ -55,6 +55,59 @@ Essa é a tela inicial do processo, onde você escolhe o tipo de correspondênci
 
 ![2-Etapa-Processo.png](https://i.postimg.cc/t4xbNVp1/2-Etapa-Processo.png)
 
+## DESCRIÇÃO DAS FORMATAÇÕES MAIS USADAS
+
+### As formatações abaixo são usadas para incluir algo junto ao texto, como por exemplo imagens, tabelas ou uma linha horizontal.
+
+![Imagem.png](https://i.postimg.cc/LsGBbhcq/Imagem.png)
+
+![Tabela.png](https://i.postimg.cc/66CqRTzH/Tabela.png)
+
+![Linha-Horizontal.png](https://i.postimg.cc/zXqwMsck/Linha-Horizontal.png)
+
+***
+
+![Lista-Numerada.png](https://i.postimg.cc/kXwNdjrP/Lista-Numerada.png)
+
+![Lista-Sem-Numeros.png](https://i.postimg.cc/JznN7bmD/Lista-Sem-Numeros.png)
+
+![Reduzir-Recuo.png](https://i.postimg.cc/7LJS0w5q/Reduzir-Recuo.png)
+
+![Aumentar-Recuo.png](https://i.postimg.cc/dtFnFkLr/Aumentar-Recuo.png)
+
+![Citacao.png](https://i.postimg.cc/YqxRCrWV/Citacao.png)
+
+![Alinhar-Esquerda.png](https://i.postimg.cc/FzyZcmnY/Alinhar-Esquerda.png)
+
+![Centralizado.png](https://i.postimg.cc/fWm51jTM/Centralizado.png)
+
+![Alinhar-Direita.png](https://i.postimg.cc/GtwKH9z0/Alinhar-Direita.png)
+
+![Justificado.png](https://i.postimg.cc/v8rL0Y3B/Justificado.png)
+
+***
+
+![Negrito.png](https://i.postimg.cc/VkVjJdL7/Negrito.png)
+
+![Italico.png](https://i.postimg.cc/qqTcpSM4/Italico.png)
+
+![Sublinhado.png](https://i.postimg.cc/rm6x934x/Sublinhado.png)
+
+![Tachado.png](https://i.postimg.cc/KznLpf7V/Tachado.png)
+
+![CorTexto.png](https://i.postimg.cc/HkZtb639/CorTexto.png)
+
+![Cor-Fundo-Texto.png](https://i.postimg.cc/Njf4y380/Cor-Fundo-Texto.png)
+
+![Estilo.png](https://i.postimg.cc/pdmJCK6b/Estilo.png)
+
+![Formatacao.png](https://i.postimg.cc/gJRqFmpg/Formatacao.png)
+
+![Fonte.png](https://i.postimg.cc/yxymxjk9/Fonte.png)
+
+![Tamanho.png](https://i.postimg.cc/kGqS0Sf5/Tamanho.png)
+
+***
 
 ### ADICIONE UM ANEXO
 
