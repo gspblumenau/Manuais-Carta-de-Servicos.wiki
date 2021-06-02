@@ -310,7 +310,7 @@ Próxima etapa será adicionar o assinador, clique no link abaixo para o passo a
 [ASSINADORES RESPOSTA](https://github.com/gspblumenau/Manuais-Carta-de-Servicos/wiki/Manual-da-Correspond%C3%AAncia#assinadores)<br/>
 
 
-* Para salvara correspondência clique no botão **SALVAR CORRESPONDÊNCIA** ou caso você queira pré-visualizar como o documento será enviado clique no botão **PRÉ-VISUALIZAR CORRESPONDÊNCIA**.
+* Para salvar a correspondência clique no botão **SALVAR CORRESPONDÊNCIA** ou caso você queira pré-visualizar como o documento será enviado clique no botão **PRÉ-VISUALIZAR CORRESPONDÊNCIA**.
 
 ![Salvar-Ou-Pre-Visualizar.png](https://i.postimg.cc/wBxLVK7t/Salvar-Ou-Pre-Visualizar.png)
 
